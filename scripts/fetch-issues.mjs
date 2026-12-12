@@ -11,10 +11,13 @@ const TARGET_LABELS = [
   'help wanted',
   'iniciante',
   'primeira-contribuicao',
+  'primeira contribuição',
   'beginner',
   'documentation',
+  'docs',
   'easy',
   'first-timers-only',
+  'hacktoberfest',
 ];
 
 const REPO_QUERY = `
@@ -177,14 +180,22 @@ async function main() {
   const issues = [];
 
   for (const entry of registry) {
-    const repoData = await queryGitHub(token, {
-      owner: entry.owner,
-      name: entry.repo,
-      labels: TARGET_LABELS,
-    });
+    let repoData;
+    try {
+      repoData = await queryGitHub(token, {
+        owner: entry.owner,
+        name: entry.repo,
+        labels: TARGET_LABELS,
+      });
+    } catch (error) {
+      console.warn(
+        `Aviso: falha ao consultar ${entry.owner}/${entry.repo} (${error.message}). Pulando.`
+      );
+      continue;
+    }
 
     if (!repoData) {
-      console.warn(`Aviso: repositório ${entry.owner}/${entry.repo} não encontrado.`);
+      console.warn(`Aviso: repositório ${entry.owner}/${entry.repo} não encontrado. Pulando.`);
       continue;
     }
 
@@ -248,6 +259,10 @@ async function main() {
       trackedIssuesCount: trackedForRepo,
       freeIssuesCount: freeForRepo,
     });
+  }
+
+  if (repositories.length === 0) {
+    throw new Error('Nenhum repositório da lista pôde ser consultado com sucesso.');
   }
 
   issues.sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));

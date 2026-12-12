@@ -49,11 +49,11 @@
     "notes": "Base de conhecimento e guias da comunidade Python Brasil."
   },
   {
-    "owner": "serenata-de-amor",
-    "repo": "jarbas",
+    "owner": "okfn-brasil",
+    "repo": "serenata-de-amor",
     "category": "codigo",
     "locale": "pt-BR",
-    "notes": "Painel de transparência para auditoria de gastos públicos."
+    "notes": "Projeto aberto de transparência para auditoria de gastos públicos."
   },
   {
     "owner": "nodebr",
@@ -63,21 +63,21 @@
     "notes": "Comunidade Node.js Brasil e materiais introdutórios em português."
   },
   {
-    "owner": "dadosabertosbr",
-    "repo": "dadosabertos",
+    "owner": "GusFurtado",
+    "repo": "DadosAbertosBrasil",
     "category": "codigo",
     "locale": "pt-BR",
-    "notes": "Ferramentas e coletores para acesso a dados públicos brasileiros."
+    "notes": "Biblioteca Python simplificada para acessar dados públicos brasileiros."
   },
   {
-    "owner": "abacatepay",
-    "repo": "abacatepay-node-sdk",
+    "owner": "AbacatePay",
+    "repo": "abacatepay-nodejs-sdk",
     "category": "codigo",
     "locale": "pt-BR",
     "notes": "SDK TypeScript mantido com documentação e testes em português."
   },
   {
-    "owner": "dev-hat",
+    "owner": "devhatt",
     "repo": "pet-dex-frontend",
     "category": "codigo",
     "locale": "pt-BR",

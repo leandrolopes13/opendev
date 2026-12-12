@@ -12,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: update-radar
@@ -20,6 +22,8 @@ concurrency:
 jobs:
   refresh-radar:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
@@ -38,9 +42,11 @@ jobs:
         run: node scripts/validate-data.mjs
 
       - name: Commitar alterações se houver novidades
+        id: commit
         run: |
           if git diff --quiet public/data/radar.json; then
             echo "Nenhuma alteração em public/data/radar.json."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -48,3 +54,13 @@ jobs:
           git add public/data/radar.json
           git commit -m "chore(radar): atualizar snapshot de issues livres"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy-pages:
+    needs: refresh-radar
+    if: needs.refresh-radar.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
