@@ -1,0 +1,44 @@
+name: Sugerir repositório brasileiro/PT-BR
+description: Indique um projeto open-source ativo e acolhedor para aparecer no radar OpenDev.
+title: "[Repo]: "
+labels:
+  - "sugestao-repositorio"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a fortalecer o ecossistema open-source em português.
+        Repositórios sugeridos passam por validação antes de entrar em `data/repos.json`.
+  - type: input
+    id: repo
+    attributes:
+      label: Repositório no GitHub (owner/repo)
+      description: Informe o identificador exato no GitHub.
+      placeholder: ex. BrasilAPI/BrasilAPI
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Categoria principal das contribuições
+      options:
+        - codigo
+        - documentacao
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Por que este projeto é bom para iniciantes?
+      description: Conte se tem guia CONTRIBUTING, labels de boas-vindas ou comunidade ativa em PT-BR.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Critérios mínimos
+      options:
+        - label: O repositório recebeu commits nos últimos 60 dias
+          required: true
+        - label: O projeto possui issues abertas ou aceita melhorias de documentação em português
+          required: true

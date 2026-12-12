@@ -1,0 +1,86 @@
+[
+  {
+    "owner": "BrasilAPI",
+    "repo": "BrasilAPI",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "APIs públicas e gratuitas com dados abertos do Brasil."
+  },
+  {
+    "owner": "filipedeschamps",
+    "repo": "tabnews.com.br",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Plataforma aberta de conteúdo técnico para a comunidade de tecnologia."
+  },
+  {
+    "owner": "okfn-brasil",
+    "repo": "querido-diario",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Coleta e indexação aberta de diários oficiais municipais brasileiros."
+  },
+  {
+    "owner": "he4rt",
+    "repo": "4noobs",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Guias gratuitos criados pela comunidade para iniciantes em tecnologia."
+  },
+  {
+    "owner": "vuejs-br",
+    "repo": "docs-next",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Tradução oficial da documentação do Vue.js para português brasileiro."
+  },
+  {
+    "owner": "rust-br",
+    "repo": "rust-book-pt-br",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Tradução comunitária do livro oficial The Rust Programming Language."
+  },
+  {
+    "owner": "pythonbrasil",
+    "repo": "wiki",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Base de conhecimento e guias da comunidade Python Brasil."
+  },
+  {
+    "owner": "serenata-de-amor",
+    "repo": "jarbas",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Painel de transparência para auditoria de gastos públicos."
+  },
+  {
+    "owner": "nodebr",
+    "repo": "nodebr",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Comunidade Node.js Brasil e materiais introdutórios em português."
+  },
+  {
+    "owner": "dadosabertosbr",
+    "repo": "dadosabertos",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Ferramentas e coletores para acesso a dados públicos brasileiros."
+  },
+  {
+    "owner": "abacatepay",
+    "repo": "abacatepay-node-sdk",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "SDK TypeScript mantido com documentação e testes em português."
+  },
+  {
+    "owner": "dev-hat",
+    "repo": "pet-dex-frontend",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Aplicação aberta comunitária voltada à adoção e registro de pets."
+  }
+]

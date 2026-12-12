@@ -1,0 +1,162 @@
+import { useMemo, useState } from 'react';
+import { ExternalLink, RotateCcw } from 'lucide-react';
+import type { RadarData } from '../types/radar';
+import { getSuggestRepoUrl } from '../config';
+import { formatCompact, formatInt, formatRelativeAge } from '../utils/format';
+
+interface ReposViewProps {
+  data: RadarData;
+  searchQuery: string;
+  onOpenRepoIssues: (repoFullName: string) => void;
+}
+
+export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProps) {
+  const [languageFilter, setLanguageFilter] = useState('todas');
+
+  const languages = useMemo(() => {
+    const set = new Set(data.repositories.map((r) => r.language));
+    return Array.from(set).sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  }, [data.repositories]);
+
+  const repositories = useMemo(() => {
+    const query = searchQuery.trim().toLowerCase();
+    return data.repositories
+      .filter((repo) => {
+        if (languageFilter !== 'todas' && repo.language !== languageFilter) return false;
+        if (query) {
+          const text = `${repo.fullName} ${repo.description} ${repo.language}`.toLowerCase();
+          if (!text.includes(query)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => b.freeIssuesCount - a.freeIssuesCount || b.stars - a.stars);
+  }, [data.repositories, languageFilter, searchQuery]);
+
+  return (
+    <section aria-labelledby="repos-heading">
+      <div className="title-row">
+        <div>
+          <h1 id="repos-heading">Repositórios monitorados</h1>
+          <p className="title-sub">
+            Lista curada e aberta via Pull Request com verificação automática de atividade e guia{' '}
+            <span className="mono">CONTRIBUTING</span>.
+          </p>
+        </div>
+        <div className="title-actions">
+          <a
+            className="btn primary"
+            href={getSuggestRepoUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Sugerir repositório</span>
+            <ExternalLink size={14} aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+
+      <div className="filters-bar">
+        <select
+          className="select-control"
+          aria-label="Filtrar repositórios por linguagem"
+          value={languageFilter}
+          onChange={(e) => setLanguageFilter(e.target.value)}
+        >
+          <option value="todas">Todas as linguagens</option>
+          {languages.map((lang) => (
+            <option key={lang} value={lang}>
+              {lang}
+            </option>
+          ))}
+        </select>
+
+        <div className="filters-spacer" />
+
+        <span className="results-count num">
+          {formatInt(repositories.length)}{' '}
+          {repositories.length === 1 ? 'repositório' : 'repositórios'}
+        </span>
+
+        {languageFilter !== 'todas' && (
+          <button
+            type="button"
+            className="btn ghost"
+            onClick={() => setLanguageFilter('todas')}
+          >
+            <RotateCcw size={13} aria-hidden="true" />
+            <span>Limpar</span>
+          </button>
+        )}
+      </div>
+
+      {repositories.length === 0 ? (
+        <div className="empty-state">
+          <h3>Nenhum repositório encontrado</h3>
+          <p>Ajuste a busca na barra superior ou limpe o filtro de linguagem.</p>
+          <button
+            type="button"
+            className="btn"
+            onClick={() => setLanguageFilter('todas')}
+          >
+            Mostrar todos
+          </button>
+        </div>
+      ) : (
+        <div className="table-wrap">
+          <table className="responsive-table">
+            <thead>
+              <tr>
+                <th>Repositório</th>
+                <th className="hide-mobile">Linguagem</th>
+                <th className="hide-mobile">Licença</th>
+                <th className="n hide-mobile">Estrelas</th>
+                <th className="n hide-mobile">Último push</th>
+                <th className="n">Livres</th>
+                <th className="n hide-mobile">Ação</th>
+              </tr>
+            </thead>
+            <tbody>
+              {repositories.map((repo) => (
+                <tr key={repo.fullName}>
+                  <td>
+                    <div className="issue-identity">
+                      <a
+                        className="repo-slug"
+                        href={repo.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {repo.fullName}
+                      </a>
+                      <span className="issue-meta-line">{repo.description}</span>
+                    </div>
+                  </td>
+                  <td className="hide-mobile">{repo.language}</td>
+                  <td className="hide-mobile">{repo.license}</td>
+                  <td className="n num hide-mobile">{formatCompact(repo.stars)}</td>
+                  <td className="n hide-mobile">
+                    {formatRelativeAge(repo.pushedAt, data.generatedAt)}
+                  </td>
+                  <td className="n num cell-status">
+                    <span className={`pill${repo.freeIssuesCount > 0 ? ' pos' : ''}`}>
+                      {formatInt(repo.freeIssuesCount)} livres
+                    </span>
+                  </td>
+                  <td className="n hide-mobile">
+                    <button
+                      type="button"
+                      className="btn sm"
+                      onClick={() => onOpenRepoIssues(repo.fullName)}
+                    >
+                      Ver issues
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  );
+}

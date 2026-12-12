@@ -1,0 +1,74 @@
+:root {
+  /* Paleta framed-sheet com face verde-pinho (baixa saturação no chrome, acento só em dados/foco) */
+  --ground: #f3f6f4;
+  --surface: #ffffff;
+  --raised: #f4f7f5;
+  --active: #e8efea;
+  --border: #e2e8e4;
+  --rule: #eef2ef;
+  --control: #c5cfc9;
+
+  /* Texto com contraste >= 4.5:1 em #ffffff e #f3f6f4 */
+  --text: #131614;
+  --muted: #525b55;
+  --faint: #5e6761;
+
+  /* Ações e foco */
+  --primary: #131614;
+  --primary-ink: #ffffff;
+  --accent: #146c43;
+  --accent-soft: #e6f4ec;
+  --accent-ink: #0c4a2d;
+
+  /* Semântica e pílulas */
+  --positive: #146c43;
+  --negative: #b42318;
+  --warning: #92400e;
+
+  --pill-positive-bg: #dcfce7;
+  --pill-positive-ink: #064e3b;
+  --pill-negative-bg: #ffedea;
+  --pill-negative-ink: #831c1e;
+  --pill-warning-bg: #fffbeb;
+  --pill-warning-ink: #92400e;
+  --pill-neutral-bg: #eef1ef;
+  --pill-neutral-ink: #374151;
+
+  /* Gráficos: apenas um matiz nos dados principais + neutros */
+  --chart-1: #146c43;
+  --chart-2: #6d7b73;
+  --chart-muted: #ced6d1;
+  --grid: #ebefec;
+  --axis-ink: #525b55;
+
+  /* Tipografia */
+  --font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --fs-title: 22px;
+  --fs-section: 16px;
+  --fs-kpi: 28px;
+  --fs-body: 14px;
+  --fs-small: 12px;
+
+  /* Geometria e ritmo (múltiplos de 4px, um único gutter de 24px) */
+  --sidebar-width: 228px;
+  --topbar-height: 48px;
+  --sheet-inset: 8px;
+  --sheet-radius: 16px;
+  --pad: 24px;
+  --gap: 24px;
+  --card-pad: 20px;
+  --radius-card: 8px;
+  --radius-control: 6px;
+  --control-height: 32px;
+  --row-height: 56px;
+  --nav-row: 34px;
+
+  /* Curvas customizadas (Emil Design Engineering) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --t-press: 120ms;
+  --t-hover: 150ms;
+  --t-ui: 200ms;
+}

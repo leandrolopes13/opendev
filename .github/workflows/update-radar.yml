@@ -1,0 +1,50 @@
+name: Atualizar Radar de Issues
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/repos.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-radar
+  cancel-in-progress: false
+
+jobs:
+  refresh-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Coletar issues livres via GraphQL API do GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-issues.mjs
+
+      - name: Validar dados atualizados
+        run: node scripts/validate-data.mjs
+
+      - name: Commitar alterações se houver novidades
+        run: |
+          if git diff --quiet public/data/radar.json; then
+            echo "Nenhuma alteração em public/data/radar.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/radar.json
+          git commit -m "chore(radar): atualizar snapshot de issues livres"
+          git push

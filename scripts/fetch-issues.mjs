@@ -1,0 +1,295 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+
+const ROOT = process.cwd();
+const REPOS_PATH = resolve(ROOT, 'data/repos.json');
+const RADAR_PATH = resolve(ROOT, 'public/data/radar.json');
+const GRAPHQL_URL = 'https://api.github.com/graphql';
+
+const TARGET_LABELS = [
+  'good first issue',
+  'help wanted',
+  'iniciante',
+  'primeira-contribuicao',
+  'beginner',
+  'documentation',
+  'easy',
+  'first-timers-only',
+];
+
+const REPO_QUERY = `
+  query RepoRadar($owner: String!, $name: String!, $labels: [String!]) {
+    repository(owner: $owner, name: $name) {
+      nameWithOwner
+      description
+      url
+      stargazerCount
+      pushedAt
+      isArchived
+      primaryLanguage {
+        name
+      }
+      licenseInfo {
+        spdxId
+      }
+      contributingGuidelines {
+        url
+      }
+      issues(
+        states: OPEN
+        first: 25
+        labels: $labels
+        orderBy: { field: UPDATED_AT, direction: DESC }
+      ) {
+        nodes {
+          number
+          title
+          bodyText
+          url
+          createdAt
+          updatedAt
+          comments {
+            totalCount
+          }
+          assignees(first: 1) {
+            totalCount
+          }
+          labels(first: 8) {
+            nodes {
+              name
+            }
+          }
+          timelineItems(
+            first: 20
+            itemTypes: [CROSS_REFERENCED_EVENT, CONNECTED_EVENT]
+          ) {
+            nodes {
+              ... on CrossReferencedEvent {
+                isCrossRepository
+                source {
+                  __typename
+                  ... on PullRequest {
+                    state
+                  }
+                }
+              }
+              ... on ConnectedEvent {
+                subject {
+                  __typename
+                  ... on PullRequest {
+                    state
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+function summarizeBody(bodyText) {
+  const clean = String(bodyText || '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!clean) {
+    return 'Consulte a descrição completa diretamente na issue do GitHub.';
+  }
+  return clean.length > 170 ? `${clean.slice(0, 167).trimEnd()}...` : clean;
+}
+
+function hasActiveLinkedPr(timelineNodes) {
+  for (const node of timelineNodes || []) {
+    const pr = node?.source || node?.subject;
+    if (pr && pr.__typename === 'PullRequest' && (pr.state === 'OPEN' || pr.state === 'MERGED')) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function classifyIssue(repoCategory, labels) {
+  const lower = labels.map((l) => l.toLowerCase());
+  if (
+    repoCategory === 'documentacao' ||
+    lower.some((l) => l.includes('doc') || l.includes('tradu'))
+  ) {
+    return 'documentacao';
+  }
+  return 'codigo';
+}
+
+async function queryGitHub(token, variables) {
+  const response = await fetch(GRAPHQL_URL, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${token}`,
+      'Content-Type': 'application/json',
+      'User-Agent': 'opendev-radar-bot',
+    },
+    body: JSON.stringify({ query: REPO_QUERY, variables }),
+  });
+
+  if (!response.ok) {
+    const text = await response.text();
+    throw new Error(`GitHub GraphQL retornou ${response.status}: ${text}`);
+  }
+
+  const payload = await response.json();
+  if (payload.errors?.length) {
+    throw new Error(payload.errors.map((e) => e.message).join('; '));
+  }
+  return payload.data.repository;
+}
+
+async function main() {
+  const dryRun = process.argv.includes('--dry-run');
+  const token = process.env.GITHUB_TOKEN;
+
+  if (!token) {
+    if (dryRun) {
+      console.log('Modo --dry-run sem GITHUB_TOKEN: mantendo public/data/radar.json atual.');
+      return;
+    }
+    console.error(
+      'Defina GITHUB_TOKEN antes de rodar npm run fetch:data (no GitHub Actions ele é fornecido automaticamente).'
+    );
+    process.exit(1);
+  }
+
+  const registry = JSON.parse(await readFile(REPOS_PATH, 'utf8'));
+  let previousHistory = [];
+  try {
+    const previousRadar = JSON.parse(await readFile(RADAR_PATH, 'utf8'));
+    if (Array.isArray(previousRadar.dailyHistory)) {
+      previousHistory = previousRadar.dailyHistory;
+    }
+  } catch {
+    previousHistory = [];
+  }
+
+  const nowIso = new Date().toISOString();
+  const nowMs = Date.parse(nowIso);
+  const thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
+
+  const repositories = [];
+  const issues = [];
+
+  for (const entry of registry) {
+    const repoData = await queryGitHub(token, {
+      owner: entry.owner,
+      name: entry.repo,
+      labels: TARGET_LABELS,
+    });
+
+    if (!repoData) {
+      console.warn(`Aviso: repositório ${entry.owner}/${entry.repo} não encontrado.`);
+      continue;
+    }
+
+    const pushedAt = repoData.pushedAt || nowIso;
+    const isActiveRecent = !repoData.isArchived && nowMs - Date.parse(pushedAt) <= thirtyDaysMs;
+    const hasContributing = Boolean(repoData.contributingGuidelines?.url);
+    const language =
+      repoData.primaryLanguage?.name ||
+      (entry.category === 'documentacao' ? 'Markdown' : 'Outros');
+
+    let trackedForRepo = 0;
+    let freeForRepo = 0;
+
+    for (const node of repoData.issues?.nodes || []) {
+      const labelNames = (node.labels?.nodes || []).map((l) => l.name);
+      const hasLinkedPr = hasActiveLinkedPr(node.timelineItems?.nodes);
+      const hasAssignee = (node.assignees?.totalCount || 0) > 0;
+      const isFree = !hasLinkedPr && !hasAssignee;
+
+      trackedForRepo += 1;
+      if (isFree) freeForRepo += 1;
+
+      issues.push({
+        id: `${repoData.nameWithOwner}#${node.number}`,
+        number: node.number,
+        title: node.title,
+        summary: summarizeBody(node.bodyText),
+        url: node.url,
+        repoFullName: repoData.nameWithOwner,
+        repoUrl: repoData.url,
+        language,
+        category: classifyIssue(entry.category, labelNames),
+        labels: labelNames.slice(0, 4),
+        commentsCount: node.comments?.totalCount || 0,
+        hasLinkedPr,
+        hasAssignee,
+        isFree,
+        repoActiveRecent: isActiveRecent,
+        repoHasContributing: hasContributing,
+        repoStars: repoData.stargazerCount || 0,
+        repoPushedAt: pushedAt,
+        createdAt: node.createdAt,
+        updatedAt: node.updatedAt,
+      });
+    }
+
+    repositories.push({
+      fullName: repoData.nameWithOwner,
+      owner: entry.owner,
+      repo: entry.repo,
+      description: repoData.description || entry.notes || '',
+      url: repoData.url,
+      language,
+      category: entry.category,
+      locale: entry.locale || 'pt-BR',
+      stars: repoData.stargazerCount || 0,
+      license: repoData.licenseInfo?.spdxId || 'Sem licença',
+      pushedAt,
+      hasContributing,
+      isArchived: Boolean(repoData.isArchived),
+      trackedIssuesCount: trackedForRepo,
+      freeIssuesCount: freeForRepo,
+    });
+  }
+
+  issues.sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));
+
+  const languagesSet = new Set(issues.map((i) => i.language).filter(Boolean));
+  const summary = {
+    trackedRepos: repositories.length,
+    activeRepos: repositories.filter(
+      (r) => !r.isArchived && nowMs - Date.parse(r.pushedAt) <= thirtyDaysMs
+    ).length,
+    trackedIssues: issues.length,
+    freeIssues: issues.filter((i) => i.isFree).length,
+    linkedPrIssues: issues.filter((i) => i.hasLinkedPr).length,
+    documentationIssues: issues.filter((i) => i.category === 'documentacao').length,
+    languagesCount: languagesSet.size,
+  };
+
+  const today = nowIso.slice(0, 10);
+  const filteredHistory = previousHistory.filter((item) => item.date !== today);
+  filteredHistory.push({
+    date: today,
+    freeIssues: summary.freeIssues,
+    trackedIssues: summary.trackedIssues,
+  });
+  const dailyHistory = filteredHistory.slice(-14);
+
+  const output = {
+    generatedAt: nowIso,
+    generatedSource: 'github-actions',
+    summary,
+    repositories,
+    issues,
+    dailyHistory,
+  };
+
+  await writeFile(RADAR_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
+  console.log(
+    `Atualizado public/data/radar.json: ${summary.trackedRepos} repositórios, ${summary.freeIssues} issues livres.`
+  );
+}
+
+main().catch((error) => {
+  console.error(`Falha ao coletar issues: ${error.message}`);
+  process.exit(1);
+});
