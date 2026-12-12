@@ -229,6 +229,8 @@ async function main() {
 
   const repositories = [];
   const issues = [];
+  const seenRepos = new Set();
+  const seenIssueIds = new Set();
 
   for (const entry of registry) {
     let repoData;
@@ -249,6 +251,16 @@ async function main() {
       console.warn(`Aviso: repositório ${entry.owner}/${entry.repo} não encontrado. Pulando.`);
       continue;
     }
+
+    const canonicalLower = repoData.nameWithOwner.toLowerCase();
+    if (seenRepos.has(canonicalLower)) {
+      console.warn(
+        `Aviso: ${entry.owner}/${entry.repo} redireciona para ${repoData.nameWithOwner} (já coletado). Pulando.`
+      );
+      continue;
+    }
+    seenRepos.add(canonicalLower);
+    const [canonicalOwner, canonicalRepo] = repoData.nameWithOwner.split('/');
 
     const pushedAt = repoData.pushedAt || nowIso;
     const isActiveRecent = !repoData.isArchived && nowMs - Date.parse(pushedAt) <= thirtyDaysMs;
@@ -278,11 +290,15 @@ async function main() {
         ? detectRecentClaim(node.comments?.nodes, nowMs)
         : { hasRecentClaim: false, claimAuthor: null };
 
+      const issueId = `${repoData.nameWithOwner}#${node.number}`;
+      if (seenIssueIds.has(issueId)) continue;
+      seenIssueIds.add(issueId);
+
       trackedForRepo += 1;
       if (isFree) freeForRepo += 1;
 
       issues.push({
-        id: `${repoData.nameWithOwner}#${node.number}`,
+        id: issueId,
         number: node.number,
         title: node.title,
         summary: summarizeBody(node.bodyText),
@@ -312,8 +328,8 @@ async function main() {
 
     repositories.push({
       fullName: repoData.nameWithOwner,
-      owner: entry.owner,
-      repo: entry.repo,
+      owner: canonicalOwner || entry.owner,
+      repo: canonicalRepo || entry.repo,
       description: repoData.description || entry.notes || '',
       url: repoData.url,
       language,

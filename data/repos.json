@@ -77,13 +77,6 @@
     "notes": "Base de conhecimento e guias da comunidade Python Brasil."
   },
   {
-    "owner": "pythonbrasil",
-    "repo": "pythonbrasil.github.io",
-    "category": "documentacao",
-    "locale": "pt-BR",
-    "notes": "Site institucional mantido pela comunidade Python Brasil."
-  },
-  {
     "owner": "nodebr",
     "repo": "nodebr",
     "category": "documentacao",
