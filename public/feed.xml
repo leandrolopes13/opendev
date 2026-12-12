@@ -7,150 +7,206 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Sat, 12 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:07:27 GMT</lastBuildDate>
     <item>
-      <title>[BrasilAPI/BrasilAPI #614] Validar dígito verificador de NCM com zeros à esquerda no endpoint /ncm/v1</title>
-      <link>https://github.com/BrasilAPI/BrasilAPI/issues/614</link>
-      <guid isPermaLink="true">https://github.com/BrasilAPI/BrasilAPI/issues/614</guid>
-      <pubDate>Sat, 12 Dec 2026 09:15:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Consultas com códigos NCM iniciados por zero retornam 404 antes da normalização de 8 dígitos. Inclui caso de teste unitário simples. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[filipedeschamps/tabnews.com.br #1842] Adicionar atalho de teclado Esc para fechar diálogo de confirmação de exclusão</title>
-      <link>https://github.com/filipedeschamps/tabnews.com.br/issues/1842</link>
-      <guid isPermaLink="true">https://github.com/filipedeschamps/tabnews.com.br/issues/1842</guid>
-      <pubDate>Sat, 12 Dec 2026 10:30:00 GMT</pubDate>
-      <category>JavaScript</category>
-      <description>O modal de confirmação de exclusão de comentário não responde à tecla Escape nem devolve o foco ao botão disparador. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1120] Cobrir parser de datas por extenso com testes parametrizados para meses em minúsculo</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1120</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1120</guid>
-      <pubDate>Fri, 11 Dec 2026 15:20:00 GMT</pubDate>
+      <title>[okfn-brasil/querido-diario-api #41] List PostgreSQL library as requirement</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/41</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/41</guid>
+      <pubDate>Thu, 10 Dec 2026 12:26:44 GMT</pubDate>
       <category>Python</category>
-      <description>Alguns diários municipais publicam datas como &apos;12 de dezembro de 2026&apos; sem maiúscula inicial; adicionar casos em tests/test_dates.py. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>The psycopg2 package listed in requirements.txt needs libpq-dev (and similar packages) to be installed. It would be nice to list libpq-dev as a development dependency.... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[AbacatePay/abacatepay-nodejs-sdk #47] Exportar tipo CustomerMetadata no entrypoint principal de tipos do pacote</title>
-      <link>https://github.com/AbacatePay/abacatepay-nodejs-sdk/issues/47</link>
-      <guid isPermaLink="true">https://github.com/AbacatePay/abacatepay-nodejs-sdk/issues/47</guid>
-      <pubDate>Fri, 11 Dec 2026 09:50:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O tipo já existe internamente em src/types/customer.ts, mas não está reexportado em src/index.ts para quem usa TypeScript estrito. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[BrasilAPI/BrasilAPI #619] Padronizar mensagem de erro 400 quando o CEP informado contém letras</title>
-      <link>https://github.com/BrasilAPI/BrasilAPI/issues/619</link>
-      <guid isPermaLink="true">https://github.com/BrasilAPI/BrasilAPI/issues/619</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Alinhar o payload de erro do endpoint /cep/v2 ao schema usado no /cep/v1 com campo errors detalhado. (TypeScript · Atenção: @mariana-dev demonstrou interesse recente.)</description>
-    </item>
-    <item>
-      <title>[vuejs-br/docs-next #318] Revisar tradução dos exemplos de código na página de Watchers</title>
-      <link>https://github.com/vuejs-br/docs-next/issues/318</link>
-      <guid isPermaLink="true">https://github.com/vuejs-br/docs-next/issues/318</guid>
-      <pubDate>Wed, 09 Dec 2026 20:10:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Manter os comentários de código e textos de interface em português natural conforme o glossário do projeto. (Markdown · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[he4rt/4noobs #412] Corrigir links relativos quebrados no índice de Git4Noobs</title>
-      <link>https://github.com/he4rt/4noobs/issues/412</link>
-      <guid isPermaLink="true">https://github.com/he4rt/4noobs/issues/412</guid>
-      <pubDate>Tue, 08 Dec 2026 14:30:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Três seções apontam para caminhos antigos após reorganização da pasta de exercícios práticos. (Markdown · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[filipedeschamps/tabnews.com.br #1849] Exibir contagem de resultados na página de busca vazia antes de digitar</title>
-      <link>https://github.com/filipedeschamps/tabnews.com.br/issues/1849</link>
-      <guid isPermaLink="true">https://github.com/filipedeschamps/tabnews.com.br/issues/1849</guid>
-      <pubDate>Fri, 11 Dec 2026 12:10:00 GMT</pubDate>
-      <category>JavaScript</category>
-      <description>Evitar mostrar texto de zero resultados quando o campo de pesquisa ainda não foi submetido. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[devhatt/pet-dex-frontend #93] Adicionar atributo alt descritivo às miniaturas da galeria de adoção</title>
-      <link>https://github.com/devhatt/pet-dex-frontend/issues/93</link>
-      <guid isPermaLink="true">https://github.com/devhatt/pet-dex-frontend/issues/93</guid>
-      <pubDate>Mon, 07 Dec 2026 21:15:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>As fotos secundárias da página de detalhes do pet renderizam alt vazio mesmo quando o nome e porte estão disponíveis. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1128] Documentar passo a passo de execução dos spiders com Docker Compose no Windows</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1128</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1128</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:00 GMT</pubDate>
-      <category>Python</category>
-      <description>Incluir nota sobre line endings LF e caminho de volume no guia docs/como-contribuir.md. (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[rust-br/rust-book-pt-br #209] Uniformizar termos &apos;ownership&apos; e &apos;empréstimo&apos; no capítulo 4</title>
-      <link>https://github.com/rust-br/rust-book-pt-br/issues/209</link>
-      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/209</guid>
-      <pubDate>Sun, 06 Dec 2026 12:15:00 GMT</pubDate>
+      <title>[rust-br/rust-book-pt-br #5] Appendix E- Macros</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/5</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/5</guid>
+      <pubDate>Sat, 24 Oct 2026 13:50:02 GMT</pubDate>
       <category>Rust</category>
-      <description>Seguir a convenção do glossário na primeira menção de cada conceito no arquivo ch04-02-references-and-borrowing.md. (Rust · Sem PR aberto e sem reserva recente.)</description>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[vuejs-br/docs-next #324] Atualizar links da seção de ecossistema para apontar à versão estável do Pinia</title>
-      <link>https://github.com/vuejs-br/docs-next/issues/324</link>
-      <guid isPermaLink="true">https://github.com/vuejs-br/docs-next/issues/324</guid>
-      <pubDate>Sat, 05 Dec 2026 18:20:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Duas referências ainda apontam para o domínio antigo de documentação da biblioteca de estado. (Markdown · Sem PR aberto e sem reserva recente.)</description>
+      <title>[rust-br/rust-book-pt-br #7] Chapter 19 - Advanced Features</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/7</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/7</guid>
+      <pubDate>Sat, 24 Oct 2026 13:49:58 GMT</pubDate>
+      <category>Rust</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[pythonbrasil/wiki #154] Atualizar lista de grupos Python locais ativos no estado de Pernambuco e Ceará</title>
-      <link>https://github.com/pythonbrasil/wiki/issues/154</link>
-      <guid isPermaLink="true">https://github.com/pythonbrasil/wiki/issues/154</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <title>[rust-br/rust-book-pt-br #12] Chapter 14 - More about cargo and crates.io</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/12</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/12</guid>
+      <pubDate>Sat, 24 Oct 2026 13:49:53 GMT</pubDate>
+      <category>Rust</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1442] Tutorial primeiro scraper</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1442</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1442</guid>
+      <pubDate>Sat, 02 May 2026 22:50:01 GMT</pubDate>
       <category>Python</category>
-      <description>Incluir links atualizados para os canais públicos da PUG-PE e PUG-CE na página de comunidades regionais. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[he4rt/4noobs #419] Adicionar seção de ambientes virtuais com venv no guia Python4Noobs</title>
-      <link>https://github.com/he4rt/4noobs/issues/419</link>
-      <guid isPermaLink="true">https://github.com/he4rt/4noobs/issues/419</guid>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Criar exemplo curto mostrando criação e ativação de ambiente virtual no Linux, macOS e Windows. (Markdown · Atenção: @lucas-br demonstrou interesse recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/serenata-de-amor #542] Formatar valores monetários da tabela de reembolsos com separador de milhar pt-BR</title>
-      <link>https://github.com/okfn-brasil/serenata-de-amor/issues/542</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/serenata-de-amor/issues/542</guid>
-      <pubDate>Thu, 03 Dec 2026 15:45:00 GMT</pubDate>
+      <title>[okfn-brasil/querido-diario #1434] Criar tutoriais de Getting Started</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1434</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1434</guid>
+      <pubDate>Mon, 23 Mar 2026 17:29:29 GMT</pubDate>
       <category>Python</category>
-      <description>Na listagem resumida de despesas, os valores ainda são exibidos com ponto decimal americano. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>🎯 Objetivo [BAIXO] Criar tutoriais de Getting Started - querido-diario 📋 Contexto Conforme plano de documentação do Querido Diário (Sprint 2026-Q1). 🔗 Sub-issues (A... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[pythonbrasil/wiki #158] Revisar ortografia e exemplos da página sobre boas práticas com pytest</title>
-      <link>https://github.com/pythonbrasil/wiki/issues/158</link>
-      <guid isPermaLink="true">https://github.com/pythonbrasil/wiki/issues/158</guid>
-      <pubDate>Wed, 02 Dec 2026 16:30:00 GMT</pubDate>
+      <title>[okfn-brasil/querido-diario #1445] Traduzir tutoriais</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1445</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1445</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
       <category>Python</category>
-      <description>Atualizar fixture de exemplo para sintaxe moderna e remover menções a versões antigas sem suporte. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[nodebr/nodebr #191] Incluir instrução de uso do test runner nativo node --test no README</title>
-      <link>https://github.com/nodebr/nodebr/issues/191</link>
-      <guid isPermaLink="true">https://github.com/nodebr/nodebr/issues/191</guid>
-      <pubDate>Tue, 01 Dec 2026 10:30:00 GMT</pubDate>
-      <category>JavaScript</category>
-      <description>Adicionar seção rápida mostrando como rodar os testes de exemplo sem instalar dependências extras. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[GusFurtado/DadosAbertosBrasil #88] Tratar timeout HTTP com mensagem amigável em consultas do módulo IBGE</title>
-      <link>https://github.com/GusFurtado/DadosAbertosBrasil/issues/88</link>
-      <guid isPermaLink="true">https://github.com/GusFurtado/DadosAbertosBrasil/issues/88</guid>
-      <pubDate>Sun, 29 Nov 2026 13:20:00 GMT</pubDate>
+      <title>[okfn-brasil/querido-diario #1440] Traduzir para EN-US</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1440</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1440</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:33 GMT</pubDate>
       <category>Python</category>
-      <description>Quando o portal do IBGE demora mais de 10s, a exceção crua de urllib vaza para o usuário final. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1439] Criar diagramas</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1439</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1439</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:31 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1438] Documentar templates disponíveis</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1438</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1438</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:28 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1437] Documentar adição de scrapers</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1437</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1437</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:25 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1436] Documentar fluxo de scraping</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1436</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1436</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:22 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1435] Documentar estrutura Scrapy</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1435</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1435</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:20 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #104] Adicionar exemplos JavaScript</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/104</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/104</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:55 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #94 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #103] Adicionar exemplos Python</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/103</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/103</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:52 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #94 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #102] Adicionar exemplos cURL</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/102</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/102</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:49 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #94 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #101] Criar EXAMPLES.md</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/101</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/101</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:47 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #94 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #100] Traduzir para EN-US</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/100</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/100</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:44 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #99] Criar diagramas</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/99</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/99</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:41 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #98] Documentar fluxo de requisições</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/98</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/98</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:38 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #97] Documentar endpoints da API</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/97</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/97</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:36 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #96] Documentar integração ElasticSearch</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/96</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/96</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:33 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-api #95] Documentar estrutura FastAPI</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/95</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/95</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:30 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #93 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-frontend #397] Documentar exemplos</title>
+      <link>https://github.com/okfn-brasil/querido-diario-frontend/issues/397</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-frontend/issues/397</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:28 GMT</pubDate>
+      <category>HTML</category>
+      <description>Parent Issue: #387 (HTML · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario-frontend #396] Adicionar exemplo de integração API</title>
+      <link>https://github.com/okfn-brasil/querido-diario-frontend/issues/396</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-frontend/issues/396</guid>
+      <pubDate>Sun, 15 Mar 2026 16:52:25 GMT</pubDate>
+      <category>HTML</category>
+      <description>Parent Issue: #387 (HTML · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
