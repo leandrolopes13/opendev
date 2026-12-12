@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -65,6 +65,12 @@ export async function generateFeedsAndBadges(radarInput) {
   await writeFile(FEED_PATH, feedXml, 'utf8');
 
   await mkdir(BADGES_DIR, { recursive: true });
+  const existingBadges = await readdir(BADGES_DIR);
+  for (const file of existingBadges) {
+    if (file.endsWith('.json')) {
+      await rm(resolve(BADGES_DIR, file), { force: true });
+    }
+  }
   const summaryBadge = {
     schemaVersion: 1,
     label: 'OpenDev',

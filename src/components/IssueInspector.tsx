@@ -212,6 +212,7 @@ export function IssueInspector({
         <div className="readiness-block inspector-animate">
           <div className="block-label">
             Contexto · {issue.language} ·{' '}
+            {issue.repoSource === 'curado' ? 'Curado' : 'Descoberto'} ·{' '}
             <span className="num">{formatCompact(issue.repoStars)}</span> estrelas · push{' '}
             {formatRelativeAge(issue.repoPushedAt, referenceIso).toLowerCase()}
           </div>

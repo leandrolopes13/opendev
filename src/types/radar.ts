@@ -2,12 +2,16 @@ export type ViewId = 'issues' | 'panorama' | 'repositorios' | 'salvas';
 
 export type IssueCategory = 'codigo' | 'documentacao';
 
+export type RepoSource = 'curado' | 'descoberto';
+
 export type SortOption = 'recentes' | 'menos-comentarios' | 'mais-estrelas';
 
 export type SavedStage = 'salva' | 'fork-local' | 'pr-aberto';
 
 export interface RadarSummary {
   trackedRepos: number;
+  curatedRepos: number;
+  discoveredRepos: number;
   activeRepos: number;
   trackedIssues: number;
   freeIssues: number;
@@ -26,6 +30,7 @@ export interface RadarRepository {
   url: string;
   language: string;
   category: IssueCategory;
+  source: RepoSource;
   locale: string;
   stars: number;
   license: string;
@@ -47,6 +52,7 @@ export interface RadarIssue {
   url: string;
   repoFullName: string;
   repoUrl: string;
+  repoSource: RepoSource;
   language: string;
   category: IssueCategory;
   labels: string[];

@@ -4,8 +4,10 @@ import { generateFeedsAndBadges } from './generate-feeds.mjs';
 
 const ROOT = process.cwd();
 const REPOS_PATH = resolve(ROOT, 'data/repos.json');
+const BLOCKLIST_PATH = resolve(ROOT, 'data/blocklist.json');
 const RADAR_PATH = resolve(ROOT, 'public/data/radar.json');
 const GRAPHQL_URL = 'https://api.github.com/graphql';
+const MAX_DISCOVERED_REPOS = 60;
 
 const TARGET_LABELS = [
   'good first issue',
@@ -121,6 +123,31 @@ const REPO_QUERY = `
   }
 `;
 
+const DISCOVER_QUERY = `
+  query DiscoverRepos($q: String!, $first: Int!) {
+    search(query: $q, type: REPOSITORY, first: $first) {
+      nodes {
+        ... on Repository {
+          nameWithOwner
+          owner {
+            login
+          }
+          name
+          description
+          stargazerCount
+          pushedAt
+          isArchived
+          isFork
+          isPrivate
+          primaryLanguage {
+            name
+          }
+        }
+      }
+    }
+  }
+`;
+
 function summarizeBody(bodyText) {
   const clean = String(bodyText || '')
     .replace(/\s+/g, ' ')
@@ -174,7 +201,20 @@ function classifyIssue(repoCategory, labels) {
   return 'codigo';
 }
 
-async function queryGitHub(token, variables) {
+function inferDiscoveredCategory(language, description) {
+  const lang = String(language || '').toLowerCase();
+  const desc = String(description || '').toLowerCase();
+  if (
+    lang === 'markdown' ||
+    lang === 'mdx' ||
+    /\b(tradu[çc][aã]o|documenta[çc][aã]o|guia|awesome|handbook|wiki)\b/i.test(desc)
+  ) {
+    return 'documentacao';
+  }
+  return 'codigo';
+}
+
+async function graphqlRequest(token, query, variables) {
   const response = await fetch(GRAPHQL_URL, {
     method: 'POST',
     headers: {
@@ -182,7 +222,7 @@ async function queryGitHub(token, variables) {
       'Content-Type': 'application/json',
       'User-Agent': 'opendev-radar-bot',
     },
-    body: JSON.stringify({ query: REPO_QUERY, variables }),
+    body: JSON.stringify({ query, variables }),
   });
 
   if (!response.ok) {
@@ -194,7 +234,57 @@ async function queryGitHub(token, variables) {
   if (payload.errors?.length) {
     throw new Error(payload.errors.map((e) => e.message).join('; '));
   }
-  return payload.data.repository;
+  return payload.data;
+}
+
+async function queryGitHub(token, variables) {
+  const data = await graphqlRequest(token, REPO_QUERY, variables);
+  return data.repository;
+}
+
+async function discoverBrazilianRepos(token, curatedSlugs, blocklistSlugs, nowMs) {
+  const cutoffDate = new Date(nowMs - 120 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const queries = [
+    `topic:brasil good-first-issues:>=1 archived:false fork:false stars:>=15 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:brazil good-first-issues:>=1 archived:false fork:false stars:>=15 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:pt-br good-first-issues:>=1 archived:false fork:false stars:>=10 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:portugues good-first-issues:>=1 archived:false fork:false stars:>=10 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:brasil help-wanted-issues:>=1 archived:false fork:false stars:>=20 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:brazil help-wanted-issues:>=1 archived:false fork:false stars:>=20 pushed:>=${cutoffDate} sort:updated-desc`,
+    `topic:dados-abertos good-first-issues:>=1 archived:false fork:false stars:>=10 pushed:>=${cutoffDate} sort:updated-desc`,
+    `brasil in:description,topics good-first-issues:>=1 archived:false fork:false stars:>=25 pushed:>=${cutoffDate} sort:updated-desc`,
+  ];
+
+  const discoveredMap = new Map();
+
+  for (const q of queries) {
+    try {
+      const data = await graphqlRequest(token, DISCOVER_QUERY, { q, first: 25 });
+      for (const node of data?.search?.nodes || []) {
+        if (!node?.nameWithOwner || node.isArchived || node.isFork || node.isPrivate) continue;
+        const lower = node.nameWithOwner.toLowerCase();
+        if (curatedSlugs.has(lower) || blocklistSlugs.has(lower)) continue;
+
+        if (!discoveredMap.has(lower)) {
+          discoveredMap.set(lower, {
+            owner: node.owner?.login || node.nameWithOwner.split('/')[0],
+            repo: node.name || node.nameWithOwner.split('/')[1],
+            category: inferDiscoveredCategory(node.primaryLanguage?.name, node.description),
+            locale: 'pt-BR',
+            notes: node.description || '',
+            stars: node.stargazerCount || 0,
+            source: 'descoberto',
+          });
+        }
+      }
+    } catch (error) {
+      console.warn(`Aviso na descoberta (${q.slice(0, 40)}...): ${error.message}`);
+    }
+  }
+
+  return Array.from(discoveredMap.values())
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, MAX_DISCOVERED_REPOS);
 }
 
 async function main() {
@@ -212,7 +302,21 @@ async function main() {
     process.exit(1);
   }
 
-  const registry = JSON.parse(await readFile(REPOS_PATH, 'utf8'));
+  const curatedRegistry = JSON.parse(await readFile(REPOS_PATH, 'utf8')).map((entry) => ({
+    ...entry,
+    source: 'curado',
+  }));
+
+  let blocklistSlugs = new Set();
+  try {
+    const blocklist = JSON.parse(await readFile(BLOCKLIST_PATH, 'utf8'));
+    if (Array.isArray(blocklist)) {
+      blocklistSlugs = new Set(blocklist.map((item) => String(item).toLowerCase()));
+    }
+  } catch {
+    blocklistSlugs = new Set();
+  }
+
   let previousHistory = [];
   try {
     const previousRadar = JSON.parse(await readFile(RADAR_PATH, 'utf8'));
@@ -227,12 +331,28 @@ async function main() {
   const nowMs = Date.parse(nowIso);
   const thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
 
+  const curatedSlugs = new Set(
+    curatedRegistry.map((entry) => `${entry.owner}/${entry.repo}`.toLowerCase())
+  );
+
+  const discoveredRegistry = await discoverBrazilianRepos(
+    token,
+    curatedSlugs,
+    blocklistSlugs,
+    nowMs
+  );
+  console.log(
+    `Catálogo: ${curatedRegistry.length} curados + ${discoveredRegistry.length} descobertos candidatos.`
+  );
+
+  const combinedRegistry = [...curatedRegistry, ...discoveredRegistry];
+
   const repositories = [];
   const issues = [];
   const seenRepos = new Set();
   const seenIssueIds = new Set();
 
-  for (const entry of registry) {
+  for (const entry of combinedRegistry) {
     let repoData;
     try {
       repoData = await queryGitHub(token, {
@@ -253,6 +373,9 @@ async function main() {
     }
 
     const canonicalLower = repoData.nameWithOwner.toLowerCase();
+    if (blocklistSlugs.has(canonicalLower)) {
+      continue;
+    }
     if (seenRepos.has(canonicalLower)) {
       console.warn(
         `Aviso: ${entry.owner}/${entry.repo} redireciona para ${repoData.nameWithOwner} (já coletado). Pulando.`
@@ -280,6 +403,7 @@ async function main() {
 
     let trackedForRepo = 0;
     let freeForRepo = 0;
+    const repoIssues = [];
 
     for (const node of repoData.issues?.nodes || []) {
       const labelNames = (node.labels?.nodes || []).map((l) => l.name);
@@ -297,7 +421,7 @@ async function main() {
       trackedForRepo += 1;
       if (isFree) freeForRepo += 1;
 
-      issues.push({
+      repoIssues.push({
         id: issueId,
         number: node.number,
         title: node.title,
@@ -305,6 +429,7 @@ async function main() {
         url: node.url,
         repoFullName: repoData.nameWithOwner,
         repoUrl: repoData.url,
+        repoSource: entry.source,
         language,
         category: classifyIssue(entry.category, labelNames),
         labels: labelNames.slice(0, 4),
@@ -326,6 +451,12 @@ async function main() {
       });
     }
 
+    if (entry.source === 'descoberto' && trackedForRepo === 0) {
+      continue;
+    }
+
+    issues.push(...repoIssues);
+
     repositories.push({
       fullName: repoData.nameWithOwner,
       owner: canonicalOwner || entry.owner,
@@ -334,6 +465,7 @@ async function main() {
       url: repoData.url,
       language,
       category: entry.category,
+      source: entry.source,
       locale: entry.locale || 'pt-BR',
       stars: repoData.stargazerCount || 0,
       license: repoData.licenseInfo?.spdxId || 'Sem licença',
@@ -357,8 +489,13 @@ async function main() {
   const languagesSet = new Set(issues.map((i) => i.language).filter(Boolean));
   const freeIssuesList = issues.filter((i) => i.isFree);
   const claimedCount = freeIssuesList.filter((i) => i.hasRecentClaim).length;
+  const curatedReposCount = repositories.filter((r) => r.source === 'curado').length;
+  const discoveredReposCount = repositories.filter((r) => r.source === 'descoberto').length;
+
   const summary = {
     trackedRepos: repositories.length,
+    curatedRepos: curatedReposCount,
+    discoveredRepos: discoveredReposCount,
     activeRepos: repositories.filter(
       (r) => !r.isArchived && nowMs - Date.parse(r.pushedAt) <= thirtyDaysMs
     ).length,
@@ -392,7 +529,7 @@ async function main() {
   await writeFile(RADAR_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
   const feedResult = await generateFeedsAndBadges(output);
   console.log(
-    `Atualizado public/data/radar.json: ${summary.trackedRepos} repositórios, ${summary.freeIssues} issues livres (${summary.cleanFreeIssues} sem reserva), ${feedResult.badgesCount} badges.`
+    `Atualizado public/data/radar.json: ${summary.trackedRepos} repositórios (${summary.curatedRepos} curados, ${summary.discoveredRepos} descobertos), ${summary.freeIssues} issues livres (${summary.cleanFreeIssues} sem reserva), ${feedResult.badgesCount} badges.`
   );
 }
 

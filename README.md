@@ -13,7 +13,7 @@ Radar open-source de **good first issues** em português e projetos brasileiros 
 Sem servidor externo, banco de dados pago ou chaves privadas:
 
 - **GitHub Pages** hospeda toda a aplicação estática (`base: './'`) com roteamento por hash (`#issues`, `#panorama`, `#repositorios`, `#salvas`).
-- **GitHub Actions** consulta a GraphQL API oficial do GitHub a cada 6 horas usando apenas `GITHUB_TOKEN`, atualiza [radar.json](public/data/radar.json), gera o feed RSS [feed.xml](public/feed.xml) e atualiza os endpoints de badges em `public/badges/`.
+- **GitHub Actions** consulta a GraphQL API oficial do GitHub a cada 6 horas usando apenas `GITHUB_TOKEN`, combina a lista curada em [repos.json](data/repos.json) com descoberta automática de até 60 repositórios brasileiros ativos (`topic:brasil`, `topic:brazil`, `topic:pt-br`, `topic:portugues`, `topic:dados-abertos`, ignorando itens de [blocklist.json](data/blocklist.json)), atualiza [radar.json](public/data/radar.json), gera o feed RSS [feed.xml](public/feed.xml) e atualiza os endpoints de badges em `public/badges/`.
 - **GitHub Issue Forms → PR automático** permite que qualquer pessoa sugira um novo repositório via formulário e gere um Pull Request validado em `data/repos.json`.
 - **`localStorage` no navegador** guarda sua fila pessoal, checklist de 3 etapas, anotações e texto pronto para compartilhar seu PR.
 

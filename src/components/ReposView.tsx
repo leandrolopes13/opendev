@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Award, ExternalLink, RotateCcw } from 'lucide-react';
-import type { RadarData } from '../types/radar';
+import type { RadarData, RepoSource } from '../types/radar';
 import { getBadgeMarkdown, getSuggestRepoUrl } from '../config';
 import { formatCompact, formatInt, formatRelativeAge } from '../utils/format';
 
@@ -18,6 +18,7 @@ export function ReposView({
   onNotify,
 }: ReposViewProps) {
   const [languageFilter, setLanguageFilter] = useState('todas');
+  const [sourceFilter, setSourceFilter] = useState<'todos' | RepoSource>('todos');
 
   const languages = useMemo(() => {
     const set = new Set(data.repositories.map((r) => r.language));
@@ -28,6 +29,7 @@ export function ReposView({
     const query = searchQuery.trim().toLowerCase();
     return data.repositories
       .filter((repo) => {
+        if (sourceFilter !== 'todos' && repo.source !== sourceFilter) return false;
         if (languageFilter !== 'todas' && repo.language !== languageFilter) return false;
         if (query) {
           const text = `${repo.fullName} ${repo.description} ${repo.language}`.toLowerCase();
@@ -36,7 +38,7 @@ export function ReposView({
         return true;
       })
       .sort((a, b) => b.freeIssuesCount - a.freeIssuesCount || b.stars - a.stars);
-  }, [data.repositories, languageFilter, searchQuery]);
+  }, [data.repositories, languageFilter, sourceFilter, searchQuery]);
 
   const handleCopyBadge = async (owner: string, repo: string) => {
     const markdown = getBadgeMarkdown(owner, repo);
@@ -48,14 +50,17 @@ export function ReposView({
     }
   };
 
+  const hasFilters = languageFilter !== 'todas' || sourceFilter !== 'todos';
+
   return (
     <section aria-labelledby="repos-heading">
       <div className="title-row">
         <div>
           <h1 id="repos-heading">Repositórios monitorados</h1>
           <p className="title-sub">
-            Projetos brasileiros com verificação de PRs mergeados nos últimos 30 dias e badge
-            pronto para README via Shields.io.
+            <span className="num">{formatInt(data.summary.curatedRepos)}</span> curados pela
+            comunidade e <span className="num">{formatInt(data.summary.discoveredRepos)}</span>{' '}
+            descobertos automaticamente via radar de tópicos PT-BR.
           </p>
         </div>
         <div className="title-actions">
@@ -86,6 +91,30 @@ export function ReposView({
           ))}
         </select>
 
+        <div className="segmented" role="group" aria-label="Origem do repositório">
+          <button
+            type="button"
+            aria-pressed={sourceFilter === 'todos'}
+            onClick={() => setSourceFilter('todos')}
+          >
+            Todos
+          </button>
+          <button
+            type="button"
+            aria-pressed={sourceFilter === 'curado'}
+            onClick={() => setSourceFilter('curado')}
+          >
+            Curados
+          </button>
+          <button
+            type="button"
+            aria-pressed={sourceFilter === 'descoberto'}
+            onClick={() => setSourceFilter('descoberto')}
+          >
+            Descobertos
+          </button>
+        </div>
+
         <div className="filters-spacer" />
 
         <span className="results-count num">
@@ -93,11 +122,14 @@ export function ReposView({
           {repositories.length === 1 ? 'repositório' : 'repositórios'}
         </span>
 
-        {languageFilter !== 'todas' && (
+        {hasFilters && (
           <button
             type="button"
             className="btn ghost"
-            onClick={() => setLanguageFilter('todas')}
+            onClick={() => {
+              setLanguageFilter('todas');
+              setSourceFilter('todos');
+            }}
           >
             <RotateCcw size={13} aria-hidden="true" />
             <span>Limpar</span>
@@ -108,11 +140,14 @@ export function ReposView({
       {repositories.length === 0 ? (
         <div className="empty-state">
           <h3>Nenhum repositório encontrado</h3>
-          <p>Ajuste a busca na barra superior ou limpe o filtro de linguagem.</p>
+          <p>Ajuste a busca na barra superior ou limpe os filtros de origem e linguagem.</p>
           <button
             type="button"
             className="btn"
-            onClick={() => setLanguageFilter('todas')}
+            onClick={() => {
+              setLanguageFilter('todas');
+              setSourceFilter('todos');
+            }}
           >
             Mostrar todos
           </button>
@@ -144,7 +179,11 @@ export function ReposView({
                       >
                         {repo.fullName}
                       </a>
-                      <span className="issue-meta-line">{repo.description}</span>
+                      <span className="issue-meta-line">
+                        <span>{repo.source === 'curado' ? 'Curado' : 'Descoberto'}</span>
+                        <span>·</span>
+                        <span>{repo.description}</span>
+                      </span>
                     </div>
                   </td>
                   <td className="hide-mobile">{repo.language}</td>

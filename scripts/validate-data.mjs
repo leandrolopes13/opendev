@@ -48,14 +48,23 @@ async function main() {
   );
 
   const repoMap = new Map();
+  let actualCuratedRepos = 0;
+  let actualDiscoveredRepos = 0;
+
   for (const repo of radar.repositories) {
     assert(repo.fullName && !repoMap.has(repo.fullName), `Repositório inválido ou duplicado: ${repo.fullName}`);
     assert(repo.url.startsWith('https://github.com/'), `URL inválida para repositório ${repo.fullName}`);
     assert(isIsoDate(repo.pushedAt), `pushedAt inválido em ${repo.fullName}`);
     assert(
+      repo.source === 'curado' || repo.source === 'descoberto',
+      `source inválido em ${repo.fullName}`
+    );
+    assert(
       typeof repo.recentMergedPrsCount === 'number' && repo.recentMergedPrsCount >= 0,
       `recentMergedPrsCount inválido em ${repo.fullName}`
     );
+    if (repo.source === 'curado') actualCuratedRepos += 1;
+    else actualDiscoveredRepos += 1;
     repoMap.set(repo.fullName, repo);
   }
 
@@ -71,7 +80,12 @@ async function main() {
     assert(issue.id && !issueIds.has(issue.id), `Issue duplicada ou sem id: ${issue.id}`);
     issueIds.add(issue.id);
     assert(issue.url.startsWith('https://github.com/'), `URL inválida para issue ${issue.id}`);
-    assert(repoMap.has(issue.repoFullName), `Issue ${issue.id} referencia repositório ausente: ${issue.repoFullName}`);
+    const parentRepo = repoMap.get(issue.repoFullName);
+    assert(parentRepo, `Issue ${issue.id} referencia repositório ausente: ${issue.repoFullName}`);
+    assert(
+      issue.repoSource === parentRepo.source,
+      `Issue ${issue.id} tem repoSource=${issue.repoSource}, diferente de ${parentRepo.source}`
+    );
     assert(isIsoDate(issue.createdAt) && isIsoDate(issue.updatedAt), `Datas inválidas na issue ${issue.id}`);
 
     const expectedFree = !issue.hasLinkedPr && !issue.hasAssignee;
@@ -118,6 +132,12 @@ async function main() {
   ).length;
 
   assert(radar.summary.trackedRepos === radar.repositories.length, 'summary.trackedRepos divergente');
+  assert(radar.summary.curatedRepos === actualCuratedRepos, 'summary.curatedRepos divergente');
+  assert(radar.summary.discoveredRepos === actualDiscoveredRepos, 'summary.discoveredRepos divergente');
+  assert(
+    radar.summary.curatedRepos + radar.summary.discoveredRepos === radar.summary.trackedRepos,
+    'curatedRepos + discoveredRepos diverge de trackedRepos'
+  );
   assert(radar.summary.activeRepos === actualActiveRepos, `summary.activeRepos=${radar.summary.activeRepos} diverge de ${actualActiveRepos}`);
   assert(radar.summary.trackedIssues === radar.issues.length, 'summary.trackedIssues divergente');
   assert(radar.summary.freeIssues === actualFree, `summary.freeIssues=${radar.summary.freeIssues} diverge de ${actualFree}`);
@@ -144,7 +164,7 @@ async function main() {
   assert(summaryBadge.schemaVersion === 1 && summaryBadge.label === 'OpenDev', 'public/badges/summary.json inválido.');
 
   console.log(
-    `OK: ${reposRegistry.length} no catálogo, ${radar.summary.trackedRepos} no snapshot, ${radar.summary.trackedIssues} issues (${radar.summary.freeIssues} livres; ${radar.summary.cleanFreeIssues} sem reserva).`
+    `OK: ${reposRegistry.length} no catálogo, ${radar.summary.trackedRepos} no snapshot (${radar.summary.curatedRepos} curados, ${radar.summary.discoveredRepos} descobertos), ${radar.summary.trackedIssues} issues (${radar.summary.freeIssues} livres; ${radar.summary.cleanFreeIssues} sem reserva).`
   );
 }
 

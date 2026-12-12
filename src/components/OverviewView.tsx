@@ -76,7 +76,10 @@ export function OverviewView({
             {formatInt(data.summary.activeRepos)}
             <small>/ {formatInt(data.summary.trackedRepos)}</small>
           </div>
-          <div className="kpi-note">Push recente confirmado</div>
+          <div className="kpi-note">
+            <span className="num">{formatInt(data.summary.curatedRepos)}</span> curados ·{' '}
+            <span className="num">{formatInt(data.summary.discoveredRepos)}</span> descobertos
+          </div>
         </div>
         <div className="kpi">
           <div className="kpi-label">Linguagens cobertas</div>
