@@ -30,6 +30,7 @@ export function IssuesView({
 }: IssuesViewProps) {
   const [category, setCategory] = useState<'todas' | IssueCategory>('todas');
   const [onlyFree, setOnlyFree] = useState(true);
+  const [onlyZeroComments, setOnlyZeroComments] = useState(false);
   const [sortBy, setSortBy] = useState<SortOption>('recentes');
   const [selectedIssueId, setSelectedIssueId] = useState<string | null>(null);
   const [mobileInspectorOpen, setMobileInspectorOpen] = useState(false);
@@ -47,6 +48,7 @@ export function IssuesView({
 
     const list = data.issues.filter((issue) => {
       if (onlyFree && !issue.isFree) return false;
+      if (onlyZeroComments && issue.commentsCount > 0) return false;
       if (category !== 'todas' && issue.category !== category) return false;
       if (selectedLanguage !== 'todas' && issue.language !== selectedLanguage) return false;
       if (selectedRepo && issue.repoFullName !== selectedRepo) return false;
@@ -76,7 +78,16 @@ export function IssuesView({
       }
       return Date.parse(b.updatedAt) - Date.parse(a.updatedAt);
     });
-  }, [data.issues, onlyFree, category, selectedLanguage, selectedRepo, searchQuery, sortBy]);
+  }, [
+    data.issues,
+    onlyFree,
+    onlyZeroComments,
+    category,
+    selectedLanguage,
+    selectedRepo,
+    searchQuery,
+    sortBy,
+  ]);
 
   useEffect(() => {
     if (!filteredIssues.length) {
@@ -93,8 +104,13 @@ export function IssuesView({
     [filteredIssues, selectedIssueId]
   );
 
-  const scopeFreeCount = useMemo(
-    () => filteredIssues.filter((i) => i.isFree).length,
+  const scopeCleanFreeCount = useMemo(
+    () => filteredIssues.filter((i) => i.isFree && !i.hasRecentClaim).length,
+    [filteredIssues]
+  );
+
+  const scopeClaimedCount = useMemo(
+    () => filteredIssues.filter((i) => i.isFree && i.hasRecentClaim).length,
     [filteredIssues]
   );
 
@@ -110,6 +126,7 @@ export function IssuesView({
 
   const hasActiveFilters =
     !onlyFree ||
+    onlyZeroComments ||
     category !== 'todas' ||
     selectedLanguage !== 'todas' ||
     Boolean(selectedRepo) ||
@@ -118,6 +135,7 @@ export function IssuesView({
   const handleResetFilters = () => {
     setCategory('todas');
     setOnlyFree(true);
+    setOnlyZeroComments(false);
     setSortBy('recentes');
     onClearGlobalFilters();
   };
@@ -149,10 +167,10 @@ export function IssuesView({
         <div>
           <h1 id="issues-heading">Fila de issues</h1>
           <p className="title-sub">
-            <span className="num">{formatInt(data.summary.freeIssues)}</span> de{' '}
-            <span className="num">{formatInt(data.summary.trackedIssues)}</span> issues estão sem PR
-            aberto em <span className="num">{formatInt(data.summary.activeRepos)}</span>{' '}
-            repositórios ativos no último mês.
+            <span className="num">{formatInt(data.summary.cleanFreeIssues)}</span> issues sem PR e
+            sem reserva recente em{' '}
+            <span className="num">{formatInt(data.summary.activeRepos)}</span> repositórios ativos
+            no último mês.
           </p>
         </div>
         <div className="title-actions">
@@ -170,16 +188,14 @@ export function IssuesView({
 
       <div className="kpis" role="region" aria-label="Resumo da fila atual">
         <div className="kpi">
-          <div className="kpi-label">Issues livres no recorte</div>
-          <div className="kpi-value num">{formatInt(scopeFreeCount)}</div>
-          <div className="kpi-note positive">Sem PR e sem responsável</div>
+          <div className="kpi-label">Livres sem reserva</div>
+          <div className="kpi-value num">{formatInt(scopeCleanFreeCount)}</div>
+          <div className="kpi-note positive">Sem PR, assignee ou pedido</div>
         </div>
         <div className="kpi">
-          <div className="kpi-label">Issues no recorte</div>
-          <div className="kpi-value num">{formatInt(filteredIssues.length)}</div>
-          <div className="kpi-note">
-            <span className="num">{formatInt(data.summary.linkedPrIssues)}</span> com PR excluídas por padrão
-          </div>
+          <div className="kpi-label">Com interesse recente</div>
+          <div className="kpi-value num">{formatInt(scopeClaimedCount)}</div>
+          <div className="kpi-note">Comentário pedindo a tarefa</div>
         </div>
         <div className="kpi">
           <div className="kpi-label">Repositórios visíveis</div>
@@ -187,7 +203,9 @@ export function IssuesView({
             {formatInt(scopeReposCount)}
             <small>/ {formatInt(data.summary.trackedRepos)}</small>
           </div>
-          <div className="kpi-note">Comunidade PT-BR</div>
+          <div className="kpi-note">
+            <span className="num">{formatInt(data.summary.linkedPrIssues)}</span> com PR ocultas
+          </div>
         </div>
         <div className="kpi">
           <div className="kpi-label">Documentação e guias</div>
@@ -245,6 +263,16 @@ export function IssuesView({
           <span>Somente sem PR</span>
         </label>
 
+        <label className="switch-label">
+          <input
+            type="checkbox"
+            className="switch"
+            checked={onlyZeroComments}
+            onChange={(e) => setOnlyZeroComments(e.target.checked)}
+          />
+          <span>Zero comentários</span>
+        </label>
+
         {selectedRepo && (
           <span className="pill">
             Repo: <span className="mono">{selectedRepo}</span>
@@ -283,8 +311,8 @@ export function IssuesView({
             <div className="empty-state">
               <h3>Nenhuma issue corresponde a estes filtros</h3>
               <p>
-                Tente remover o filtro de repositório, trocar a linguagem ou exibir issues que já
-                possuem PR em andamento.
+                Tente remover o filtro de repositório, desativar "Zero comentários" ou exibir issues
+                que já possuem PR em andamento.
               </p>
               <button type="button" className="btn" onClick={handleResetFilters}>
                 Restaurar filtros padrão
@@ -304,6 +332,17 @@ export function IssuesView({
                 <tbody>
                   {filteredIssues.map((issue, idx) => {
                     const isSelected = selectedIssue?.id === issue.id;
+                    const pillClass = !issue.isFree
+                      ? 'pill'
+                      : issue.hasRecentClaim
+                        ? 'pill warn'
+                        : 'pill pos';
+                    const pillText = !issue.isFree
+                      ? 'PR aberto'
+                      : issue.hasRecentClaim
+                        ? 'Interesse recente'
+                        : 'Livre';
+
                     return (
                       <tr
                         key={issue.id}
@@ -322,7 +361,7 @@ export function IssuesView({
                               </span>
                               <span>·</span>
                               <span
-                                className={`lang-dot${issue.isFree ? '' : ' muted'}`}
+                                className={`lang-dot${issue.isFree && !issue.hasRecentClaim ? '' : ' muted'}`}
                                 aria-hidden="true"
                               />
                               <span>{issue.language}</span>
@@ -334,9 +373,7 @@ export function IssuesView({
                           {formatRelativeAge(issue.updatedAt, data.generatedAt)}
                         </td>
                         <td className="cell-status">
-                          <span className={`pill${issue.isFree ? ' pos' : ''}`}>
-                            {issue.isFree ? 'Livre' : 'PR aberto'}
-                          </span>
+                          <span className={pillClass}>{pillText}</span>
                         </td>
                       </tr>
                     );

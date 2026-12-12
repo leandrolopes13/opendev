@@ -16,36 +16,53 @@ function isIsoDate(value) {
 async function main() {
   const reposRaw = await readFile(resolve(ROOT, 'data/repos.json'), 'utf8');
   const radarRaw = await readFile(resolve(ROOT, 'public/data/radar.json'), 'utf8');
+  const feedRaw = await readFile(resolve(ROOT, 'public/feed.xml'), 'utf8');
+  const summaryBadgeRaw = await readFile(resolve(ROOT, 'public/badges/summary.json'), 'utf8');
 
   const reposRegistry = JSON.parse(reposRaw);
   const radar = JSON.parse(radarRaw);
+  const summaryBadge = JSON.parse(summaryBadgeRaw);
 
-  assert(Array.isArray(reposRegistry) && reposRegistry.length > 0, 'data/repos.json deve conter uma lista não vazia.');
+  assert(
+    Array.isArray(reposRegistry) && reposRegistry.length > 0,
+    'data/repos.json deve conter uma lista não vazia.'
+  );
   const seenRegistry = new Set();
   for (const entry of reposRegistry) {
     assert(entry.owner && entry.repo, `Entrada inválida em data/repos.json: ${JSON.stringify(entry)}`);
     const fullName = `${entry.owner}/${entry.repo}`;
     assert(!seenRegistry.has(fullName), `Repositório duplicado em data/repos.json: ${fullName}`);
     seenRegistry.add(fullName);
-    assert(entry.category === 'codigo' || entry.category === 'documentacao', `Categoria inválida para ${fullName}`);
+    assert(
+      entry.category === 'codigo' || entry.category === 'documentacao',
+      `Categoria inválida para ${fullName}`
+    );
   }
 
   assert(isIsoDate(radar.generatedAt), 'radar.generatedAt precisa ser uma data ISO válida.');
   assert(Array.isArray(radar.repositories), 'radar.repositories deve ser um array.');
   assert(Array.isArray(radar.issues), 'radar.issues deve ser um array.');
-  assert(Array.isArray(radar.dailyHistory) && radar.dailyHistory.length > 0, 'radar.dailyHistory deve ser um array não vazio.');
+  assert(
+    Array.isArray(radar.dailyHistory) && radar.dailyHistory.length > 0,
+    'radar.dailyHistory deve ser um array não vazio.'
+  );
 
   const repoMap = new Map();
   for (const repo of radar.repositories) {
     assert(repo.fullName && !repoMap.has(repo.fullName), `Repositório inválido ou duplicado: ${repo.fullName}`);
     assert(repo.url.startsWith('https://github.com/'), `URL inválida para repositório ${repo.fullName}`);
     assert(isIsoDate(repo.pushedAt), `pushedAt inválido em ${repo.fullName}`);
+    assert(
+      typeof repo.recentMergedPrsCount === 'number' && repo.recentMergedPrsCount >= 0,
+      `recentMergedPrsCount inválido em ${repo.fullName}`
+    );
     repoMap.set(repo.fullName, repo);
   }
 
   const issueIds = new Set();
   const countsByRepo = new Map();
   let actualFree = 0;
+  let actualClaimed = 0;
   let actualLinkedPr = 0;
   let actualDocs = 0;
   const languages = new Set();
@@ -62,8 +79,16 @@ async function main() {
       issue.isFree === expectedFree,
       `Issue ${issue.id} tem isFree=${issue.isFree}, mas hasLinkedPr=${issue.hasLinkedPr} e hasAssignee=${issue.hasAssignee}`
     );
+    assert(typeof issue.hasRecentClaim === 'boolean', `hasRecentClaim deve ser boolean em ${issue.id}`);
+    if (issue.hasRecentClaim) {
+      assert(issue.isFree, `Issue ${issue.id} não pode ter hasRecentClaim=true quando isFree=false`);
+      assert(typeof issue.claimAuthor === 'string' && issue.claimAuthor.length > 0, `claimAuthor ausente em ${issue.id}`);
+    }
 
-    if (issue.isFree) actualFree += 1;
+    if (issue.isFree) {
+      actualFree += 1;
+      if (issue.hasRecentClaim) actualClaimed += 1;
+    }
     if (issue.hasLinkedPr) actualLinkedPr += 1;
     if (issue.category === 'documentacao') actualDocs += 1;
     if (issue.language) languages.add(issue.language);
@@ -96,6 +121,11 @@ async function main() {
   assert(radar.summary.activeRepos === actualActiveRepos, `summary.activeRepos=${radar.summary.activeRepos} diverge de ${actualActiveRepos}`);
   assert(radar.summary.trackedIssues === radar.issues.length, 'summary.trackedIssues divergente');
   assert(radar.summary.freeIssues === actualFree, `summary.freeIssues=${radar.summary.freeIssues} diverge de ${actualFree}`);
+  assert(radar.summary.claimedIssues === actualClaimed, `summary.claimedIssues=${radar.summary.claimedIssues} diverge de ${actualClaimed}`);
+  assert(
+    radar.summary.cleanFreeIssues === actualFree - actualClaimed,
+    `summary.cleanFreeIssues=${radar.summary.cleanFreeIssues} diverge de ${actualFree - actualClaimed}`
+  );
   assert(radar.summary.linkedPrIssues === actualLinkedPr, 'summary.linkedPrIssues divergente');
   assert(radar.summary.documentationIssues === actualDocs, 'summary.documentationIssues divergente');
   assert(radar.summary.languagesCount === languages.size, 'summary.languagesCount divergente');
@@ -110,8 +140,11 @@ async function main() {
     `dailyHistory último ponto (${lastSnapshot.trackedIssues}) diverge de summary.trackedIssues (${radar.summary.trackedIssues})`
   );
 
+  assert(feedRaw.includes('<rss version="2.0"'), 'public/feed.xml inválido.');
+  assert(summaryBadge.schemaVersion === 1 && summaryBadge.label === 'OpenDev', 'public/badges/summary.json inválido.');
+
   console.log(
-    `OK: ${radar.summary.trackedRepos} repositórios, ${radar.summary.trackedIssues} issues (${radar.summary.freeIssues} livres sem PR).`
+    `OK: ${reposRegistry.length} no catálogo, ${radar.summary.trackedRepos} no snapshot, ${radar.summary.trackedIssues} issues (${radar.summary.freeIssues} livres; ${radar.summary.cleanFreeIssues} sem reserva).`
   );
 }
 

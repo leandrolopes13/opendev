@@ -1,0 +1,58 @@
+name: PR automático de sugestão de repositório
+
+on:
+  issues:
+    types:
+      - opened
+      - labeled
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  process-suggestion:
+    if: contains(github.event.issue.labels.*.name, 'sugestao-repositorio')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validar repositório sugerido e atualizar data/repos.json
+        id: parse
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/parse-repo-issue.mjs
+
+      - name: Comentar na issue se inválida ou duplicada
+        if: steps.parse.outputs.status != 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          REASON: ${{ steps.parse.outputs.reason }}
+        run: |
+          gh issue comment "$ISSUE_NUM" --body "Não foi possível gerar o PR automático: $REASON"
+
+      - name: Abrir Pull Request adicionando repositório
+        if: steps.parse.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          SLUG: ${{ steps.parse.outputs.slug }}
+          BRANCH: ${{ steps.parse.outputs.branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data/repos.json
+          git commit -m "chore(repos): adicionar $SLUG"
+          git push -u origin "$BRANCH"
+          PR_URL=$(gh pr create --base main --head "$BRANCH" --title "chore(repos): adicionar $SLUG" --body "Adiciona \`$SLUG\` ao catálogo do OpenDev.\n\nCloses #$ISSUE_NUM")
+          gh issue comment "$ISSUE_NUM" --body "Repositório \`$SLUG\` validado! Pull Request aberto para revisão: $PR_URL"

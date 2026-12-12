@@ -2,16 +2,25 @@ import { useRef, useState } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import {
+  AlertCircle,
   Bookmark,
   Check,
   CheckCircle2,
   Copy,
   ExternalLink,
+  FileText,
   X,
   XCircle,
 } from 'lucide-react';
 import type { RadarIssue } from '../types/radar';
-import { buildGitCommands, formatCompact, formatRelativeAge } from '../utils/format';
+import {
+  buildClaimComment,
+  buildGitCommands,
+  buildPrTemplate,
+  formatCompact,
+  formatInt,
+  formatRelativeAge,
+} from '../utils/format';
 
 gsap.registerPlugin(useGSAP);
 
@@ -25,6 +34,8 @@ interface IssueInspectorProps {
   onCloseMobile: () => void;
 }
 
+type StarterTab = 'git' | 'templates';
+
 export function IssueInspector({
   issue,
   referenceIso,
@@ -35,7 +46,8 @@ export function IssueInspector({
   onCloseMobile,
 }: IssueInspectorProps) {
   const panelRef = useRef<HTMLElement>(null);
-  const [copied, setCopied] = useState(false);
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const [starterTab, setStarterTab] = useState<StarterTab>('git');
 
   useGSAP(
     () => {
@@ -80,24 +92,37 @@ export function IssueInspector({
   }
 
   const gitCommands = buildGitCommands(issue.repoUrl, issue.repoFullName, issue.number);
+  const claimComment = buildClaimComment(issue.number);
+  const prTemplate = buildPrTemplate(issue.number, issue.title);
 
-  const handleCopy = async () => {
+  const handleCopy = async (key: string, value: string, successText: string) => {
     try {
-      await navigator.clipboard.writeText(gitCommands);
-      setCopied(true);
-      onCopySuccess('Comandos git copiados para a área de transferência.');
-      window.setTimeout(() => setCopied(false), 1800);
+      await navigator.clipboard.writeText(value);
+      setCopiedKey(key);
+      onCopySuccess(successText);
+      window.setTimeout(() => setCopiedKey(null), 1800);
     } catch {
-      onCopySuccess('Copie manualmente o bloco de comandos abaixo.');
+      onCopySuccess('Não foi possível copiar automaticamente. Selecione o texto abaixo.');
     }
   };
 
-  const checks = [
-    { label: 'Sem PR vinculado', ok: !issue.hasLinkedPr },
-    { label: 'Sem responsável', ok: !issue.hasAssignee },
-    { label: 'Repo ativo (<30d)', ok: issue.repoActiveRecent },
-    { label: 'Guia CONTRIBUTING', ok: issue.repoHasContributing },
-  ];
+  const noReservationStatus =
+    !issue.hasAssignee && !issue.hasRecentClaim
+      ? 'ok'
+      : issue.hasRecentClaim
+        ? 'warn'
+        : 'no';
+
+  const noReservationLabel = issue.hasAssignee
+    ? 'Com responsável'
+    : issue.hasRecentClaim
+      ? `Interesse: @${issue.claimAuthor}`
+      : 'Sem reserva recente';
+
+  const prsLabel =
+    issue.repoRecentMergedPrs > 0
+      ? `${formatInt(issue.repoRecentMergedPrs)} PRs aceitos (<30d)`
+      : 'Sem merge recente';
 
   return (
     <>
@@ -135,19 +160,52 @@ export function IssueInspector({
         <div className="readiness-block inspector-animate">
           <div className="block-label">Prontidão para contribuir</div>
           <div className="readiness-grid">
-            {checks.map((check) => (
-              <div
-                key={check.label}
-                className={`readiness-cell ${check.ok ? 'ok' : 'no'}`}
-              >
-                {check.ok ? (
-                  <CheckCircle2 size={14} aria-hidden="true" />
-                ) : (
-                  <XCircle size={14} aria-hidden="true" />
-                )}
-                <span>{check.label}</span>
-              </div>
-            ))}
+            <div className={`readiness-cell ${!issue.hasLinkedPr ? 'ok' : 'no'}`}>
+              {!issue.hasLinkedPr ? (
+                <CheckCircle2 size={14} aria-hidden="true" />
+              ) : (
+                <XCircle size={14} aria-hidden="true" />
+              )}
+              <span>{!issue.hasLinkedPr ? 'Sem PR vinculado' : 'PR já vinculado'}</span>
+            </div>
+
+            <div className={`readiness-cell ${noReservationStatus}`}>
+              {noReservationStatus === 'ok' && <CheckCircle2 size={14} aria-hidden="true" />}
+              {noReservationStatus === 'warn' && <AlertCircle size={14} aria-hidden="true" />}
+              {noReservationStatus === 'no' && <XCircle size={14} aria-hidden="true" />}
+              <span>{noReservationLabel}</span>
+            </div>
+
+            <div
+              className={`readiness-cell ${issue.repoRecentMergedPrs > 0 ? 'ok' : 'warn'}`}
+            >
+              {issue.repoRecentMergedPrs > 0 ? (
+                <CheckCircle2 size={14} aria-hidden="true" />
+              ) : (
+                <AlertCircle size={14} aria-hidden="true" />
+              )}
+              <span>{prsLabel}</span>
+            </div>
+
+            <div className={`readiness-cell ${issue.repoHasContributing ? 'ok' : 'no'}`}>
+              {issue.repoHasContributing ? (
+                <CheckCircle2 size={14} aria-hidden="true" />
+              ) : (
+                <XCircle size={14} aria-hidden="true" />
+              )}
+              {issue.contributingUrl ? (
+                <a
+                  className="readiness-link"
+                  href={issue.contributingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Guia CONTRIBUTING
+                </a>
+              ) : (
+                <span>Sem CONTRIBUTING</span>
+              )}
+            </div>
           </div>
         </div>
 
@@ -167,18 +225,93 @@ export function IssueInspector({
         </div>
 
         <div className="command-box inspector-animate">
-          <div className="command-head">
-            <span>Comandos iniciais</span>
-            <button
-              type="button"
-              className="btn ghost sm"
-              onClick={handleCopy}
-            >
-              {copied ? <Check size={13} aria-hidden="true" /> : <Copy size={13} aria-hidden="true" />}
-              <span>{copied ? 'Copiado' : 'Copiar'}</span>
-            </button>
+          <div className="starter-head">
+            <div className="starter-tabs" role="tablist" aria-label="Material de apoio inicial">
+              <button
+                type="button"
+                role="tab"
+                className="starter-tab"
+                aria-selected={starterTab === 'git'}
+                onClick={() => setStarterTab('git')}
+              >
+                Comandos Git
+              </button>
+              <button
+                type="button"
+                role="tab"
+                className="starter-tab"
+                aria-selected={starterTab === 'templates'}
+                onClick={() => setStarterTab('templates')}
+              >
+                Templates PR
+              </button>
+            </div>
+
+            {starterTab === 'git' && (
+              <button
+                type="button"
+                className="btn ghost sm"
+                onClick={() =>
+                  handleCopy('git', gitCommands, 'Comandos git copiados para a área de transferência.')
+                }
+              >
+                {copiedKey === 'git' ? (
+                  <Check size={13} aria-hidden="true" />
+                ) : (
+                  <Copy size={13} aria-hidden="true" />
+                )}
+                <span>{copiedKey === 'git' ? 'Copiado' : 'Copiar'}</span>
+              </button>
+            )}
           </div>
-          <pre className="command-pre">{gitCommands}</pre>
+
+          {starterTab === 'git' ? (
+            <pre className="command-pre">{gitCommands}</pre>
+          ) : (
+            <div className="template-stack">
+              <div className="template-item">
+                <div className="template-item-head">
+                  <span>1. Pedir a issue nos comentários</span>
+                  <button
+                    type="button"
+                    className="btn ghost sm"
+                    onClick={() =>
+                      handleCopy('claim', claimComment, 'Mensagem para pedir a issue copiada.')
+                    }
+                  >
+                    {copiedKey === 'claim' ? (
+                      <Check size={13} aria-hidden="true" />
+                    ) : (
+                      <Copy size={13} aria-hidden="true" />
+                    )}
+                    <span>{copiedKey === 'claim' ? 'Copiado' : 'Copiar'}</span>
+                  </button>
+                </div>
+                <p className="template-text">{claimComment}</p>
+              </div>
+
+              <div className="template-item">
+                <div className="template-item-head">
+                  <span>2. Descrição pronta de Pull Request</span>
+                  <button
+                    type="button"
+                    className="btn ghost sm"
+                    onClick={() =>
+                      handleCopy('pr', prTemplate, 'Template de descrição de PR copiado.')
+                    }
+                  >
+                    {copiedKey === 'pr' ? (
+                      <Check size={13} aria-hidden="true" />
+                    ) : (
+                      <Copy size={13} aria-hidden="true" />
+                    )}
+                    <span>{copiedKey === 'pr' ? 'Copiado' : 'Copiar'}</span>
+                  </button>
+                </div>
+                <p className="template-text">{prTemplate}</p>
+              </div>
+            </div>
+          )}
         </div>
 
         <div className="inspector-actions inspector-animate">
@@ -200,6 +333,19 @@ export function IssueInspector({
             <ExternalLink size={14} aria-hidden="true" />
           </a>
         </div>
+
+        {issue.contributingUrl && (
+          <a
+            className="btn ghost sm inspector-animate"
+            href={issue.contributingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FileText size={13} aria-hidden="true" />
+            <span>Ler guia CONTRIBUTING do projeto</span>
+            <ExternalLink size={12} aria-hidden="true" />
+          </a>
+        )}
       </aside>
     </>
   );

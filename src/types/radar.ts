@@ -11,6 +11,8 @@ export interface RadarSummary {
   activeRepos: number;
   trackedIssues: number;
   freeIssues: number;
+  claimedIssues: number;
+  cleanFreeIssues: number;
   linkedPrIssues: number;
   documentationIssues: number;
   languagesCount: number;
@@ -29,6 +31,9 @@ export interface RadarRepository {
   license: string;
   pushedAt: string;
   hasContributing: boolean;
+  contributingUrl: string | null;
+  recentMergedPrsCount: number;
+  lastMergedPrAt: string | null;
   isArchived: boolean;
   trackedIssuesCount: number;
   freeIssuesCount: number;
@@ -48,9 +53,14 @@ export interface RadarIssue {
   commentsCount: number;
   hasLinkedPr: boolean;
   hasAssignee: boolean;
+  hasRecentClaim: boolean;
+  claimAuthor: string | null;
   isFree: boolean;
   repoActiveRecent: boolean;
   repoHasContributing: boolean;
+  contributingUrl: string | null;
+  repoRecentMergedPrs: number;
+  repoLastMergedPrAt: string | null;
   repoStars: number;
   repoPushedAt: string;
   createdAt: string;

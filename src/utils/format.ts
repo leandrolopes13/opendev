@@ -61,3 +61,29 @@ export function buildGitCommands(repoUrl: string, repoFullName: string, issueNum
   const branch = `contrib/issue-${issueNumber}`;
   return `git clone ${repoUrl}.git\ncd ${folder}\ngit checkout -b ${branch}`;
 }
+
+export function buildClaimComment(issueNumber: number): string {
+  return `Olá! Gostaria de contribuir com a issue #${issueNumber}. Posso assumir esta tarefa e enviar um Pull Request nos próximos dias?`;
+}
+
+export function buildPrTemplate(issueNumber: number, title: string): string {
+  return [
+    `## Resumo`,
+    `Resolve #${issueNumber} (${title}).`,
+    ``,
+    `## O que foi feito`,
+    `- [ ] Ajuste principal implementado conforme o escopo da issue`,
+    `- [ ] Testes ou verificação local executados sem erros`,
+    ``,
+    `Closes #${issueNumber}`,
+  ].join('\n');
+}
+
+export function buildSharePost(
+  repoFullName: string,
+  issueNumber: number,
+  issueTitle: string,
+  siteUrl: string
+): string {
+  return `Acabei de abrir um Pull Request no projeto brasileiro ${repoFullName} (#${issueNumber}: "${issueTitle}"). Encontrei a issue livre usando o OpenDev (${siteUrl}/), radar open-source criado por Leandro Lopes (PublicidadeBH).`;
+}

@@ -1,12 +1,13 @@
 # Contribuindo com o OpenDev
 
-Toda contribuição para melhorar este radar comunitário é bem-vinda — seja sugerindo novos projetos brasileiros, corrigindo bugs de interface ou aprimorando a coleta de issues.
+Projeto idealizado e mantido por **Leandro Lopes (PublicidadeBH)**. Toda contribuição para fortalecer o ecossistema open-source brasileiro é bem-vinda.
 
 ## 1. Sugerir um novo repositório
 
 Você pode fazer isso sem escrever código:
 
 1. Abra uma nova issue usando o template **Sugerir repositório brasileiro/PT-BR**.
+   O workflow automático valida se o repositório existe, está público e não está arquivado, e abre um Pull Request em `data/repos.json`.
 2. Ou edite diretamente `data/repos.json` via Pull Request seguindo o formato:
 
 ```json
@@ -29,8 +30,9 @@ Critérios recomendados:
 Antes de enviar alterações de código ou dados:
 
 ```bash
+npm run generate:feeds
 npm run validate:data
 npm run build
 ```
 
-Ambos os comandos precisam terminar sem erros para que o deploy no GitHub Pages funcione corretamente.
+Todos os comandos precisam terminar sem erros para que o deploy no GitHub Pages funcione corretamente.

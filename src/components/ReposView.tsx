@@ -1,16 +1,22 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, RotateCcw } from 'lucide-react';
+import { Award, ExternalLink, RotateCcw } from 'lucide-react';
 import type { RadarData } from '../types/radar';
-import { getSuggestRepoUrl } from '../config';
+import { getBadgeMarkdown, getSuggestRepoUrl } from '../config';
 import { formatCompact, formatInt, formatRelativeAge } from '../utils/format';
 
 interface ReposViewProps {
   data: RadarData;
   searchQuery: string;
   onOpenRepoIssues: (repoFullName: string) => void;
+  onNotify: (message: string) => void;
 }
 
-export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProps) {
+export function ReposView({
+  data,
+  searchQuery,
+  onOpenRepoIssues,
+  onNotify,
+}: ReposViewProps) {
   const [languageFilter, setLanguageFilter] = useState('todas');
 
   const languages = useMemo(() => {
@@ -32,14 +38,24 @@ export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProp
       .sort((a, b) => b.freeIssuesCount - a.freeIssuesCount || b.stars - a.stars);
   }, [data.repositories, languageFilter, searchQuery]);
 
+  const handleCopyBadge = async (owner: string, repo: string) => {
+    const markdown = getBadgeMarkdown(owner, repo);
+    try {
+      await navigator.clipboard.writeText(markdown);
+      onNotify(`Badge Markdown de ${owner}/${repo} copiado para o README.`);
+    } catch {
+      onNotify('Não foi possível copiar o badge automaticamente.');
+    }
+  };
+
   return (
     <section aria-labelledby="repos-heading">
       <div className="title-row">
         <div>
           <h1 id="repos-heading">Repositórios monitorados</h1>
           <p className="title-sub">
-            Lista curada e aberta via Pull Request com verificação automática de atividade e guia{' '}
-            <span className="mono">CONTRIBUTING</span>.
+            Projetos brasileiros com verificação de PRs mergeados nos últimos 30 dias e badge
+            pronto para README via Shields.io.
           </p>
         </div>
         <div className="title-actions">
@@ -108,11 +124,11 @@ export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProp
               <tr>
                 <th>Repositório</th>
                 <th className="hide-mobile">Linguagem</th>
-                <th className="hide-mobile">Licença</th>
                 <th className="n hide-mobile">Estrelas</th>
+                <th className="n hide-mobile">PRs/30d</th>
                 <th className="n hide-mobile">Último push</th>
                 <th className="n">Livres</th>
-                <th className="n hide-mobile">Ação</th>
+                <th className="n hide-mobile">Ações</th>
               </tr>
             </thead>
             <tbody>
@@ -132,8 +148,8 @@ export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProp
                     </div>
                   </td>
                   <td className="hide-mobile">{repo.language}</td>
-                  <td className="hide-mobile">{repo.license}</td>
                   <td className="n num hide-mobile">{formatCompact(repo.stars)}</td>
+                  <td className="n num hide-mobile">{formatInt(repo.recentMergedPrsCount)}</td>
                   <td className="n hide-mobile">
                     {formatRelativeAge(repo.pushedAt, data.generatedAt)}
                   </td>
@@ -143,13 +159,24 @@ export function ReposView({ data, searchQuery, onOpenRepoIssues }: ReposViewProp
                     </span>
                   </td>
                   <td className="n hide-mobile">
-                    <button
-                      type="button"
-                      className="btn sm"
-                      onClick={() => onOpenRepoIssues(repo.fullName)}
-                    >
-                      Ver issues
-                    </button>
+                    <div className="repo-actions-cell">
+                      <button
+                        type="button"
+                        className="btn ghost sm"
+                        title="Copiar badge Markdown para README"
+                        onClick={() => void handleCopyBadge(repo.owner, repo.repo)}
+                      >
+                        <Award size={13} aria-hidden="true" />
+                        <span>Badge</span>
+                      </button>
+                      <button
+                        type="button"
+                        className="btn sm"
+                        onClick={() => onOpenRepoIssues(repo.fullName)}
+                      >
+                        Ver issues
+                      </button>
+                    </div>
                   </td>
                 </tr>
               ))}

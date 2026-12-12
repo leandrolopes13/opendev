@@ -1,5 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { generateFeedsAndBadges } from './generate-feeds.mjs';
 
 const ROOT = process.cwd();
 const REPOS_PATH = resolve(ROOT, 'data/repos.json');
@@ -20,6 +21,18 @@ const TARGET_LABELS = [
   'hacktoberfest',
 ];
 
+const CLAIM_PATTERNS = [
+  /\bposso\s+(pegar|assumir|resolver|fazer|tentar|trabalhar)\b/i,
+  /\bvou\s+(pegar|assumir|resolver|fazer|trabalhar)\b/i,
+  /\bestou\s+trabalhando\b/i,
+  /\bme\s+atribu[ia]\b/i,
+  /\b(can|may|could)\s+i\s+(work|take|pick|handle|solve)\b/i,
+  /\bi('d|\s+would)?\s+like\s+to\s+(work|take|pick)\b/i,
+  /\bi('m|\s+am)\s+working\s+on\b/i,
+  /\bassign\s+(this\s+)?to\s+me\b/i,
+  /\bi\s+can\s+(take|work\s+on|solve)\s+this\b/i,
+];
+
 const REPO_QUERY = `
   query RepoRadar($owner: String!, $name: String!, $labels: [String!]) {
     repository(owner: $owner, name: $name) {
@@ -38,6 +51,15 @@ const REPO_QUERY = `
       contributingGuidelines {
         url
       }
+      pullRequests(
+        states: MERGED
+        first: 5
+        orderBy: { field: UPDATED_AT, direction: DESC }
+      ) {
+        nodes {
+          mergedAt
+        }
+      }
       issues(
         states: OPEN
         first: 25
@@ -51,8 +73,15 @@ const REPO_QUERY = `
           url
           createdAt
           updatedAt
-          comments {
+          comments(last: 5) {
             totalCount
+            nodes {
+              bodyText
+              createdAt
+              author {
+                login
+              }
+            }
           }
           assignees(first: 1) {
             totalCount
@@ -110,6 +139,28 @@ function hasActiveLinkedPr(timelineNodes) {
     }
   }
   return false;
+}
+
+function detectRecentClaim(commentNodes, nowMs) {
+  const fourteenDaysMs = 14 * 24 * 60 * 60 * 1000;
+  for (let i = (commentNodes || []).length - 1; i >= 0; i -= 1) {
+    const comment = commentNodes[i];
+    if (!comment?.bodyText || !comment?.createdAt) continue;
+    const ageMs = nowMs - Date.parse(comment.createdAt);
+    if (Number.isNaN(ageMs) || ageMs > fourteenDaysMs) continue;
+    const login = comment.author?.login || '';
+    if (login.endsWith('[bot]') || login.includes('github-actions')) continue;
+    if (CLAIM_PATTERNS.some((pattern) => pattern.test(comment.bodyText))) {
+      return {
+        hasRecentClaim: true,
+        claimAuthor: login || 'colaborador',
+      };
+    }
+  }
+  return {
+    hasRecentClaim: false,
+    claimAuthor: null,
+  };
 }
 
 function classifyIssue(repoCategory, labels) {
@@ -201,7 +252,16 @@ async function main() {
 
     const pushedAt = repoData.pushedAt || nowIso;
     const isActiveRecent = !repoData.isArchived && nowMs - Date.parse(pushedAt) <= thirtyDaysMs;
-    const hasContributing = Boolean(repoData.contributingGuidelines?.url);
+    const contributingUrl = repoData.contributingGuidelines?.url || null;
+    const hasContributing = Boolean(contributingUrl);
+    const mergedNodes = (repoData.pullRequests?.nodes || []).filter((pr) => Boolean(pr?.mergedAt));
+    const recentMergedPrsCount = mergedNodes.filter(
+      (pr) => nowMs - Date.parse(pr.mergedAt) <= thirtyDaysMs
+    ).length;
+    const lastMergedPrAt = mergedNodes.length
+      ? mergedNodes.map((pr) => pr.mergedAt).sort().at(-1) || null
+      : null;
+
     const language =
       repoData.primaryLanguage?.name ||
       (entry.category === 'documentacao' ? 'Markdown' : 'Outros');
@@ -214,6 +274,9 @@ async function main() {
       const hasLinkedPr = hasActiveLinkedPr(node.timelineItems?.nodes);
       const hasAssignee = (node.assignees?.totalCount || 0) > 0;
       const isFree = !hasLinkedPr && !hasAssignee;
+      const claim = isFree
+        ? detectRecentClaim(node.comments?.nodes, nowMs)
+        : { hasRecentClaim: false, claimAuthor: null };
 
       trackedForRepo += 1;
       if (isFree) freeForRepo += 1;
@@ -232,9 +295,14 @@ async function main() {
         commentsCount: node.comments?.totalCount || 0,
         hasLinkedPr,
         hasAssignee,
+        hasRecentClaim: claim.hasRecentClaim,
+        claimAuthor: claim.claimAuthor,
         isFree,
         repoActiveRecent: isActiveRecent,
         repoHasContributing: hasContributing,
+        contributingUrl,
+        repoRecentMergedPrs: recentMergedPrsCount,
+        repoLastMergedPrAt: lastMergedPrAt,
         repoStars: repoData.stargazerCount || 0,
         repoPushedAt: pushedAt,
         createdAt: node.createdAt,
@@ -255,6 +323,9 @@ async function main() {
       license: repoData.licenseInfo?.spdxId || 'Sem licença',
       pushedAt,
       hasContributing,
+      contributingUrl,
+      recentMergedPrsCount,
+      lastMergedPrAt,
       isArchived: Boolean(repoData.isArchived),
       trackedIssuesCount: trackedForRepo,
       freeIssuesCount: freeForRepo,
@@ -268,13 +339,17 @@ async function main() {
   issues.sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));
 
   const languagesSet = new Set(issues.map((i) => i.language).filter(Boolean));
+  const freeIssuesList = issues.filter((i) => i.isFree);
+  const claimedCount = freeIssuesList.filter((i) => i.hasRecentClaim).length;
   const summary = {
     trackedRepos: repositories.length,
     activeRepos: repositories.filter(
       (r) => !r.isArchived && nowMs - Date.parse(r.pushedAt) <= thirtyDaysMs
     ).length,
     trackedIssues: issues.length,
-    freeIssues: issues.filter((i) => i.isFree).length,
+    freeIssues: freeIssuesList.length,
+    claimedIssues: claimedCount,
+    cleanFreeIssues: freeIssuesList.length - claimedCount,
     linkedPrIssues: issues.filter((i) => i.hasLinkedPr).length,
     documentationIssues: issues.filter((i) => i.category === 'documentacao').length,
     languagesCount: languagesSet.size,
@@ -299,8 +374,9 @@ async function main() {
   };
 
   await writeFile(RADAR_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
+  const feedResult = await generateFeedsAndBadges(output);
   console.log(
-    `Atualizado public/data/radar.json: ${summary.trackedRepos} repositórios, ${summary.freeIssues} issues livres.`
+    `Atualizado public/data/radar.json: ${summary.trackedRepos} repositórios, ${summary.freeIssues} issues livres (${summary.cleanFreeIssues} sem reserva), ${feedResult.badgesCount} badges.`
   );
 }
 

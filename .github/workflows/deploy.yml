@@ -34,6 +34,9 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
+      - name: Gerar feeds RSS e badges
+        run: npm run generate:feeds
+
       - name: Validar integridade de radar.json
         run: npm run validate:data
 

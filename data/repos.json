@@ -21,6 +21,27 @@
     "notes": "Coleta e indexação aberta de diários oficiais municipais brasileiros."
   },
   {
+    "owner": "okfn-brasil",
+    "repo": "querido-diario-api",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "API pública de consultas do projeto Querido Diário."
+  },
+  {
+    "owner": "okfn-brasil",
+    "repo": "querido-diario-frontend",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Interface web aberta do Querido Diário para pesquisa em diários oficiais."
+  },
+  {
+    "owner": "okfn-brasil",
+    "repo": "serenata-de-amor",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Projeto aberto de transparência para auditoria de gastos públicos."
+  },
+  {
     "owner": "he4rt",
     "repo": "4noobs",
     "category": "documentacao",
@@ -33,6 +54,13 @@
     "category": "documentacao",
     "locale": "pt-BR",
     "notes": "Tradução oficial da documentação do Vue.js para português brasileiro."
+  },
+  {
+    "owner": "reactjs",
+    "repo": "pt-br.react.dev",
+    "category": "documentacao",
+    "locale": "pt-BR",
+    "notes": "Tradução oficial em português brasileiro da documentação do React."
   },
   {
     "owner": "rust-br",
@@ -49,11 +77,11 @@
     "notes": "Base de conhecimento e guias da comunidade Python Brasil."
   },
   {
-    "owner": "okfn-brasil",
-    "repo": "serenata-de-amor",
-    "category": "codigo",
+    "owner": "pythonbrasil",
+    "repo": "pythonbrasil.github.io",
+    "category": "documentacao",
     "locale": "pt-BR",
-    "notes": "Projeto aberto de transparência para auditoria de gastos públicos."
+    "notes": "Site institucional mantido pela comunidade Python Brasil."
   },
   {
     "owner": "nodebr",
@@ -70,6 +98,20 @@
     "notes": "Biblioteca Python simplificada para acessar dados públicos brasileiros."
   },
   {
+    "owner": "basedosdados",
+    "repo": "sdk",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Pacotes e CLI da Base dos Dados para acesso a conjuntos de dados públicos."
+  },
+  {
+    "owner": "brazilian-utils",
+    "repo": "brazilian-utils",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Utilitários sem dependências para CPF, CNPJ, CEP, boleto e telefone."
+  },
+  {
     "owner": "AbacatePay",
     "repo": "abacatepay-nodejs-sdk",
     "category": "codigo",
@@ -77,10 +119,38 @@
     "notes": "SDK TypeScript mantido com documentação e testes em português."
   },
   {
+    "owner": "AbacatePay",
+    "repo": "abacatepay-python-sdk",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "SDK Python para integrações Pix voltado ao ecossistema brasileiro."
+  },
+  {
     "owner": "devhatt",
     "repo": "pet-dex-frontend",
     "category": "codigo",
     "locale": "pt-BR",
     "notes": "Aplicação aberta comunitária voltada à adoção e registro de pets."
+  },
+  {
+    "owner": "devhatt",
+    "repo": "pet-dex-backend",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "API comunitária do projeto PetDex para gestão e adoção de animais."
+  },
+  {
+    "owner": "devhatt",
+    "repo": "octopost",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Ferramenta aberta da comunidade DevHat para distribuição de conteúdo."
+  },
+  {
+    "owner": "nfephp-org",
+    "repo": "sped-nfe",
+    "category": "codigo",
+    "locale": "pt-BR",
+    "notes": "Biblioteca PHP para emissão e validação de NF-e e NFC-e no Brasil."
   }
 ]

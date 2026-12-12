@@ -38,21 +38,21 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetch-issues.mjs
 
-      - name: Validar dados atualizados
+      - name: Validar dados, RSS e badges atualizados
         run: node scripts/validate-data.mjs
 
       - name: Commitar alterações se houver novidades
         id: commit
         run: |
-          if git diff --quiet public/data/radar.json; then
-            echo "Nenhuma alteração em public/data/radar.json."
+          git add public/data/radar.json public/feed.xml public/badges/
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração em radar, feed ou badges."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/radar.json
-          git commit -m "chore(radar): atualizar snapshot de issues livres"
+          git commit -m "chore(radar): atualizar snapshot, RSS e badges"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

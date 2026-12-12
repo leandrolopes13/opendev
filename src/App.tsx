@@ -8,11 +8,19 @@ import {
   ListChecks,
   Menu,
   RefreshCw,
+  Rss,
   Search,
   X,
 } from 'lucide-react';
 import type { RadarData, ViewId } from './types/radar';
-import { getDataUrl, getRepoUrl } from './config';
+import {
+  AUTHOR_GITHUB,
+  AUTHOR_NAME,
+  AUTHOR_ORG,
+  getDataUrl,
+  getFeedUrl,
+  getRepoUrl,
+} from './config';
 import { formatInt, formatStamp } from './utils/format';
 import { useHashRoute } from './hooks/useHashRoute';
 import { useSavedQueue } from './hooks/useSavedQueue';
@@ -123,6 +131,7 @@ export function App() {
   };
 
   const repoUrl = getRepoUrl();
+  const feedUrl = getFeedUrl();
 
   return (
     <div className="app-shell">
@@ -162,7 +171,7 @@ export function App() {
           >
             <ListChecks aria-hidden="true" />
             <span>Fila de issues</span>
-            {data && <span className="nav-count">{formatInt(data.summary.freeIssues)}</span>}
+            {data && <span className="nav-count">{formatInt(data.summary.cleanFreeIssues)}</span>}
           </button>
 
           <button
@@ -207,6 +216,16 @@ export function App() {
           </p>
           <a
             className="sidebar-link"
+            href={feedUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Rss size={14} aria-hidden="true" />
+            <span>Feed RSS de issues</span>
+            <ExternalLink size={12} aria-hidden="true" />
+          </a>
+          <a
+            className="sidebar-link"
             href={repoUrl}
             target="_blank"
             rel="noopener noreferrer"
@@ -214,6 +233,15 @@ export function App() {
             <GitPullRequest size={14} aria-hidden="true" />
             <span>Código no GitHub</span>
             <ExternalLink size={12} aria-hidden="true" />
+          </a>
+          <a
+            className="author-credit"
+            href={AUTHOR_GITHUB}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <strong>Desenvolvido por {AUTHOR_NAME}</strong>
+            <span>{AUTHOR_ORG}</span>
           </a>
         </div>
       </aside>
@@ -306,6 +334,7 @@ export function App() {
             data={data}
             searchQuery={searchQuery}
             onOpenRepoIssues={handleOpenIssuesWithRepo}
+            onNotify={notify}
           />
         )}
 
@@ -320,6 +349,7 @@ export function App() {
               notify('Issue removida da sua fila.');
             }}
             onGoToIssues={() => handleNavigate('issues')}
+            onNotify={notify}
           />
         )}
       </main>
