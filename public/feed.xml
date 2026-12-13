@@ -7,150 +7,206 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Sat, 12 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:27:50 GMT</lastBuildDate>
     <item>
-      <title>[BrasilAPI/BrasilAPI #614] Validar dígito verificador de NCM com zeros à esquerda no endpoint /ncm/v1</title>
-      <link>https://github.com/BrasilAPI/BrasilAPI/issues/614</link>
-      <guid isPermaLink="true">https://github.com/BrasilAPI/BrasilAPI/issues/614</guid>
-      <pubDate>Sat, 12 Dec 2026 09:15:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Consultas com códigos NCM iniciados por zero retornam 404 antes da normalização de 8 dígitos. Inclui caso de teste unitário simples. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[filipedeschamps/tabnews.com.br #1842] Adicionar atalho de teclado Esc para fechar diálogo de confirmação de exclusão</title>
-      <link>https://github.com/filipedeschamps/tabnews.com.br/issues/1842</link>
-      <guid isPermaLink="true">https://github.com/filipedeschamps/tabnews.com.br/issues/1842</guid>
-      <pubDate>Sat, 12 Dec 2026 10:30:00 GMT</pubDate>
-      <category>JavaScript</category>
-      <description>O modal de confirmação de exclusão de comentário não responde à tecla Escape nem devolve o foco ao botão disparador. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1120] Cobrir parser de datas por extenso com testes parametrizados para meses em minúsculo</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1120</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1120</guid>
-      <pubDate>Fri, 11 Dec 2026 15:20:00 GMT</pubDate>
+      <title>[okfn-brasil/querido-diario-api #41] List PostgreSQL library as requirement</title>
+      <link>https://github.com/okfn-brasil/querido-diario-api/issues/41</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario-api/issues/41</guid>
+      <pubDate>Thu, 10 Dec 2026 12:26:44 GMT</pubDate>
       <category>Python</category>
-      <description>Alguns diários municipais publicam datas como &apos;12 de dezembro de 2026&apos; sem maiúscula inicial; adicionar casos em tests/test_dates.py. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>The psycopg2 package listed in requirements.txt needs libpq-dev (and similar packages) to be installed. It would be nice to list libpq-dev as a development dependency.... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[AbacatePay/abacatepay-nodejs-sdk #47] Exportar tipo CustomerMetadata no entrypoint principal de tipos do pacote</title>
-      <link>https://github.com/AbacatePay/abacatepay-nodejs-sdk/issues/47</link>
-      <guid isPermaLink="true">https://github.com/AbacatePay/abacatepay-nodejs-sdk/issues/47</guid>
-      <pubDate>Fri, 11 Dec 2026 09:50:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O tipo já existe internamente em src/types/customer.ts, mas não está reexportado em src/index.ts para quem usa TypeScript estrito. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[BrasilAPI/BrasilAPI #619] Padronizar mensagem de erro 400 quando o CEP informado contém letras</title>
-      <link>https://github.com/BrasilAPI/BrasilAPI/issues/619</link>
-      <guid isPermaLink="true">https://github.com/BrasilAPI/BrasilAPI/issues/619</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Alinhar o payload de erro do endpoint /cep/v2 ao schema usado no /cep/v1 com campo errors detalhado. (TypeScript · Atenção: @mariana-dev demonstrou interesse recente.)</description>
-    </item>
-    <item>
-      <title>[vuejs-br/docs-next #318] Revisar tradução dos exemplos de código na página de Watchers</title>
-      <link>https://github.com/vuejs-br/docs-next/issues/318</link>
-      <guid isPermaLink="true">https://github.com/vuejs-br/docs-next/issues/318</guid>
-      <pubDate>Wed, 09 Dec 2026 20:10:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Manter os comentários de código e textos de interface em português natural conforme o glossário do projeto. (Markdown · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[he4rt/4noobs #412] Corrigir links relativos quebrados no índice de Git4Noobs</title>
-      <link>https://github.com/he4rt/4noobs/issues/412</link>
-      <guid isPermaLink="true">https://github.com/he4rt/4noobs/issues/412</guid>
-      <pubDate>Tue, 08 Dec 2026 14:30:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Três seções apontam para caminhos antigos após reorganização da pasta de exercícios práticos. (Markdown · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[filipedeschamps/tabnews.com.br #1849] Exibir contagem de resultados na página de busca vazia antes de digitar</title>
-      <link>https://github.com/filipedeschamps/tabnews.com.br/issues/1849</link>
-      <guid isPermaLink="true">https://github.com/filipedeschamps/tabnews.com.br/issues/1849</guid>
-      <pubDate>Fri, 11 Dec 2026 12:10:00 GMT</pubDate>
-      <category>JavaScript</category>
-      <description>Evitar mostrar texto de zero resultados quando o campo de pesquisa ainda não foi submetido. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[devhatt/pet-dex-frontend #93] Adicionar atributo alt descritivo às miniaturas da galeria de adoção</title>
-      <link>https://github.com/devhatt/pet-dex-frontend/issues/93</link>
-      <guid isPermaLink="true">https://github.com/devhatt/pet-dex-frontend/issues/93</guid>
-      <pubDate>Mon, 07 Dec 2026 21:15:00 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>As fotos secundárias da página de detalhes do pet renderizam alt vazio mesmo quando o nome e porte estão disponíveis. (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1128] Documentar passo a passo de execução dos spiders com Docker Compose no Windows</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1128</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1128</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:00 GMT</pubDate>
+      <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
+      <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
+      <guid isPermaLink="true">https://github.com/OCA/l10n-brazil/issues/5324</guid>
+      <pubDate>Tue, 08 Dec 2026 11:15:13 GMT</pubDate>
       <category>Python</category>
-      <description>Incluir nota sobre line endings LF e caminho de volume no guia docs/como-contribuir.md. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <description>Todo https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-20.0 Modules to migrate l10n_br_account - By @rvalyi - #5256 l10n_br_account_due_list - By @mile... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[rust-br/rust-book-pt-br #209] Uniformizar termos &apos;ownership&apos; e &apos;empréstimo&apos; no capítulo 4</title>
-      <link>https://github.com/rust-br/rust-book-pt-br/issues/209</link>
-      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/209</guid>
-      <pubDate>Sun, 06 Dec 2026 12:15:00 GMT</pubDate>
+      <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
+      <link>https://github.com/rzmt/logos-bancos-br/issues/20</link>
+      <guid isPermaLink="true">https://github.com/rzmt/logos-bancos-br/issues/20</guid>
+      <pubDate>Sat, 28 Nov 2026 04:38:15 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[goul4rt/lgpd-skills #6] Versão Python do field-encryption (mesmo formato do TypeScript)</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/6</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/6</guid>
+      <pubDate>Wed, 18 Nov 2026 04:25:28 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>A skill lgpd-encryption-keys traz assets/field-encryption.ts: criptografia de campo com AES-256-GCM, chaves versionadas (rotação sem reescrever tudo de uma vez) e índi... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[rzmt/logos-bancos-br #62] Docs: como usar na web sem CDN (CSP restrita)</title>
+      <link>https://github.com/rzmt/logos-bancos-br/issues/62</link>
+      <guid isPermaLink="true">https://github.com/rzmt/logos-bancos-br/issues/62</guid>
+      <pubDate>Sun, 15 Nov 2026 13:02:46 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>Contexto O exemplo de React do README usa logoCdnUrl(), que aponta para o jsDelivr. Numa aplicação com CSP restrita, como img-src &apos;self&apos; data:, o navegador bloqueia es... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[Varanda-org/varanda #223] Executar os roteiros manuais do cliente (verification.md §18 a §203)</title>
+      <link>https://github.com/Varanda-org/varanda/issues/223</link>
+      <guid isPermaLink="true">https://github.com/Varanda-org/varanda/issues/223</guid>
+      <pubDate>Fri, 13 Nov 2026 15:06:05 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Contexto Do #121 ao #222 os PRs registram que a verificação humana não foi executada: perfis e conversas (§18), Avisos (§20), busca de contas e de assunto (§22, §25),... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[rust-br/rust-book-pt-br #5] Appendix E- Macros</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/5</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/5</guid>
+      <pubDate>Sat, 24 Oct 2026 13:50:02 GMT</pubDate>
       <category>Rust</category>
-      <description>Seguir a convenção do glossário na primeira menção de cada conceito no arquivo ch04-02-references-and-borrowing.md. (Rust · Sem PR aberto e sem reserva recente.)</description>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[vuejs-br/docs-next #324] Atualizar links da seção de ecossistema para apontar à versão estável do Pinia</title>
-      <link>https://github.com/vuejs-br/docs-next/issues/324</link>
-      <guid isPermaLink="true">https://github.com/vuejs-br/docs-next/issues/324</guid>
-      <pubDate>Sat, 05 Dec 2026 18:20:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Duas referências ainda apontam para o domínio antigo de documentação da biblioteca de estado. (Markdown · Sem PR aberto e sem reserva recente.)</description>
+      <title>[rust-br/rust-book-pt-br #7] Chapter 19 - Advanced Features</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/7</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/7</guid>
+      <pubDate>Sat, 24 Oct 2026 13:49:58 GMT</pubDate>
+      <category>Rust</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[pythonbrasil/wiki #154] Atualizar lista de grupos Python locais ativos no estado de Pernambuco e Ceará</title>
-      <link>https://github.com/pythonbrasil/wiki/issues/154</link>
-      <guid isPermaLink="true">https://github.com/pythonbrasil/wiki/issues/154</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <category>Python</category>
-      <description>Incluir links atualizados para os canais públicos da PUG-PE e PUG-CE na página de comunidades regionais. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <title>[rust-br/rust-book-pt-br #12] Chapter 14 - More about cargo and crates.io</title>
+      <link>https://github.com/rust-br/rust-book-pt-br/issues/12</link>
+      <guid isPermaLink="true">https://github.com/rust-br/rust-book-pt-br/issues/12</guid>
+      <pubDate>Sat, 24 Oct 2026 13:49:53 GMT</pubDate>
+      <category>Rust</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (Rust · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[he4rt/4noobs #419] Adicionar seção de ambientes virtuais com venv no guia Python4Noobs</title>
-      <link>https://github.com/he4rt/4noobs/issues/419</link>
-      <guid isPermaLink="true">https://github.com/he4rt/4noobs/issues/419</guid>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Markdown</category>
-      <description>Criar exemplo curto mostrando criação e ativação de ambiente virtual no Linux, macOS e Windows. (Markdown · Atenção: @lucas-br demonstrou interesse recente.)</description>
+      <title>[portabilis/i-educar #1161] Geração de Declaração de Escolaridade para Alunos egressos</title>
+      <link>https://github.com/portabilis/i-educar/issues/1161</link>
+      <guid isPermaLink="true">https://github.com/portabilis/i-educar/issues/1161</guid>
+      <pubDate>Thu, 22 Oct 2026 01:01:03 GMT</pubDate>
+      <category>PHP</category>
+      <description>Problema O módulo de declaração de escolaridade restringe a emissão aos alunos com vínculo ativo no sistema. Não gera declarações para: Alunos egressos (matrícula conc... (PHP · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[okfn-brasil/serenata-de-amor #542] Formatar valores monetários da tabela de reembolsos com separador de milhar pt-BR</title>
-      <link>https://github.com/okfn-brasil/serenata-de-amor/issues/542</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/serenata-de-amor/issues/542</guid>
-      <pubDate>Thu, 03 Dec 2026 15:45:00 GMT</pubDate>
-      <category>Python</category>
-      <description>Na listagem resumida de despesas, os valores ainda são exibidos com ponto decimal americano. (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[pythonbrasil/wiki #158] Revisar ortografia e exemplos da página sobre boas práticas com pytest</title>
-      <link>https://github.com/pythonbrasil/wiki/issues/158</link>
-      <guid isPermaLink="true">https://github.com/pythonbrasil/wiki/issues/158</guid>
-      <pubDate>Wed, 02 Dec 2026 16:30:00 GMT</pubDate>
-      <category>Python</category>
-      <description>Atualizar fixture de exemplo para sintaxe moderna e remover menções a versões antigas sem suporte. (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[nodebr/nodebr #191] Incluir instrução de uso do test runner nativo node --test no README</title>
-      <link>https://github.com/nodebr/nodebr/issues/191</link>
-      <guid isPermaLink="true">https://github.com/nodebr/nodebr/issues/191</guid>
-      <pubDate>Tue, 01 Dec 2026 10:30:00 GMT</pubDate>
+      <title>[zrdep/chegou #7] Test on Android</title>
+      <link>https://github.com/zrdep/chegou/issues/7</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/7</guid>
+      <pubDate>Sat, 10 Oct 2026 18:55:34 GMT</pubDate>
       <category>JavaScript</category>
-      <description>Adicionar seção rápida mostrando como rodar os testes de exemplo sem instalar dependências extras. (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+      <description>Looking for someone with an Android to test: Opening via QR Uploading photos, videos and a 1 GB+ file Downloading a file shared from the PC Please comment with Android... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[GusFurtado/DadosAbertosBrasil #88] Tratar timeout HTTP com mensagem amigável em consultas do módulo IBGE</title>
-      <link>https://github.com/GusFurtado/DadosAbertosBrasil/issues/88</link>
-      <guid isPermaLink="true">https://github.com/GusFurtado/DadosAbertosBrasil/issues/88</guid>
-      <pubDate>Sun, 29 Nov 2026 13:20:00 GMT</pubDate>
-      <category>Python</category>
-      <description>Quando o portal do IBGE demora mais de 10s, a exceção crua de urllib vaza para o usuário final. (Python · Sem PR aberto e sem reserva recente.)</description>
+      <title>[zrdep/chegou #5] Tests: pt and en translations stay in sync</title>
+      <link>https://github.com/zrdep/chegou/issues/5</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/5</guid>
+      <pubDate>Sat, 10 Oct 2026 18:52:11 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Make sure no string is missing when someone adds a new one. Every key in src/i18n/pt.js exists in src/i18n/en.js (and vice versa) Same check for public/i18n/pt.js and... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[zrdep/chegou #3] Tests: helpers (token, filenames, args, formatting)</title>
+      <link>https://github.com/zrdep/chegou/issues/3</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/3</guid>
+      <pubDate>Sat, 10 Oct 2026 18:50:57 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Unit tests for small pure functions. Token length matches mode (4 bytes local, 8 bytes tunnel) Token check rejects wrong and missing tokens sanitizeFilename strips pat... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #146] Use klass-&gt;functions = ... instead of creating each function individually</title>
+      <link>https://github.com/andrey-moura/lavi/issues/146</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/146</guid>
+      <pubDate>Tue, 06 Oct 2026 17:12:32 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #138] Convert all calls to std::make_shared&lt;lavi::lang::object&gt; to lavi::lang::api::new_object ot lavi::lang::api::to_object</title>
+      <link>https://github.com/andrey-moura/lavi/issues/138</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/138</guid>
+      <pubDate>Tue, 06 Oct 2026 17:10:42 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #185] Use fixed size array on parser::parse_node</title>
+      <link>https://github.com/andrey-moura/lavi/issues/185</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/185</guid>
+      <pubDate>Tue, 06 Oct 2026 17:09:45 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #677] Create a marola Discord server, split by area (dev, ux, ml, product, oods), and link it from the README</title>
+      <link>https://github.com/marola-dev/marola/issues/677</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/677</guid>
+      <pubDate>Tue, 06 Oct 2026 05:27:51 GMT</pubDate>
+      <category>Scala</category>
+      <description>What marola has more than ten contributors across eight repos, and talk happens in GitHub issues, PRs and private chats. There&apos;s no shared place for quick questions, f... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #533] Clean up 249 remote branches (220 are already merged) and stop them piling up again</title>
+      <link>https://github.com/marola-dev/marola/issues/533</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/533</guid>
+      <pubDate>Wed, 30 Sep 2026 16:47:15 GMT</pubDate>
+      <category>Scala</category>
+      <description>What The repo has 249 branches (counted 2026-09-30), and almost all of them are leftovers. The repo squash-merges and never deletes head branches, so every merged PR l... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #409] DeepWiki for marola: .devin/wiki.json page plan now, public wiki at Release 0</title>
+      <link>https://github.com/marola-dev/marola/issues/409</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/409</guid>
+      <pubDate>Wed, 23 Sep 2026 18:34:54 GMT</pubDate>
+      <category>Scala</category>
+      <description>Problem marola has plenty of docs (docs/ARCHITECTURE.md, 60+ MIPs, docs/README.md as an index), but no quick way for a newcomer to ask &quot;how does the swimability score... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #144] Documentation of the std</title>
+      <link>https://github.com/andrey-moura/lavi/issues/144</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/144</guid>
+      <pubDate>Mon, 08 Jun 2026 01:33:05 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #120] Convert all possible lavi::lang::object::instantiate to lavi::lang::api::to_object</title>
+      <link>https://github.com/andrey-moura/lavi/issues/120</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/120</guid>
+      <pubDate>Sat, 30 May 2026 22:08:03 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #119] Create instance function for each lavi::lang::api static function</title>
+      <link>https://github.com/andrey-moura/lavi/issues/119</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/119</guid>
+      <pubDate>Sat, 30 May 2026 21:37:44 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #108] Convert parser exceptions to andy::lang::parser::exception</title>
+      <link>https://github.com/andrey-moura/lavi/issues/108</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/108</guid>
+      <pubDate>Sun, 17 May 2026 13:52:38 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #107] Convert every .cxx/hxx files to use 2 whitespaces</title>
+      <link>https://github.com/andrey-moura/lavi/issues/107</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
+      <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
+      <link>https://github.com/andrey-moura/lavi/issues/106</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
+      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
