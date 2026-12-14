@@ -7,7 +7,15 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Sun, 13 Dec 2026 07:27:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:38:38 GMT</lastBuildDate>
+    <item>
+      <title>[okfn-brasil/querido-diario #1433] Criar documentação de arquitetura (ARCHITECTURE.md)</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1433</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1433</guid>
+      <pubDate>Sun, 13 Dec 2026 18:07:03 GMT</pubDate>
+      <category>Python</category>
+      <description>🎯 Objetivo [MÉDIO] Criar ARCHITECTURE.md - querido-diario (scrapers) 📋 Contexto Conforme plano de documentação do Querido Diário (Sprint 2026-Q1). 🔗 Sub-issues (As... (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[okfn-brasil/querido-diario-api #41] List PostgreSQL library as requirement</title>
       <link>https://github.com/okfn-brasil/querido-diario-api/issues/41</link>
@@ -197,14 +205,6 @@
       <link>https://github.com/andrey-moura/lavi/issues/107</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
       <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
-      <link>https://github.com/andrey-moura/lavi/issues/106</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
-      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
       <category>C++</category>
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
