@@ -7,7 +7,15 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Mon, 14 Dec 2026 03:38:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:16:32 GMT</lastBuildDate>
+    <item>
+      <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
+      <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
+      <guid isPermaLink="true">https://github.com/OCA/l10n-brazil/issues/5324</guid>
+      <pubDate>Mon, 14 Dec 2026 04:57:02 GMT</pubDate>
+      <category>Python</category>
+      <description>Todo https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-20.0 Modules to migrate l10n_br_account - By @rvalyi - #5256 l10n_br_account_due_list - By @mile... (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[okfn-brasil/querido-diario #1433] Criar documentação de arquitetura (ARCHITECTURE.md)</title>
       <link>https://github.com/okfn-brasil/querido-diario/issues/1433</link>
@@ -25,28 +33,12 @@
       <description>The psycopg2 package listed in requirements.txt needs libpq-dev (and similar packages) to be installed. It would be nice to list libpq-dev as a development dependency.... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
-      <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
-      <guid isPermaLink="true">https://github.com/OCA/l10n-brazil/issues/5324</guid>
-      <pubDate>Tue, 08 Dec 2026 11:15:13 GMT</pubDate>
-      <category>Python</category>
-      <description>Todo https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-20.0 Modules to migrate l10n_br_account - By @rvalyi - #5256 l10n_br_account_due_list - By @mile... (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
       <link>https://github.com/rzmt/logos-bancos-br/issues/20</link>
       <guid isPermaLink="true">https://github.com/rzmt/logos-bancos-br/issues/20</guid>
       <pubDate>Sat, 28 Nov 2026 04:38:15 GMT</pubDate>
       <category>TypeScript</category>
       <description>A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[goul4rt/lgpd-skills #6] Versão Python do field-encryption (mesmo formato do TypeScript)</title>
-      <link>https://github.com/goul4rt/lgpd-skills/issues/6</link>
-      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/6</guid>
-      <pubDate>Wed, 18 Nov 2026 04:25:28 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>A skill lgpd-encryption-keys traz assets/field-encryption.ts: criptografia de campo com AES-256-GCM, chaves versionadas (rotação sem reescrever tudo de uma vez) e índi... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[rzmt/logos-bancos-br #62] Docs: como usar na web sem CDN (CSP restrita)</title>
@@ -205,6 +197,14 @@
       <link>https://github.com/andrey-moura/lavi/issues/107</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
       <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
+      <link>https://github.com/andrey-moura/lavi/issues/106</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
+      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
       <category>C++</category>
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
