@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:16:32.112Z",
+  "generatedAt": "2026-12-16T02:09:17.599Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 36,
@@ -25,9 +25,9 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11739,
+      "stars": 11742,
       "license": "MIT",
-      "pushedAt": "2026-12-14T13:04:31Z",
+      "pushedAt": "2026-12-15T13:04:10Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 0,
@@ -214,7 +214,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 452,
+      "stars": 453,
       "license": "NOASSERTION",
       "pushedAt": "2026-01-11T01:27:28Z",
       "hasContributing": true,
@@ -277,7 +277,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 136,
+      "stars": 137,
       "license": "MIT",
       "pushedAt": "2026-11-26T17:29:33Z",
       "hasContributing": false,
@@ -298,7 +298,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 436,
+      "stars": 437,
       "license": "MIT",
       "pushedAt": "2026-07-24T17:24:43Z",
       "hasContributing": true,
@@ -445,13 +445,13 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1666,
+      "stars": 1667,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-14T12:18:09Z",
+      "pushedAt": "2026-12-15T20:09:45Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/nfephp-org/sped-nfe/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-12T13:10:11Z",
+      "lastMergedPrAt": "2026-12-15T20:09:46Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
       "freeIssuesCount": 0
@@ -466,7 +466,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 1079,
+      "stars": 1080,
       "license": "GPL-3.0",
       "pushedAt": "2026-12-14T03:34:32Z",
       "hasContributing": false,
@@ -529,13 +529,13 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 384,
+      "stars": 385,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-15T01:07:07Z",
+      "pushedAt": "2026-12-16T01:59:02Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-15T01:07:08Z",
+      "lastMergedPrAt": "2026-12-15T23:17:42Z",
       "isArchived": false,
       "trackedIssuesCount": 5,
       "freeIssuesCount": 1
@@ -550,7 +550,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 370,
+      "stars": 379,
       "license": "MIT",
       "pushedAt": "2026-11-30T18:04:21Z",
       "hasContributing": true,
@@ -636,7 +636,7 @@
       "locale": "pt-BR",
       "stars": 114,
       "license": "MIT",
-      "pushedAt": "2026-12-14T02:51:13Z",
+      "pushedAt": "2026-12-15T23:00:05Z",
       "hasContributing": false,
       "contributingUrl": null,
       "recentMergedPrsCount": 0,
@@ -678,7 +678,7 @@
       "locale": "pt-BR",
       "stars": 28,
       "license": "MIT",
-      "pushedAt": "2026-12-08T00:04:30Z",
+      "pushedAt": "2026-12-15T08:00:36Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 0,
@@ -699,11 +699,11 @@
       "locale": "pt-BR",
       "stars": 26,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-11T19:48:03Z",
+      "pushedAt": "2026-12-15T19:50:38Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-11T19:48:04Z",
+      "lastMergedPrAt": "2026-12-15T19:50:39Z",
       "isArchived": false,
       "trackedIssuesCount": 12,
       "freeIssuesCount": 1
@@ -720,7 +720,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-15T00:47:04Z",
+      "pushedAt": "2026-12-16T00:44:35Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -799,9 +799,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-15T01:07:08Z",
-      "repoStars": 384,
-      "repoPushedAt": "2026-12-15T01:07:07Z",
+      "repoLastMergedPrAt": "2026-12-15T23:17:42Z",
+      "repoStars": 385,
+      "repoPushedAt": "2026-12-16T01:59:02Z",
       "createdAt": "2026-10-05T09:21:01Z",
       "updatedAt": "2026-12-14T04:57:02Z"
     },
@@ -958,7 +958,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
       "repoStars": 28,
-      "repoPushedAt": "2026-12-08T00:04:30Z",
+      "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-09-07T22:31:30Z",
       "updatedAt": "2026-11-28T04:38:15Z"
     },
@@ -988,8 +988,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11739,
-      "repoPushedAt": "2026-12-14T13:04:31Z",
+      "repoStars": 11742,
+      "repoPushedAt": "2026-12-15T13:04:10Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
     },
@@ -1020,7 +1020,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -1050,7 +1050,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 370,
+      "repoStars": 379,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:30Z",
       "updatedAt": "2026-11-18T04:25:30Z"
@@ -1082,7 +1082,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 370,
+      "repoStars": 379,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:28Z",
       "updatedAt": "2026-11-18T04:25:28Z"
@@ -1114,9 +1114,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-26T20:25:36Z",
       "updatedAt": "2026-11-17T11:21:16Z"
     },
@@ -1146,7 +1146,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
       "repoStars": 28,
-      "repoPushedAt": "2026-12-08T00:04:30Z",
+      "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-11-15T13:02:40Z",
       "updatedAt": "2026-11-15T13:02:46Z"
     },
@@ -1177,9 +1177,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:37:15Z",
       "updatedAt": "2026-11-15T12:52:25Z"
     },
@@ -1210,9 +1210,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-30T07:13:10Z",
       "updatedAt": "2026-11-13T15:06:05Z"
     },
@@ -1243,9 +1243,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-26T20:25:51Z",
       "updatedAt": "2026-11-13T15:06:02Z"
     },
@@ -1276,9 +1276,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:37:00Z",
       "updatedAt": "2026-11-13T15:05:42Z"
     },
@@ -1309,9 +1309,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:35:53Z",
       "updatedAt": "2026-11-10T07:02:20Z"
     },
@@ -1405,9 +1405,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:37:08Z",
       "updatedAt": "2026-11-06T01:13:58Z"
     },
@@ -1438,9 +1438,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-26T20:25:44Z",
       "updatedAt": "2026-11-06T01:13:25Z"
     },
@@ -1471,9 +1471,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:35:51Z",
       "updatedAt": "2026-10-30T07:13:35Z"
     },
@@ -1504,9 +1504,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:38:25Z",
       "updatedAt": "2026-10-26T20:36:03Z"
     },
@@ -1537,9 +1537,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-23T00:36:48Z",
       "updatedAt": "2026-10-26T20:34:16Z"
     },
@@ -1570,9 +1570,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/Varanda-org/varanda/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-11T19:48:04Z",
+      "repoLastMergedPrAt": "2026-12-15T19:50:39Z",
       "repoStars": 26,
-      "repoPushedAt": "2026-12-11T19:48:03Z",
+      "repoPushedAt": "2026-12-15T19:50:38Z",
       "createdAt": "2026-10-26T20:23:00Z",
       "updatedAt": "2026-10-26T20:26:30Z"
     },
@@ -1602,7 +1602,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:29Z",
       "updatedAt": "2026-10-24T13:50:02Z"
@@ -1633,7 +1633,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:25Z",
       "updatedAt": "2026-10-24T13:50:01Z"
@@ -1664,7 +1664,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:35Z",
       "updatedAt": "2026-10-24T13:49:58Z"
@@ -1695,7 +1695,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:40Z",
       "updatedAt": "2026-10-24T13:49:56Z"
@@ -1727,7 +1727,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:53Z",
       "updatedAt": "2026-10-24T13:49:53Z"
@@ -1757,7 +1757,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-08T15:41:00Z",
       "updatedAt": "2026-10-24T13:49:45Z"
@@ -1849,9 +1849,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-15T01:07:08Z",
-      "repoStars": 384,
-      "repoPushedAt": "2026-12-15T01:07:07Z",
+      "repoLastMergedPrAt": "2026-12-15T23:17:42Z",
+      "repoStars": 385,
+      "repoPushedAt": "2026-12-16T01:59:02Z",
       "createdAt": "2024-10-06T14:59:06Z",
       "updatedAt": "2026-10-17T15:39:30Z"
     },
@@ -2071,7 +2071,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2104,7 +2104,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2227,7 +2227,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2257,7 +2257,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2287,9 +2287,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-15T01:07:08Z",
-      "repoStars": 384,
-      "repoPushedAt": "2026-12-15T01:07:07Z",
+      "repoLastMergedPrAt": "2026-12-15T23:17:42Z",
+      "repoStars": 385,
+      "repoPushedAt": "2026-12-16T01:59:02Z",
       "createdAt": "2025-09-29T14:00:01Z",
       "updatedAt": "2026-10-05T14:18:19Z"
     },
@@ -2320,7 +2320,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2353,7 +2353,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2385,7 +2385,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-15T00:47:04Z",
+      "repoPushedAt": "2026-12-16T00:44:35Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -2448,9 +2448,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-15T01:07:08Z",
-      "repoStars": 384,
-      "repoPushedAt": "2026-12-15T01:07:07Z",
+      "repoLastMergedPrAt": "2026-12-15T23:17:42Z",
+      "repoStars": 385,
+      "repoPushedAt": "2026-12-16T01:59:02Z",
       "createdAt": "2023-11-07T14:05:44Z",
       "updatedAt": "2026-09-03T19:19:55Z"
     },
@@ -4161,9 +4161,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-15T01:07:08Z",
-      "repoStars": 384,
-      "repoPushedAt": "2026-12-15T01:07:07Z",
+      "repoLastMergedPrAt": "2026-12-15T23:17:42Z",
+      "repoStars": 385,
+      "repoPushedAt": "2026-12-16T01:59:02Z",
       "createdAt": "2022-10-03T16:23:03Z",
       "updatedAt": "2025-10-10T04:06:22Z"
     },
@@ -4442,8 +4442,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11739,
-      "repoPushedAt": "2026-12-14T13:04:31Z",
+      "repoStars": 11742,
+      "repoPushedAt": "2026-12-15T13:04:10Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
     },
@@ -4569,8 +4569,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11739,
-      "repoPushedAt": "2026-12-14T13:04:31Z",
+      "repoStars": 11742,
+      "repoPushedAt": "2026-12-15T13:04:10Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
     },
@@ -4633,7 +4633,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2019-03-08T19:53:49Z",
       "updatedAt": "2024-10-14T14:46:43Z"
     },
@@ -5196,7 +5196,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-11-18T22:02:36Z",
       "updatedAt": "2024-06-20T14:23:17Z"
@@ -5226,7 +5226,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-12-08T11:12:34Z",
       "updatedAt": "2024-06-16T10:51:05Z"
@@ -5258,7 +5258,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-11-19T13:37:28Z",
       "updatedAt": "2024-06-16T10:50:07Z"
@@ -5415,7 +5415,7 @@
       "contributingUrl": "https://github.com/basedosdados/sdk/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-07-24T15:31:18Z",
-      "repoStars": 436,
+      "repoStars": 437,
       "repoPushedAt": "2026-07-24T17:24:43Z",
       "createdAt": "2022-02-23T17:08:12Z",
       "updatedAt": "2024-01-13T14:13:13Z"
@@ -5508,7 +5508,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2019-03-08T19:58:17Z",
       "updatedAt": "2023-10-17T01:48:16Z"
     },
@@ -5540,7 +5540,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2019-10-03T00:10:10Z",
       "updatedAt": "2023-08-05T02:17:08Z"
     },
@@ -5572,7 +5572,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2021-10-05T02:47:42Z",
       "updatedAt": "2023-08-05T02:05:16Z"
     },
@@ -5604,7 +5604,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2019-02-05T10:39:16Z",
       "updatedAt": "2023-07-25T01:13:39Z"
     },
@@ -5634,7 +5634,7 @@
       "contributingUrl": "https://github.com/basedosdados/sdk/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-07-24T15:31:18Z",
-      "repoStars": 436,
+      "repoStars": 437,
       "repoPushedAt": "2026-07-24T17:24:43Z",
       "createdAt": "2022-08-31T18:58:25Z",
       "updatedAt": "2022-10-24T16:25:09Z"
@@ -5667,7 +5667,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2021-10-05T03:07:29Z",
       "updatedAt": "2022-10-12T18:25:55Z"
     },
@@ -5728,7 +5728,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-06T18:40:16Z",
       "repoStars": 114,
-      "repoPushedAt": "2026-12-14T02:51:13Z",
+      "repoPushedAt": "2026-12-15T23:00:05Z",
       "createdAt": "2022-09-06T19:56:36Z",
       "updatedAt": "2022-09-06T19:56:54Z"
     },
@@ -5787,7 +5787,7 @@
       "contributingUrl": "https://github.com/basedosdados/sdk/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-07-24T15:31:18Z",
-      "repoStars": 436,
+      "repoStars": 437,
       "repoPushedAt": "2026-07-24T17:24:43Z",
       "createdAt": "2021-09-06T23:46:49Z",
       "updatedAt": "2022-02-25T21:34:21Z"
@@ -5849,8 +5849,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11739,
-      "repoPushedAt": "2026-12-14T13:04:31Z",
+      "repoStars": 11742,
+      "repoPushedAt": "2026-12-15T13:04:10Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
     },
@@ -5944,7 +5944,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2021-03-22T23:33:39Z",
       "updatedAt": "2021-04-14T01:00:03Z"
@@ -6070,7 +6070,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-11-04T07:13:14Z",
       "updatedAt": "2020-11-04T07:13:21Z"
@@ -6102,7 +6102,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-11-02T23:54:38Z",
       "updatedAt": "2020-11-02T23:54:57Z"
@@ -6132,7 +6132,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-06-23T15:49:44Z",
       "updatedAt": "2020-10-25T02:29:34Z"
@@ -6225,7 +6225,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-07-06T15:52:21Z",
       "updatedAt": "2020-10-02T23:09:52Z"
@@ -6255,7 +6255,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T18:39:13Z",
       "updatedAt": "2020-09-24T23:03:16Z"
@@ -6287,7 +6287,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-06-28T23:16:48Z",
       "updatedAt": "2020-09-17T13:16:48Z"
@@ -6317,7 +6317,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-04-09T22:02:24Z",
       "updatedAt": "2020-07-06T11:51:48Z"
@@ -6348,7 +6348,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2020-04-26T10:01:45Z",
       "updatedAt": "2020-05-26T13:48:35Z"
@@ -6409,7 +6409,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:40:01Z",
       "updatedAt": "2019-10-03T13:36:42Z"
@@ -6439,7 +6439,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T19:02:36Z",
       "updatedAt": "2019-10-03T13:27:14Z"
@@ -6503,7 +6503,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-09-03T20:26:35Z",
       "updatedAt": "2019-03-01T03:44:15Z"
@@ -6533,7 +6533,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T17:13:03Z",
       "updatedAt": "2019-02-20T00:03:06Z"
@@ -6564,7 +6564,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-08-04T03:01:17Z",
       "updatedAt": "2018-10-17T21:57:53Z"
@@ -6594,7 +6594,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-03-06T14:39:05Z",
       "updatedAt": "2018-10-17T11:03:35Z"
@@ -6624,7 +6624,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-20T21:41:36Z",
       "updatedAt": "2018-10-14T01:04:49Z"
@@ -6654,7 +6654,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:07:42Z",
       "updatedAt": "2018-10-14T01:03:19Z"
@@ -6717,7 +6717,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-06-06T04:51:01Z",
       "updatedAt": "2018-08-29T13:13:42Z"
@@ -6749,7 +6749,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-06-06T04:57:05Z",
       "updatedAt": "2018-08-29T12:41:02Z"
@@ -6781,7 +6781,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-08-13T23:58:53Z",
       "updatedAt": "2018-08-13T23:58:53Z"
@@ -6814,7 +6814,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-04-16T08:04:23Z",
       "updatedAt": "2018-08-11T00:14:55Z"
@@ -6845,7 +6845,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-08-02T12:15:39Z",
       "updatedAt": "2018-08-03T18:22:29Z"
@@ -6876,7 +6876,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-07-26T21:17:18Z",
       "updatedAt": "2018-07-26T21:17:18Z"
@@ -6907,7 +6907,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-03-26T19:32:13Z",
       "updatedAt": "2018-07-20T00:02:47Z"
@@ -6939,7 +6939,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-06-06T05:13:22Z",
       "updatedAt": "2018-07-05T15:26:16Z"
@@ -6970,7 +6970,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-06-06T04:48:37Z",
       "updatedAt": "2018-06-06T05:12:44Z"
@@ -7002,7 +7002,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1079,
+      "repoStars": 1080,
       "repoPushedAt": "2026-12-14T03:34:32Z",
       "createdAt": "2018-06-06T04:37:16Z",
       "updatedAt": "2018-06-06T04:49:58Z"
@@ -7095,7 +7095,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 452,
+      "repoStars": 453,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-21T14:56:57Z",
       "updatedAt": "2018-02-17T12:15:43Z"
@@ -7320,11 +7320,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-02",
-      "freeIssues": 12,
-      "trackedIssues": 18
-    },
-    {
       "date": "2026-12-03",
       "freeIssues": 14,
       "trackedIssues": 20
@@ -7386,6 +7381,11 @@
     },
     {
       "date": "2026-12-15",
+      "freeIssues": 119,
+      "trackedIssues": 209
+    },
+    {
+      "date": "2026-12-16",
       "freeIssues": 119,
       "trackedIssues": 209
     }
