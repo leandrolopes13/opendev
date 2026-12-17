@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:55:16.132Z",
+  "generatedAt": "2026-12-17T05:31:58.501Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 36,
@@ -282,7 +282,7 @@
       "pushedAt": "2026-11-26T17:29:33Z",
       "hasContributing": false,
       "contributingUrl": null,
-      "recentMergedPrsCount": 5,
+      "recentMergedPrsCount": 4,
       "lastMergedPrAt": "2026-11-26T17:20:23Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
@@ -7320,11 +7320,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-03",
-      "freeIssues": 14,
-      "trackedIssues": 20
-    },
-    {
       "date": "2026-12-04",
       "freeIssues": 15,
       "trackedIssues": 21
@@ -7386,6 +7381,11 @@
     },
     {
       "date": "2026-12-16",
+      "freeIssues": 119,
+      "trackedIssues": 209
+    },
+    {
+      "date": "2026-12-17",
       "freeIssues": 119,
       "trackedIssues": 209
     }
