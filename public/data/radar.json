@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:31:58.501Z",
+  "generatedAt": "2026-12-17T12:46:13.823Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 36,
@@ -7,10 +7,10 @@
     "discoveredRepos": 15,
     "activeRepos": 20,
     "trackedIssues": 209,
-    "freeIssues": 119,
+    "freeIssues": 118,
     "claimedIssues": 0,
-    "cleanFreeIssues": 119,
-    "linkedPrIssues": 74,
+    "cleanFreeIssues": 118,
+    "linkedPrIssues": 75,
     "documentationIssues": 77,
     "languagesCount": 12
   },
@@ -25,7 +25,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11741,
+      "stars": 11743,
       "license": "MIT",
       "pushedAt": "2026-12-16T13:03:26Z",
       "hasContributing": true,
@@ -34,7 +34,7 @@
       "lastMergedPrAt": "2026-10-15T16:01:26Z",
       "isArchived": false,
       "trackedIssuesCount": 4,
-      "freeIssuesCount": 2
+      "freeIssuesCount": 1
     },
     {
       "fullName": "filipedeschamps/tabnews.com.br",
@@ -282,7 +282,7 @@
       "pushedAt": "2026-11-26T17:29:33Z",
       "hasContributing": false,
       "contributingUrl": null,
-      "recentMergedPrsCount": 4,
+      "recentMergedPrsCount": 3,
       "lastMergedPrAt": "2026-11-26T17:20:23Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
@@ -550,7 +550,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 384,
+      "stars": 386,
       "license": "MIT",
       "pushedAt": "2026-11-30T18:04:21Z",
       "hasContributing": true,
@@ -720,7 +720,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-16T16:59:43Z",
+      "pushedAt": "2026-12-17T12:39:56Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -988,7 +988,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11741,
+      "repoStars": 11743,
       "repoPushedAt": "2026-12-16T13:03:26Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
@@ -1020,7 +1020,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -1050,7 +1050,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 384,
+      "repoStars": 386,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:30Z",
       "updatedAt": "2026-11-18T04:25:30Z"
@@ -1082,7 +1082,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 384,
+      "repoStars": 386,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:28Z",
       "updatedAt": "2026-11-18T04:25:28Z"
@@ -2071,7 +2071,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2104,7 +2104,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2227,7 +2227,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2257,7 +2257,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2320,7 +2320,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2353,7 +2353,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2385,7 +2385,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-16T16:59:43Z",
+      "repoPushedAt": "2026-12-17T12:39:56Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -4442,7 +4442,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11741,
+      "repoStars": 11743,
       "repoPushedAt": "2026-12-16T13:03:26Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
@@ -4559,17 +4559,17 @@
         "dependencies"
       ],
       "commentsCount": 1,
-      "hasLinkedPr": false,
+      "hasLinkedPr": true,
       "hasAssignee": false,
       "hasRecentClaim": false,
       "claimAuthor": null,
-      "isFree": true,
+      "isFree": false,
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11741,
+      "repoStars": 11743,
       "repoPushedAt": "2026-12-16T13:03:26Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
@@ -5849,7 +5849,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11741,
+      "repoStars": 11743,
       "repoPushedAt": "2026-12-16T13:03:26Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
@@ -7386,7 +7386,7 @@
     },
     {
       "date": "2026-12-17",
-      "freeIssues": 119,
+      "freeIssues": 118,
       "trackedIssues": 209
     }
   ]
