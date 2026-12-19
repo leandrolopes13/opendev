@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:47:38.443Z",
+  "generatedAt": "2026-12-19T11:48:01.879Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
@@ -466,7 +466,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 1080,
+      "stars": 1081,
       "license": "GPL-3.0",
       "pushedAt": "2026-12-18T23:35:50Z",
       "hasContributing": false,
@@ -552,7 +552,7 @@
       "locale": "pt-BR",
       "stars": 388,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-19T04:40:15Z",
+      "pushedAt": "2026-12-19T11:20:31Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -699,7 +699,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-18T13:57:56Z",
+      "pushedAt": "2026-12-19T11:45:15Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -812,7 +812,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-19T04:40:15Z",
+      "repoPushedAt": "2026-12-19T11:20:31Z",
       "createdAt": "2026-10-05T09:21:01Z",
       "updatedAt": "2026-12-14T04:57:02Z"
     },
@@ -999,7 +999,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -1830,7 +1830,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-19T04:40:15Z",
+      "repoPushedAt": "2026-12-19T11:20:31Z",
       "createdAt": "2024-10-06T14:59:06Z",
       "updatedAt": "2026-10-17T15:39:30Z"
     },
@@ -2050,7 +2050,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2083,7 +2083,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2206,7 +2206,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2236,7 +2236,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2268,7 +2268,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-19T04:40:15Z",
+      "repoPushedAt": "2026-12-19T11:20:31Z",
       "createdAt": "2025-09-29T14:00:01Z",
       "updatedAt": "2026-10-05T14:18:19Z"
     },
@@ -2299,7 +2299,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2332,7 +2332,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2364,7 +2364,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-18T13:57:56Z",
+      "repoPushedAt": "2026-12-19T11:45:15Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -2429,7 +2429,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-19T04:40:15Z",
+      "repoPushedAt": "2026-12-19T11:20:31Z",
       "createdAt": "2023-11-07T14:05:44Z",
       "updatedAt": "2026-09-03T19:19:55Z"
     },
@@ -4142,7 +4142,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-19T04:40:15Z",
+      "repoPushedAt": "2026-12-19T11:20:31Z",
       "createdAt": "2022-10-03T16:23:03Z",
       "updatedAt": "2025-10-10T04:06:22Z"
     },
@@ -5175,7 +5175,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-18T22:02:36Z",
       "updatedAt": "2024-06-20T14:23:17Z"
@@ -5205,7 +5205,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-12-08T11:12:34Z",
       "updatedAt": "2024-06-16T10:51:05Z"
@@ -5237,7 +5237,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-19T13:37:28Z",
       "updatedAt": "2024-06-16T10:50:07Z"
@@ -5923,7 +5923,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2021-03-22T23:33:39Z",
       "updatedAt": "2021-04-14T01:00:03Z"
@@ -6049,7 +6049,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-04T07:13:14Z",
       "updatedAt": "2020-11-04T07:13:21Z"
@@ -6081,7 +6081,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-02T23:54:38Z",
       "updatedAt": "2020-11-02T23:54:57Z"
@@ -6111,7 +6111,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-06-23T15:49:44Z",
       "updatedAt": "2020-10-25T02:29:34Z"
@@ -6204,7 +6204,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-07-06T15:52:21Z",
       "updatedAt": "2020-10-02T23:09:52Z"
@@ -6266,7 +6266,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-06-28T23:16:48Z",
       "updatedAt": "2020-09-17T13:16:48Z"
@@ -6296,7 +6296,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-04-09T22:02:24Z",
       "updatedAt": "2020-07-06T11:51:48Z"
@@ -6327,7 +6327,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-04-26T10:01:45Z",
       "updatedAt": "2020-05-26T13:48:35Z"
@@ -6451,7 +6451,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-09-03T20:26:35Z",
       "updatedAt": "2019-03-01T03:44:15Z"
@@ -6512,7 +6512,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-04T03:01:17Z",
       "updatedAt": "2018-10-17T21:57:53Z"
@@ -6665,7 +6665,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:51:01Z",
       "updatedAt": "2018-08-29T13:13:42Z"
@@ -6697,7 +6697,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:57:05Z",
       "updatedAt": "2018-08-29T12:41:02Z"
@@ -6729,7 +6729,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-13T23:58:53Z",
       "updatedAt": "2018-08-13T23:58:53Z"
@@ -6762,7 +6762,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-04-16T08:04:23Z",
       "updatedAt": "2018-08-11T00:14:55Z"
@@ -6793,7 +6793,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-02T12:15:39Z",
       "updatedAt": "2018-08-03T18:22:29Z"
@@ -6824,7 +6824,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-07-26T21:17:18Z",
       "updatedAt": "2018-07-26T21:17:18Z"
@@ -6855,7 +6855,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-03-26T19:32:13Z",
       "updatedAt": "2018-07-20T00:02:47Z"
@@ -6887,7 +6887,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T05:13:22Z",
       "updatedAt": "2018-07-05T15:26:16Z"
@@ -6918,7 +6918,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:48:37Z",
       "updatedAt": "2018-06-06T05:12:44Z"
@@ -6950,7 +6950,7 @@
       "contributingUrl": null,
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
-      "repoStars": 1080,
+      "repoStars": 1081,
       "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:37:16Z",
       "updatedAt": "2018-06-06T04:49:58Z"
