@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:52:11.468Z",
+  "generatedAt": "2026-12-19T21:06:11.264Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
@@ -48,11 +48,11 @@
       "locale": "pt-BR",
       "stars": 6394,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-19T16:36:22Z",
+      "pushedAt": "2026-12-19T20:28:19Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/filipedeschamps/tabnews.com.br/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-19T16:33:14Z",
+      "lastMergedPrAt": "2026-12-19T20:26:11Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
       "freeIssuesCount": 0
@@ -445,7 +445,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1672,
+      "stars": 1673,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-18T19:16:03Z",
       "hasContributing": true,
