@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T21:47:59.323Z",
+  "generatedAt": "2026-12-19T04:47:38.443Z",
   "generatedSource": "github-actions",
   "summary": {
-    "trackedRepos": 36,
+    "trackedRepos": 35,
     "curatedRepos": 21,
-    "discoveredRepos": 15,
+    "discoveredRepos": 14,
     "activeRepos": 20,
-    "trackedIssues": 209,
+    "trackedIssues": 208,
     "freeIssues": 118,
     "claimedIssues": 0,
     "cleanFreeIssues": 118,
-    "linkedPrIssues": 75,
+    "linkedPrIssues": 74,
     "documentationIssues": 77,
     "languagesCount": 12
   },
@@ -88,7 +88,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 67,
+      "stars": 68,
       "license": "MIT",
       "pushedAt": "2026-10-31T03:06:37Z",
       "hasContributing": true,
@@ -468,7 +468,7 @@
       "locale": "pt-BR",
       "stars": 1080,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-18T06:11:10Z",
+      "pushedAt": "2026-12-18T23:35:50Z",
       "hasContributing": false,
       "contributingUrl": null,
       "recentMergedPrsCount": 0,
@@ -529,12 +529,12 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 389,
+      "stars": 391,
       "license": "MIT",
       "pushedAt": "2026-11-30T18:04:21Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
-      "recentMergedPrsCount": 2,
+      "recentMergedPrsCount": 0,
       "lastMergedPrAt": "2026-11-19T01:46:18Z",
       "isArchived": false,
       "trackedIssuesCount": 2,
@@ -552,11 +552,11 @@
       "locale": "pt-BR",
       "stars": 388,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-18T21:48:08Z",
+      "pushedAt": "2026-12-19T04:40:15Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-18T20:39:48Z",
+      "lastMergedPrAt": "2026-12-19T01:46:07Z",
       "isArchived": false,
       "trackedIssuesCount": 5,
       "freeIssuesCount": 1
@@ -581,27 +581,6 @@
       "isArchived": false,
       "trackedIssuesCount": 3,
       "freeIssuesCount": 2
-    },
-    {
-      "fullName": "mariohmol/js-brasil",
-      "owner": "mariohmol",
-      "repo": "js-brasil",
-      "description": "Javascript Validate, Mask, Faker e Utils para Tipos do Brasil: Celular, CEP, Certidão, CNH, CNPJ, CNS, CPF, Currency, Date, ECT, EMAIL, Empresa, Endereço, Inscrição Estadual, Number, Percentage, Pessoa, PIS/PASEP, Placa de carro, Processo da justiça, RENAVAM , RG , Site, Telefone , Time (data/hora), Título de Eleitor , Veículo",
-      "url": "https://github.com/mariohmol/js-brasil",
-      "language": "TypeScript",
-      "category": "codigo",
-      "source": "descoberto",
-      "locale": "pt-BR",
-      "stars": 247,
-      "license": "MIT",
-      "pushedAt": "2026-08-20T20:31:28Z",
-      "hasContributing": true,
-      "contributingUrl": "https://github.com/mariohmol/js-brasil/blob/master/CONTRIBUTING.md",
-      "recentMergedPrsCount": 0,
-      "lastMergedPrAt": "2026-04-14T04:21:10Z",
-      "isArchived": false,
-      "trackedIssuesCount": 1,
-      "freeIssuesCount": 0
     },
     {
       "fullName": "turicas/eleicoes-brasil",
@@ -774,6 +753,38 @@
   ],
   "issues": [
     {
+      "id": "rzmt/logos-bancos-br#20",
+      "number": 20,
+      "title": "Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)",
+      "summary": "A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer...",
+      "url": "https://github.com/rzmt/logos-bancos-br/issues/20",
+      "repoFullName": "rzmt/logos-bancos-br",
+      "repoUrl": "https://github.com/rzmt/logos-bancos-br",
+      "repoSource": "descoberto",
+      "language": "TypeScript",
+      "category": "codigo",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "logo"
+      ],
+      "commentsCount": 2,
+      "hasLinkedPr": false,
+      "hasAssignee": false,
+      "hasRecentClaim": false,
+      "claimAuthor": null,
+      "isFree": true,
+      "repoActiveRecent": true,
+      "repoHasContributing": true,
+      "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
+      "repoRecentMergedPrs": 0,
+      "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
+      "repoStars": 28,
+      "repoPushedAt": "2026-12-15T08:00:36Z",
+      "createdAt": "2026-09-07T22:31:30Z",
+      "updatedAt": "2026-12-19T02:20:58Z"
+    },
+    {
       "id": "OCA/l10n-brazil#5324",
       "number": 5324,
       "title": "Migration to version 20.0",
@@ -799,9 +810,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-18T20:39:48Z",
+      "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-18T21:48:08Z",
+      "repoPushedAt": "2026-12-19T04:40:15Z",
       "createdAt": "2026-10-05T09:21:01Z",
       "updatedAt": "2026-12-14T04:57:02Z"
     },
@@ -864,7 +875,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2023-12-14T20:12:04Z",
       "updatedAt": "2026-12-10T12:27:02Z"
@@ -894,7 +905,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2021-07-25T00:33:27Z",
       "updatedAt": "2026-12-10T12:26:44Z"
@@ -929,38 +940,6 @@
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-12T14:53:50Z",
       "updatedAt": "2026-12-05T03:35:45Z"
-    },
-    {
-      "id": "rzmt/logos-bancos-br#20",
-      "number": 20,
-      "title": "Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)",
-      "summary": "A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer...",
-      "url": "https://github.com/rzmt/logos-bancos-br/issues/20",
-      "repoFullName": "rzmt/logos-bancos-br",
-      "repoUrl": "https://github.com/rzmt/logos-bancos-br",
-      "repoSource": "descoberto",
-      "language": "TypeScript",
-      "category": "codigo",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "logo"
-      ],
-      "commentsCount": 1,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 0,
-      "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
-      "repoStars": 28,
-      "repoPushedAt": "2026-12-15T08:00:36Z",
-      "createdAt": "2026-09-07T22:31:30Z",
-      "updatedAt": "2026-11-28T04:38:15Z"
     },
     {
       "id": "BrasilAPI/BrasilAPI#132",
@@ -1048,9 +1027,9 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 2,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 389,
+      "repoStars": 391,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:30Z",
       "updatedAt": "2026-11-18T04:25:30Z"
@@ -1080,9 +1059,9 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 2,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 389,
+      "repoStars": 391,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:28Z",
       "updatedAt": "2026-11-18T04:25:28Z"
@@ -1849,9 +1828,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-18T20:39:48Z",
+      "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-18T21:48:08Z",
+      "repoPushedAt": "2026-12-19T04:40:15Z",
       "createdAt": "2024-10-06T14:59:06Z",
       "updatedAt": "2026-10-17T15:39:30Z"
     },
@@ -2287,9 +2266,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-18T20:39:48Z",
+      "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-18T21:48:08Z",
+      "repoPushedAt": "2026-12-19T04:40:15Z",
       "createdAt": "2025-09-29T14:00:01Z",
       "updatedAt": "2026-10-05T14:18:19Z"
     },
@@ -2448,9 +2427,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-18T20:39:48Z",
+      "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-18T21:48:08Z",
+      "repoPushedAt": "2026-12-19T04:40:15Z",
       "createdAt": "2023-11-07T14:05:44Z",
       "updatedAt": "2026-09-03T19:19:55Z"
     },
@@ -3314,7 +3293,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:55Z",
       "updatedAt": "2026-03-15T16:52:55Z"
@@ -3345,7 +3324,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:52Z",
       "updatedAt": "2026-03-15T16:52:52Z"
@@ -3376,7 +3355,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:49Z",
       "updatedAt": "2026-03-15T16:52:49Z"
@@ -3407,7 +3386,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:47Z",
       "updatedAt": "2026-03-15T16:52:47Z"
@@ -3438,7 +3417,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:44Z",
       "updatedAt": "2026-03-15T16:52:44Z"
@@ -3469,7 +3448,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:41Z",
       "updatedAt": "2026-03-15T16:52:41Z"
@@ -3500,7 +3479,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:38Z",
       "updatedAt": "2026-03-15T16:52:38Z"
@@ -3531,7 +3510,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:36Z",
       "updatedAt": "2026-03-15T16:52:36Z"
@@ -3562,7 +3541,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:33Z",
       "updatedAt": "2026-03-15T16:52:33Z"
@@ -3593,7 +3572,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-15T16:52:30Z",
       "updatedAt": "2026-03-15T16:52:30Z"
@@ -3969,7 +3948,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-14T15:25:36Z",
       "updatedAt": "2026-03-14T15:34:18Z"
@@ -4002,7 +3981,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2026-03-14T15:25:23Z",
       "updatedAt": "2026-03-14T15:34:17Z"
@@ -4161,9 +4140,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-18T20:39:48Z",
+      "repoLastMergedPrAt": "2026-12-19T01:46:07Z",
       "repoStars": 388,
-      "repoPushedAt": "2026-12-18T21:48:08Z",
+      "repoPushedAt": "2026-12-19T04:40:15Z",
       "createdAt": "2022-10-03T16:23:03Z",
       "updatedAt": "2025-10-10T04:06:22Z"
     },
@@ -5197,7 +5176,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-18T22:02:36Z",
       "updatedAt": "2024-06-20T14:23:17Z"
     },
@@ -5227,7 +5206,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-12-08T11:12:34Z",
       "updatedAt": "2024-06-16T10:51:05Z"
     },
@@ -5259,7 +5238,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-19T13:37:28Z",
       "updatedAt": "2024-06-16T10:50:07Z"
     },
@@ -5290,7 +5269,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2023-10-01T16:01:13Z",
       "updatedAt": "2024-02-13T14:19:20Z"
@@ -5321,7 +5300,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2023-10-01T15:56:49Z",
       "updatedAt": "2024-02-13T14:19:04Z"
@@ -5352,7 +5331,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2022-04-25T23:55:49Z",
       "updatedAt": "2024-02-13T14:17:37Z"
@@ -5384,7 +5363,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2022-04-18T19:06:50Z",
       "updatedAt": "2024-02-13T14:17:08Z"
@@ -5818,7 +5797,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2021-10-20T18:45:02Z",
       "updatedAt": "2021-10-30T15:34:09Z"
@@ -5945,7 +5924,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2021-03-22T23:33:39Z",
       "updatedAt": "2021-04-14T01:00:03Z"
     },
@@ -6007,7 +5986,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2021-01-24T22:40:47Z",
       "updatedAt": "2021-02-16T19:48:14Z"
@@ -6038,7 +6017,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario-api/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-13T01:38:45Z",
-      "repoStars": 67,
+      "repoStars": 68,
       "repoPushedAt": "2026-10-31T03:06:37Z",
       "createdAt": "2020-12-30T03:02:49Z",
       "updatedAt": "2020-12-30T03:02:49Z"
@@ -6071,7 +6050,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-04T07:13:14Z",
       "updatedAt": "2020-11-04T07:13:21Z"
     },
@@ -6103,7 +6082,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-11-02T23:54:38Z",
       "updatedAt": "2020-11-02T23:54:57Z"
     },
@@ -6133,7 +6112,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-06-23T15:49:44Z",
       "updatedAt": "2020-10-25T02:29:34Z"
     },
@@ -6226,7 +6205,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-07-06T15:52:21Z",
       "updatedAt": "2020-10-02T23:09:52Z"
     },
@@ -6288,7 +6267,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-06-28T23:16:48Z",
       "updatedAt": "2020-09-17T13:16:48Z"
     },
@@ -6318,7 +6297,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-04-09T22:02:24Z",
       "updatedAt": "2020-07-06T11:51:48Z"
     },
@@ -6349,40 +6328,9 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2020-04-26T10:01:45Z",
       "updatedAt": "2020-05-26T13:48:35Z"
-    },
-    {
-      "id": "mariohmol/js-brasil#12",
-      "number": 12,
-      "title": "Credit Card Mask",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/mariohmol/js-brasil/issues/12",
-      "repoFullName": "mariohmol/js-brasil",
-      "repoUrl": "https://github.com/mariohmol/js-brasil",
-      "repoSource": "descoberto",
-      "language": "TypeScript",
-      "category": "codigo",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "commentsCount": 7,
-      "hasLinkedPr": true,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": false,
-      "repoActiveRecent": false,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/mariohmol/js-brasil/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 0,
-      "repoLastMergedPrAt": "2026-04-14T04:21:10Z",
-      "repoStars": 247,
-      "repoPushedAt": "2026-08-20T20:31:28Z",
-      "createdAt": "2019-07-17T03:18:47Z",
-      "updatedAt": "2019-12-28T15:06:39Z"
     },
     {
       "id": "rust-br/rust-book-pt-br#54",
@@ -6504,7 +6452,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-09-03T20:26:35Z",
       "updatedAt": "2019-03-01T03:44:15Z"
     },
@@ -6565,7 +6513,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-04T03:01:17Z",
       "updatedAt": "2018-10-17T21:57:53Z"
     },
@@ -6718,7 +6666,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:51:01Z",
       "updatedAt": "2018-08-29T13:13:42Z"
     },
@@ -6750,7 +6698,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:57:05Z",
       "updatedAt": "2018-08-29T12:41:02Z"
     },
@@ -6782,7 +6730,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-13T23:58:53Z",
       "updatedAt": "2018-08-13T23:58:53Z"
     },
@@ -6815,7 +6763,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-04-16T08:04:23Z",
       "updatedAt": "2018-08-11T00:14:55Z"
     },
@@ -6846,7 +6794,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-08-02T12:15:39Z",
       "updatedAt": "2018-08-03T18:22:29Z"
     },
@@ -6877,7 +6825,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-07-26T21:17:18Z",
       "updatedAt": "2018-07-26T21:17:18Z"
     },
@@ -6908,7 +6856,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-03-26T19:32:13Z",
       "updatedAt": "2018-07-20T00:02:47Z"
     },
@@ -6940,7 +6888,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T05:13:22Z",
       "updatedAt": "2018-07-05T15:26:16Z"
     },
@@ -6971,7 +6919,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:48:37Z",
       "updatedAt": "2018-06-06T05:12:44Z"
     },
@@ -7003,7 +6951,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2025-06-19T13:29:54Z",
       "repoStars": 1080,
-      "repoPushedAt": "2026-12-18T06:11:10Z",
+      "repoPushedAt": "2026-12-18T23:35:50Z",
       "createdAt": "2018-06-06T04:37:16Z",
       "updatedAt": "2018-06-06T04:49:58Z"
     },
@@ -7320,11 +7268,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-05",
-      "freeIssues": 14,
-      "trackedIssues": 20
-    },
-    {
       "date": "2026-12-06",
       "freeIssues": 15,
       "trackedIssues": 21
@@ -7388,6 +7331,11 @@
       "date": "2026-12-18",
       "freeIssues": 118,
       "trackedIssues": 209
+    },
+    {
+      "date": "2026-12-19",
+      "freeIssues": 118,
+      "trackedIssues": 208
     }
   ]
 }

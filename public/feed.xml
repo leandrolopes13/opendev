@@ -7,7 +7,15 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Fri, 18 Dec 2026 21:47:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:47:38 GMT</lastBuildDate>
+    <item>
+      <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
+      <link>https://github.com/rzmt/logos-bancos-br/issues/20</link>
+      <guid isPermaLink="true">https://github.com/rzmt/logos-bancos-br/issues/20</guid>
+      <pubDate>Sat, 19 Dec 2026 02:20:58 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
       <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
@@ -31,14 +39,6 @@
       <pubDate>Thu, 10 Dec 2026 12:26:44 GMT</pubDate>
       <category>Python</category>
       <description>The psycopg2 package listed in requirements.txt needs libpq-dev (and similar packages) to be installed. It would be nice to list libpq-dev as a development dependency.... (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
-      <link>https://github.com/rzmt/logos-bancos-br/issues/20</link>
-      <guid isPermaLink="true">https://github.com/rzmt/logos-bancos-br/issues/20</guid>
-      <pubDate>Sat, 28 Nov 2026 04:38:15 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>A instituição ainda está sem logo no dataset. Pra resolver, só precisa de uma coisa: a URL do logo/ícone oficial, publicado no site da própria instituição. O que fazer... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[rzmt/logos-bancos-br #62] Docs: como usar na web sem CDN (CSP restrita)</title>
