@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:54:33.000Z",
+  "generatedAt": "2026-12-20T17:06:41.509Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
@@ -25,7 +25,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11753,
+      "stars": 11754,
       "license": "MIT",
       "pushedAt": "2026-12-18T13:03:04Z",
       "hasContributing": true,
@@ -48,11 +48,11 @@
       "locale": "pt-BR",
       "stars": 6394,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-19T20:28:19Z",
+      "pushedAt": "2026-12-20T17:04:05Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/filipedeschamps/tabnews.com.br/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-19T20:26:11Z",
+      "lastMergedPrAt": "2026-12-20T16:28:28Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
       "freeIssuesCount": 0
@@ -445,7 +445,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1673,
+      "stars": 1675,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-18T19:16:03Z",
       "hasContributing": true,
@@ -529,7 +529,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 391,
+      "stars": 392,
       "license": "MIT",
       "pushedAt": "2026-11-30T18:04:21Z",
       "hasContributing": true,
@@ -655,7 +655,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 28,
+      "stars": 29,
       "license": "MIT",
       "pushedAt": "2026-12-15T08:00:36Z",
       "hasContributing": true,
@@ -699,7 +699,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-20T10:25:18Z",
+      "pushedAt": "2026-12-20T11:55:26Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -779,7 +779,7 @@
       "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
-      "repoStars": 28,
+      "repoStars": 29,
       "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-09-07T22:31:30Z",
       "updatedAt": "2026-12-19T02:20:58Z"
@@ -967,7 +967,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11754,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
@@ -999,7 +999,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -1029,7 +1029,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 391,
+      "repoStars": 392,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:30Z",
       "updatedAt": "2026-11-18T04:25:30Z"
@@ -1061,7 +1061,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-19T01:46:18Z",
-      "repoStars": 391,
+      "repoStars": 392,
       "repoPushedAt": "2026-11-30T18:04:21Z",
       "createdAt": "2026-11-18T04:25:28Z",
       "updatedAt": "2026-11-18T04:25:28Z"
@@ -1124,7 +1124,7 @@
       "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
-      "repoStars": 28,
+      "repoStars": 29,
       "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-11-15T13:02:40Z",
       "updatedAt": "2026-11-15T13:02:46Z"
@@ -2050,7 +2050,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2083,7 +2083,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2206,7 +2206,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2236,7 +2236,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2299,7 +2299,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2332,7 +2332,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2364,7 +2364,7 @@
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-20T10:25:18Z",
+      "repoPushedAt": "2026-12-20T11:55:26Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -4421,7 +4421,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11754,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
@@ -4548,7 +4548,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11754,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
@@ -5828,7 +5828,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11754,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
