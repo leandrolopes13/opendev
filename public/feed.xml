@@ -7,7 +7,47 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Sun, 20 Dec 2026 17:06:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:22:35 GMT</lastBuildDate>
+    <item>
+      <title>[goul4rt/lgpd-skills #23] Modelos de issue e de PR</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/23</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/23</guid>
+      <pubDate>Sun, 20 Dec 2026 18:57:41 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[goul4rt/lgpd-skills #22] App de exemplo com vazamentos em Python (FastAPI)</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/22</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/22</guid>
+      <pubDate>Sun, 20 Dec 2026 18:57:39 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O examples/app-com-vazamento (#10) é em TypeScript/Prisma. Um equivalente em Python mostraria o /lgpd-audit funcionando num stack diferente e serviria de teste para os... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/21</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/21</guid>
+      <pubDate>Sun, 20 Dec 2026 18:57:37 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O README.en.md (#12) cobre o começo: o que é, quando usar, instalação, como usar e o aviso jurídico. O resto ainda aponta para o README em português. O que fazer Tradu... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[goul4rt/lgpd-skills #20] Validar os schemas Prisma também com MySQL</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/20</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/20</guid>
+      <pubDate>Sun, 20 Dec 2026 18:57:36 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O scripts/validate-prisma.mjs valida os schemas só com provider = &quot;postgresql&quot;. O #14 documentou que, no MySQL, o consent-schema.prisma precisa de ajuste (@db.Inet não... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[goul4rt/lgpd-skills #19] Helper para mascarar CPF, CNPJ, e-mail e telefone em logs</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/19</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/19</guid>
+      <pubDate>Sun, 20 Dec 2026 18:57:34 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O app de exemplo (examples/app-com-vazamento) mostra CPF e e-mail indo parar no log. A skill aponta o problema, mas não entrega uma correção pronta para colar. Um help... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
       <link>https://github.com/rzmt/logos-bancos-br/issues/20</link>
@@ -165,46 +205,6 @@
       <link>https://github.com/andrey-moura/lavi/issues/144</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/144</guid>
       <pubDate>Mon, 08 Jun 2026 01:33:05 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #120] Convert all possible lavi::lang::object::instantiate to lavi::lang::api::to_object</title>
-      <link>https://github.com/andrey-moura/lavi/issues/120</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/120</guid>
-      <pubDate>Sat, 30 May 2026 22:08:03 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #119] Create instance function for each lavi::lang::api static function</title>
-      <link>https://github.com/andrey-moura/lavi/issues/119</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/119</guid>
-      <pubDate>Sat, 30 May 2026 21:37:44 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #108] Convert parser exceptions to andy::lang::parser::exception</title>
-      <link>https://github.com/andrey-moura/lavi/issues/108</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/108</guid>
-      <pubDate>Sun, 17 May 2026 13:52:38 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #107] Convert every .cxx/hxx files to use 2 whitespaces</title>
-      <link>https://github.com/andrey-moura/lavi/issues/107</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
-      <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
-      <link>https://github.com/andrey-moura/lavi/issues/106</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
-      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
       <category>C++</category>
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
