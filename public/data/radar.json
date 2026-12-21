@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:22:35.152Z",
+  "generatedAt": "2026-12-21T05:01:57.149Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
@@ -25,7 +25,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11753,
+      "stars": 11756,
       "license": "MIT",
       "pushedAt": "2026-12-18T13:03:04Z",
       "hasContributing": true,
@@ -48,11 +48,11 @@
       "locale": "pt-BR",
       "stars": 6393,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-20T18:17:10Z",
+      "pushedAt": "2026-12-20T21:57:07Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/filipedeschamps/tabnews.com.br/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-20T18:15:24Z",
+      "lastMergedPrAt": "2026-12-20T21:56:55Z",
       "isArchived": false,
       "trackedIssuesCount": 0,
       "freeIssuesCount": 0
@@ -195,7 +195,7 @@
       "locale": "pt-BR",
       "stars": 541,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-14T03:12:15Z",
+      "pushedAt": "2026-12-21T03:09:18Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/reactjs/pt-br.react.dev/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
@@ -445,7 +445,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1675,
+      "stars": 1674,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-18T19:16:03Z",
       "hasContributing": true,
@@ -529,7 +529,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 393,
+      "stars": 394,
       "license": "MIT",
       "pushedAt": "2026-12-20T20:42:42Z",
       "hasContributing": true,
@@ -655,7 +655,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 29,
+      "stars": 30,
       "license": "MIT",
       "pushedAt": "2026-12-15T08:00:36Z",
       "hasContributing": true,
@@ -753,6 +753,37 @@
   ],
   "issues": [
     {
+      "id": "goul4rt/lgpd-skills#23",
+      "number": 23,
+      "title": "Modelos de issue e de PR",
+      "summary": "Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np...",
+      "url": "https://github.com/goul4rt/lgpd-skills/issues/23",
+      "repoFullName": "goul4rt/lgpd-skills",
+      "repoUrl": "https://github.com/goul4rt/lgpd-skills",
+      "repoSource": "descoberto",
+      "language": "TypeScript",
+      "category": "documentacao",
+      "labels": [
+        "documentation",
+        "good first issue"
+      ],
+      "commentsCount": 1,
+      "hasLinkedPr": false,
+      "hasAssignee": false,
+      "hasRecentClaim": false,
+      "claimAuthor": null,
+      "isFree": true,
+      "repoActiveRecent": true,
+      "repoHasContributing": true,
+      "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
+      "repoRecentMergedPrs": 5,
+      "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
+      "repoStars": 394,
+      "repoPushedAt": "2026-12-20T20:42:42Z",
+      "createdAt": "2026-12-20T18:57:41Z",
+      "updatedAt": "2026-12-20T21:32:02Z"
+    },
+    {
       "id": "goul4rt/lgpd-skills#24",
       "number": 24,
       "title": "Conferir as citações normativas de cada skill no texto oficial",
@@ -778,41 +809,10 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:42Z",
       "updatedAt": "2026-12-20T18:57:42Z"
-    },
-    {
-      "id": "goul4rt/lgpd-skills#23",
-      "number": 23,
-      "title": "Modelos de issue e de PR",
-      "summary": "Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np...",
-      "url": "https://github.com/goul4rt/lgpd-skills/issues/23",
-      "repoFullName": "goul4rt/lgpd-skills",
-      "repoUrl": "https://github.com/goul4rt/lgpd-skills",
-      "repoSource": "descoberto",
-      "language": "TypeScript",
-      "category": "documentacao",
-      "labels": [
-        "documentation",
-        "good first issue"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
-      "repoPushedAt": "2026-12-20T20:42:42Z",
-      "createdAt": "2026-12-20T18:57:41Z",
-      "updatedAt": "2026-12-20T18:57:41Z"
     },
     {
       "id": "goul4rt/lgpd-skills#22",
@@ -841,7 +841,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:39Z",
       "updatedAt": "2026-12-20T18:57:39Z"
@@ -872,7 +872,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:37Z",
       "updatedAt": "2026-12-20T18:57:37Z"
@@ -903,7 +903,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:36Z",
       "updatedAt": "2026-12-20T18:57:36Z"
@@ -934,7 +934,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:34Z",
       "updatedAt": "2026-12-20T18:57:34Z"
@@ -966,7 +966,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:33Z",
       "updatedAt": "2026-12-20T18:57:33Z"
@@ -997,7 +997,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 393,
+      "repoStars": 394,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:31Z",
       "updatedAt": "2026-12-20T18:57:31Z"
@@ -1029,7 +1029,7 @@
       "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
-      "repoStars": 29,
+      "repoStars": 30,
       "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-09-07T22:31:30Z",
       "updatedAt": "2026-12-19T02:20:58Z"
@@ -1217,7 +1217,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11756,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
@@ -1311,7 +1311,7 @@
       "contributingUrl": "https://github.com/rzmt/logos-bancos-br/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-11-15T00:05:34Z",
-      "repoStars": 29,
+      "repoStars": 30,
       "repoPushedAt": "2026-12-15T08:00:36Z",
       "createdAt": "2026-11-15T13:02:40Z",
       "updatedAt": "2026-11-15T13:02:46Z"
@@ -4608,7 +4608,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11756,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
@@ -4735,7 +4735,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11756,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
@@ -6015,7 +6015,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11753,
+      "repoStars": 11756,
       "repoPushedAt": "2026-12-18T13:03:04Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
@@ -7455,11 +7455,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-07",
-      "freeIssues": 16,
-      "trackedIssues": 22
-    },
-    {
       "date": "2026-12-08",
       "freeIssues": 17,
       "trackedIssues": 23
@@ -7521,6 +7516,11 @@
     },
     {
       "date": "2026-12-20",
+      "freeIssues": 123,
+      "trackedIssues": 214
+    },
+    {
+      "date": "2026-12-21",
       "freeIssues": 123,
       "trackedIssues": 214
     }
