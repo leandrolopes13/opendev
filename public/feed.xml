@@ -7,38 +7,14 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Wed, 23 Dec 2026 05:41:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:30:25 GMT</lastBuildDate>
     <item>
       <title>[felipesauer/monitor-sefaz #290] Pesquisa: fonte pública de status para a NF3e de MT</title>
       <link>https://github.com/felipesauer/monitor-sefaz/issues/290</link>
       <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/290</guid>
-      <pubDate>Mon, 21 Dec 2026 17:51:38 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 05:43:51 GMT</pubDate>
       <category>TypeScript</category>
       <description>Que problema isto resolve Dos 216 serviços que o monitor acompanha, a NF3e de MT é o único sem nenhuma fonte pública de status. O mapa mostra a NF3e de MT como Sem lei... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #286] docs: guia de como adicionar uma fonte de status</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/286</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/286</guid>
-      <pubDate>Mon, 21 Dec 2026 17:51:32 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve A fonte da SEFA-PR (#263) e a da SEFAZ-MS (#278) seguiram a mesma receita, mas ela está espalhada em uns 10 lugares do código e não está escr... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #285] ci(endpoint-check): abrir issue quando o catálogo tiver endpoint suspeito</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/285</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/285</guid>
-      <pubDate>Mon, 21 Dec 2026 17:51:30 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve Os endereços SOAP das SEFAZ mudam sem aviso. O endpoint-check semanal (.github/workflows/endpoint-check.yml, toda segunda às 07:41 UTC) confe... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #284] feat(notifier): canal ntfy para avisos no celular</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/284</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/284</guid>
-      <pubDate>Mon, 21 Dec 2026 17:51:28 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve Hoje os avisos de queda e de volta saem por Discord, Slack, Telegram, Microsoft Teams, Google Chat e webhook genérico. Para receber o aviso n... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
@@ -55,22 +31,6 @@
       <pubDate>Sun, 20 Dec 2026 21:32:02 GMT</pubDate>
       <category>TypeScript</category>
       <description>Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[goul4rt/lgpd-skills #22] App de exemplo com vazamentos em Python (FastAPI)</title>
-      <link>https://github.com/goul4rt/lgpd-skills/issues/22</link>
-      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/22</guid>
-      <pubDate>Sun, 20 Dec 2026 18:57:39 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O examples/app-com-vazamento (#10) é em TypeScript/Prisma. Um equivalente em Python mostraria o /lgpd-audit funcionando num stack diferente e serviria de teste para os... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[goul4rt/lgpd-skills #20] Validar os schemas Prisma também com MySQL</title>
-      <link>https://github.com/goul4rt/lgpd-skills/issues/20</link>
-      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/20</guid>
-      <pubDate>Sun, 20 Dec 2026 18:57:36 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O scripts/validate-prisma.mjs valida os schemas só com provider = &quot;postgresql&quot;. O #14 documentou que, no MySQL, o consent-schema.prisma precisa de ajuste (@db.Inet não... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[rzmt/logos-bancos-br #20] Adicionar logo: Banco Toyota (COMPE 0387, ISPB 03215790)</title>
@@ -207,6 +167,46 @@
       <pubDate>Tue, 06 Oct 2026 05:27:51 GMT</pubDate>
       <category>Scala</category>
       <description>What marola has more than ten contributors across eight repos, and talk happens in GitHub issues, PRs and private chats. There&apos;s no shared place for quick questions, f... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #533] Clean up 249 remote branches (220 are already merged) and stop them piling up again</title>
+      <link>https://github.com/marola-dev/marola/issues/533</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/533</guid>
+      <pubDate>Wed, 30 Sep 2026 16:47:15 GMT</pubDate>
+      <category>Scala</category>
+      <description>What The repo has 249 branches (counted 2026-09-30), and almost all of them are leftovers. The repo squash-merges and never deletes head branches, so every merged PR l... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #409] DeepWiki for marola: .devin/wiki.json page plan now, public wiki at Release 0</title>
+      <link>https://github.com/marola-dev/marola/issues/409</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/409</guid>
+      <pubDate>Wed, 23 Sep 2026 18:34:54 GMT</pubDate>
+      <category>Scala</category>
+      <description>Problem marola has plenty of docs (docs/ARCHITECTURE.md, 60+ MIPs, docs/README.md as an index), but no quick way for a newcomer to ask &quot;how does the swimability score... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #144] Documentation of the std</title>
+      <link>https://github.com/andrey-moura/lavi/issues/144</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/144</guid>
+      <pubDate>Mon, 08 Jun 2026 01:33:05 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #120] Convert all possible lavi::lang::object::instantiate to lavi::lang::api::to_object</title>
+      <link>https://github.com/andrey-moura/lavi/issues/120</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/120</guid>
+      <pubDate>Sat, 30 May 2026 22:08:03 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #119] Create instance function for each lavi::lang::api static function</title>
+      <link>https://github.com/andrey-moura/lavi/issues/119</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/119</guid>
+      <pubDate>Sat, 30 May 2026 21:37:44 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
