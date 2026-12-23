@@ -7,7 +7,15 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Wed, 23 Dec 2026 13:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:45:47 GMT</lastBuildDate>
+    <item>
+      <title>[felipesauer/monitor-sefaz #462] API pública: o filtro por estado é ignorado, e faltam as ocorrências e as notícias</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/462</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/462</guid>
+      <pubDate>Wed, 23 Dec 2026 20:49:12 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>A API pública aceita /api/v1/status?uf=SP e responde com os 157 serviços do Brasil, sem erro. Nem ?uf=XX, que não existe, é recusado. E não há rota para as ocorrências... (TypeScript · Atenção: @felipesauer demonstrou interesse recente.)</description>
+    </item>
     <item>
       <title>[felipesauer/monitor-sefaz #290] Pesquisa: fonte pública de status para a NF3e de MT</title>
       <link>https://github.com/felipesauer/monitor-sefaz/issues/290</link>
@@ -197,14 +205,6 @@
       <link>https://github.com/andrey-moura/lavi/issues/120</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/120</guid>
       <pubDate>Sat, 30 May 2026 22:08:03 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #119] Create instance function for each lavi::lang::api static function</title>
-      <link>https://github.com/andrey-moura/lavi/issues/119</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/119</guid>
-      <pubDate>Sat, 30 May 2026 21:37:44 GMT</pubDate>
       <category>C++</category>
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
