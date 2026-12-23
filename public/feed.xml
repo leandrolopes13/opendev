@@ -7,39 +7,7 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Tue, 22 Dec 2026 22:54:13 GMT</lastBuildDate>
-    <item>
-      <title>[felipesauer/monitor-sefaz #306] feat(mcp): get_sefaz_timeline nomeia as NTs sem tabela de datas lida</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/306</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/306</guid>
-      <pubDate>Mon, 21 Dec 2026 21:35:11 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve A ferramenta get_sefaz_timeline do MCP (#295) avisa, no fim da resposta, &quot;Nota Técnica sem datas acima: o monitor não leu a tabela dela. Veja... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #305] fix(news): filtro de relevância deixa passar notícia fora do assunto</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/305</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/305</guid>
-      <pubDate>Mon, 21 Dec 2026 21:35:10 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve As fontes gerais de notícias (Receita, Fazenda e CGIBS) passam por isAboutDfe (apps/collector/src/news.ts), que aceita qualquer texto com uma... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #304] fix(news): deduplicar a mesma notícia vinda de fontes diferentes</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/304</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/304</guid>
-      <pubDate>Mon, 21 Dec 2026 21:35:08 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve Desde que a Fazenda e o CGIBS entraram no feed de notícias (#296), a mesma notícia aparece duas vezes, com títulos um pouco diferentes. Exemp... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #302] ci: smoke test da imagem Docker do self-host</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/302</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/302</guid>
-      <pubDate>Mon, 21 Dec 2026 21:35:05 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve O self-host quebrou (#300) e isso passou despercebido porque nenhum workflow builda a imagem. O CI testa o código, não a imagem. O que propor... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 05:41:17 GMT</lastBuildDate>
     <item>
       <title>[felipesauer/monitor-sefaz #290] Pesquisa: fonte pública de status para a NF3e de MT</title>
       <link>https://github.com/felipesauer/monitor-sefaz/issues/290</link>
@@ -47,14 +15,6 @@
       <pubDate>Mon, 21 Dec 2026 17:51:38 GMT</pubDate>
       <category>TypeScript</category>
       <description>Que problema isto resolve Dos 216 serviços que o monitor acompanha, a NF3e de MT é o único sem nenhuma fonte pública de status. O mapa mostra a NF3e de MT como Sem lei... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #287] feat(mcp): ferramenta de disponibilidade por UF e documento</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/287</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/287</guid>
-      <pubDate>Mon, 21 Dec 2026 17:51:34 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Que problema isto resolve O servidor MCP (@monitor-sefaz/mcp, também em /mcp no Worker) responde o status agora, as ocorrências dos últimos 90 dias, as mudanças previs... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[felipesauer/monitor-sefaz #286] docs: guia de como adicionar uma fonte de status</title>
@@ -207,6 +167,46 @@
       <pubDate>Sat, 10 Oct 2026 18:52:11 GMT</pubDate>
       <category>JavaScript</category>
       <description>Make sure no string is missing when someone adds a new one. Every key in src/i18n/pt.js exists in src/i18n/en.js (and vice versa) Same check for public/i18n/pt.js and... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[zrdep/chegou #3] Tests: helpers (token, filenames, args, formatting)</title>
+      <link>https://github.com/zrdep/chegou/issues/3</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/3</guid>
+      <pubDate>Sat, 10 Oct 2026 18:50:57 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Unit tests for small pure functions. Token length matches mode (4 bytes local, 8 bytes tunnel) Token check rejects wrong and missing tokens sanitizeFilename strips pat... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #146] Use klass-&gt;functions = ... instead of creating each function individually</title>
+      <link>https://github.com/andrey-moura/lavi/issues/146</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/146</guid>
+      <pubDate>Tue, 06 Oct 2026 17:12:32 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #138] Convert all calls to std::make_shared&lt;lavi::lang::object&gt; to lavi::lang::api::new_object ot lavi::lang::api::to_object</title>
+      <link>https://github.com/andrey-moura/lavi/issues/138</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/138</guid>
+      <pubDate>Tue, 06 Oct 2026 17:10:42 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #185] Use fixed size array on parser::parse_node</title>
+      <link>https://github.com/andrey-moura/lavi/issues/185</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/185</guid>
+      <pubDate>Tue, 06 Oct 2026 17:09:45 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #677] Create a marola Discord server, split by area (dev, ux, ml, product, oods), and link it from the README</title>
+      <link>https://github.com/marola-dev/marola/issues/677</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/677</guid>
+      <pubDate>Tue, 06 Oct 2026 05:27:51 GMT</pubDate>
+      <category>Scala</category>
+      <description>What marola has more than ten contributors across eight repos, and talk happens in GitHub issues, PRs and private chats. There&apos;s no shared place for quick questions, f... (Scala · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
