@@ -7,55 +7,7 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Thu, 24 Dec 2026 13:37:39 GMT</lastBuildDate>
-    <item>
-      <title>[felipesauer/monitor-sefaz #497] Os testes do core falham em rede com proxy</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/497</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/497</guid>
-      <pubDate>Thu, 24 Dec 2026 09:37:25 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Quem trabalha numa rede com HTTPS_PROXY clona, roda pnpm test e vê duas falhas sem ter mudado nada. O README diz que os testes não dependem da rede. Como ver: HTTPS_PR... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #507] Disponibilidade aparece 0,01 ponto a menos em alguns meses</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/507</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/507</guid>
-      <pubDate>Thu, 24 Dec 2026 09:37:24 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>2.496 leituras no ar em 2.500 são 99,84%, e o relatório mensal mostra 99,83%. É o arredondamento: a conta em ponto flutuante dá 99,8399…, e o corte para baixo leva o c... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #505] BP-e e Agenda podem mostrar datas diferentes para a mesma Nota Técnica</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/505</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/505</guid>
-      <pubDate>Thu, 24 Dec 2026 09:37:24 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>A página do BP-e tem cópias próprias das funções que leem o número e a versão de uma nota. Elas já ficaram diferentes das que a Agenda usa: com um título como &quot;Nota Té... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #508] Remover componentes do site que ninguém usa</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/508</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/508</guid>
-      <pubDate>Thu, 24 Dec 2026 09:22:59 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Cerca de 440 linhas do site não aparecem em nenhuma tela: apps/web/src/components/ServiceGrid.tsx não é importado por ninguém; ServiceCard.tsx só é usado por ele e pel... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #496] Serviço sem medida de tempo aparece como &quot;&lt;1 s&quot; e puxa a média para baixo</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/496</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/496</guid>
-      <pubDate>Thu, 24 Dec 2026 09:22:59 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>No self-host, o BP-e e a NF3e aparecem com acesso &quot;&lt;1 s&quot;, mas ninguém mediu o tempo deles. A fonte manda 0 quando não mede, e esse 0 também entra na média: num teste,... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #522] Avisos no navegador: sem o armazenamento local, dá erro com o aviso já ligado</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/522</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/522</guid>
-      <pubDate>Thu, 24 Dec 2026 09:22:58 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>Num navegador que recusa gravar no localStorage (cota cheia, por exemplo), ligar os avisos de um estado assina no servidor e só depois falha. A tela mostra erro, mas o... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 22:41:17 GMT</lastBuildDate>
     <item>
       <title>[felipesauer/monitor-sefaz #513] Mudar só o CLI republica o site, o Worker e a imagem</title>
       <link>https://github.com/felipesauer/monitor-sefaz/issues/513</link>
@@ -63,22 +15,6 @@
       <pubDate>Thu, 24 Dec 2026 04:33:39 GMT</pubDate>
       <category>TypeScript</category>
       <description>O deploy-worker.yml, o docker-publish.yml e o deploy-pages.yml rodam com qualquer mudança em packages/**. Uma mudança só em packages/cli refaz os três, e nenhum deles... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #510] Coletor: juntar tabelas e contas repetidas</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/510</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/510</guid>
-      <pubDate>Thu, 24 Dec 2026 04:33:36 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>SEVERITY já é exportada por packages/contracts/src/incident-round.ts e está copiada em historyDownsample.ts e monthlyReports.ts, em apps/collector/src/; median tem cin... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #509] Juntar funções repetidas do site: XML, meses e listas</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/509</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/509</guid>
-      <pubDate>Thu, 24 Dec 2026 04:33:36 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>A mesma função existe em vários arquivos do site, e as cópias já ficaram diferentes: escapeXml tem três (feed.ts, reports.ts e sitemap.ts), e só a de feed.ts tira os c... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[felipesauer/monitor-sefaz #492] Celular: rolando a tabela para o lado, some o nome do estado</title>
@@ -207,6 +143,70 @@
       <pubDate>Sat, 10 Oct 2026 18:55:34 GMT</pubDate>
       <category>JavaScript</category>
       <description>Looking for someone with an Android to test: Opening via QR Uploading photos, videos and a 1 GB+ file Downloading a file shared from the PC Please comment with Android... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[zrdep/chegou #5] Tests: pt and en translations stay in sync</title>
+      <link>https://github.com/zrdep/chegou/issues/5</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/5</guid>
+      <pubDate>Sat, 10 Oct 2026 18:52:11 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Make sure no string is missing when someone adds a new one. Every key in src/i18n/pt.js exists in src/i18n/en.js (and vice versa) Same check for public/i18n/pt.js and... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[zrdep/chegou #3] Tests: helpers (token, filenames, args, formatting)</title>
+      <link>https://github.com/zrdep/chegou/issues/3</link>
+      <guid isPermaLink="true">https://github.com/zrdep/chegou/issues/3</guid>
+      <pubDate>Sat, 10 Oct 2026 18:50:57 GMT</pubDate>
+      <category>JavaScript</category>
+      <description>Unit tests for small pure functions. Token length matches mode (4 bytes local, 8 bytes tunnel) Token check rejects wrong and missing tokens sanitizeFilename strips pat... (JavaScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #146] Use klass-&gt;functions = ... instead of creating each function individually</title>
+      <link>https://github.com/andrey-moura/lavi/issues/146</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/146</guid>
+      <pubDate>Tue, 06 Oct 2026 17:12:32 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #138] Convert all calls to std::make_shared&lt;lavi::lang::object&gt; to lavi::lang::api::new_object ot lavi::lang::api::to_object</title>
+      <link>https://github.com/andrey-moura/lavi/issues/138</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/138</guid>
+      <pubDate>Tue, 06 Oct 2026 17:10:42 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #185] Use fixed size array on parser::parse_node</title>
+      <link>https://github.com/andrey-moura/lavi/issues/185</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/185</guid>
+      <pubDate>Tue, 06 Oct 2026 17:09:45 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #677] Create a marola Discord server, split by area (dev, ux, ml, product, oods), and link it from the README</title>
+      <link>https://github.com/marola-dev/marola/issues/677</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/677</guid>
+      <pubDate>Tue, 06 Oct 2026 05:27:51 GMT</pubDate>
+      <category>Scala</category>
+      <description>What marola has more than ten contributors across eight repos, and talk happens in GitHub issues, PRs and private chats. There&apos;s no shared place for quick questions, f... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #533] Clean up 249 remote branches (220 are already merged) and stop them piling up again</title>
+      <link>https://github.com/marola-dev/marola/issues/533</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/533</guid>
+      <pubDate>Wed, 30 Sep 2026 16:47:15 GMT</pubDate>
+      <category>Scala</category>
+      <description>What The repo has 249 branches (counted 2026-09-30), and almost all of them are leftovers. The repo squash-merges and never deletes head branches, so every merged PR l... (Scala · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[marola-dev/marola #409] DeepWiki for marola: .devin/wiki.json page plan now, public wiki at Release 0</title>
+      <link>https://github.com/marola-dev/marola/issues/409</link>
+      <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/409</guid>
+      <pubDate>Wed, 23 Sep 2026 18:34:54 GMT</pubDate>
+      <category>Scala</category>
+      <description>Problem marola has plenty of docs (docs/ARCHITECTURE.md, 60+ MIPs, docs/README.md as an index), but no quick way for a newcomer to ask &quot;how does the swimability score... (Scala · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
