@@ -7,15 +7,7 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Fri, 25 Dec 2026 13:28:13 GMT</lastBuildDate>
-    <item>
-      <title>[felipesauer/monitor-sefaz #570] Na impressão, as barras de Disponibilidade e as bolinhas da página do estado somem</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/570</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/570</guid>
-      <pubDate>Fri, 25 Dec 2026 03:57:42 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>A #567 fez os marcadores de cor da home, de Contingência e de Ocorrências continuarem na impressão e no alto contraste do Windows. Outras páginas têm marcadores iguais... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 22:41:23 GMT</lastBuildDate>
     <item>
       <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/21</link>
@@ -129,14 +121,6 @@
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[andrey-moura/lavi #138] Convert all calls to std::make_shared&lt;lavi::lang::object&gt; to lavi::lang::api::new_object ot lavi::lang::api::to_object</title>
-      <link>https://github.com/andrey-moura/lavi/issues/138</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/138</guid>
-      <pubDate>Tue, 06 Oct 2026 17:10:42 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[andrey-moura/lavi #185] Use fixed size array on parser::parse_node</title>
       <link>https://github.com/andrey-moura/lavi/issues/185</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/185</guid>
@@ -177,14 +161,6 @@
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[andrey-moura/lavi #120] Convert all possible lavi::lang::object::instantiate to lavi::lang::api::to_object</title>
-      <link>https://github.com/andrey-moura/lavi/issues/120</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/120</guid>
-      <pubDate>Sat, 30 May 2026 22:08:03 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[andrey-moura/lavi #119] Create instance function for each lavi::lang::api static function</title>
       <link>https://github.com/andrey-moura/lavi/issues/119</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/119</guid>
@@ -207,6 +183,30 @@
       <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
       <category>C++</category>
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
+      <link>https://github.com/andrey-moura/lavi/issues/106</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
+      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1442] Tutorial primeiro scraper</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1442</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1442</guid>
+      <pubDate>Sat, 02 May 2026 22:50:01 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #96] Replace all andy/ includes using the &lt; ppreprocessor to &quot;</title>
+      <link>https://github.com/andrey-moura/lavi/issues/96</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/96</guid>
+      <pubDate>Wed, 15 Apr 2026 22:44:41 GMT</pubDate>
+      <category>C++</category>
+      <description>Example: #include &lt;andy.hpp&gt; To: #include &quot;andy.hpp&quot; (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
