@@ -7,7 +7,15 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Sat, 26 Dec 2026 12:46:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:37:33 GMT</lastBuildDate>
+    <item>
+      <title>[felipesauer/monitor-sefaz #620] Self-host: selo do estado gerado pela própria instalação</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/620</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/620</guid>
+      <pubDate>Sat, 26 Dec 2026 15:31:54 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O selo SVG (&quot;SEFAZ-MT | no ar&quot;) só existe na API pública. Quem hospeda o monitor numa rede fechada não consegue pôr o selo na wiki ou no sistema interno. Onde: o desen... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/21</link>
@@ -161,36 +169,12 @@
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[andrey-moura/lavi #107] Convert every .cxx/hxx files to use 2 whitespaces</title>
-      <link>https://github.com/andrey-moura/lavi/issues/107</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
-      <pubDate>Sun, 17 May 2026 13:52:30 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #106] Convert every .andy files to use 2 whitespaces</title>
-      <link>https://github.com/andrey-moura/lavi/issues/106</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/106</guid>
-      <pubDate>Sun, 17 May 2026 13:52:22 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[okfn-brasil/querido-diario #1442] Tutorial primeiro scraper</title>
       <link>https://github.com/okfn-brasil/querido-diario/issues/1442</link>
       <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1442</guid>
       <pubDate>Sat, 02 May 2026 22:50:01 GMT</pubDate>
       <category>Python</category>
       <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[andrey-moura/lavi #96] Replace all andy/ includes using the &lt; ppreprocessor to &quot;</title>
-      <link>https://github.com/andrey-moura/lavi/issues/96</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/96</guid>
-      <pubDate>Wed, 15 Apr 2026 22:44:41 GMT</pubDate>
-      <category>C++</category>
-      <description>Example: #include &lt;andy.hpp&gt; To: #include &quot;andy.hpp&quot; (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[okfn-brasil/querido-diario #1434] Criar tutoriais de Getting Started</title>
@@ -207,6 +191,22 @@
       <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
       <category>Python</category>
       <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1440] Traduzir para EN-US</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1440</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1440</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:33 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1439] Criar diagramas</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1439</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1439</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:31 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
