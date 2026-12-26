@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T05:29:25.737Z",
+  "generatedAt": "2026-12-26T12:46:52.097Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
     "curatedRepos": 21,
     "discoveredRepos": 14,
     "activeRepos": 19,
-    "trackedIssues": 209,
+    "trackedIssues": 208,
     "freeIssues": 113,
     "claimedIssues": 1,
     "cleanFreeIssues": 112,
-    "linkedPrIssues": 80,
+    "linkedPrIssues": 79,
     "documentationIssues": 79,
     "languagesCount": 12
   },
@@ -678,13 +678,13 @@
       "locale": "pt-BR",
       "stars": 25,
       "license": "MIT",
-      "pushedAt": "2026-12-25T15:41:44Z",
+      "pushedAt": "2026-12-26T12:32:25Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/felipesauer/monitor-sefaz/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-25T15:38:43Z",
+      "lastMergedPrAt": "2026-12-26T12:29:42Z",
       "isArchived": false,
-      "trackedIssuesCount": 2,
+      "trackedIssuesCount": 1,
       "freeIssuesCount": 0
     },
     {
@@ -699,7 +699,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-25T11:48:40Z",
+      "pushedAt": "2026-12-26T11:16:46Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 2,
@@ -753,38 +753,6 @@
   ],
   "issues": [
     {
-      "id": "felipesauer/monitor-sefaz#602",
-      "number": 602,
-      "title": "Self-host: o /status também deve aceitar vários estados e documentos de uma vez",
-      "summary": "GET /api/v1/status?uf=SP,MG funciona no Worker público desde a #583, e no self-host responde 400: lá só vale um valor por filtro. Quem troca o endereço público pelo da...",
-      "url": "https://github.com/felipesauer/monitor-sefaz/issues/602",
-      "repoFullName": "felipesauer/monitor-sefaz",
-      "repoUrl": "https://github.com/felipesauer/monitor-sefaz",
-      "repoSource": "descoberto",
-      "language": "TypeScript",
-      "category": "codigo",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "commentsCount": 1,
-      "hasLinkedPr": true,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": false,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/felipesauer/monitor-sefaz/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T15:38:43Z",
-      "repoStars": 25,
-      "repoPushedAt": "2026-12-25T15:41:44Z",
-      "createdAt": "2026-12-25T15:34:49Z",
-      "updatedAt": "2026-12-25T16:27:44Z"
-    },
-    {
       "id": "felipesauer/monitor-sefaz#303",
       "number": 303,
       "title": "Testar o guia de deploy num painel Docker de verdade (EasyPanel ou Coolify)",
@@ -809,9 +777,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/felipesauer/monitor-sefaz/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T15:38:43Z",
+      "repoLastMergedPrAt": "2026-12-26T12:29:42Z",
       "repoStars": 25,
-      "repoPushedAt": "2026-12-25T15:41:44Z",
+      "repoPushedAt": "2026-12-26T12:32:25Z",
       "createdAt": "2026-12-21T21:35:07Z",
       "updatedAt": "2026-12-25T04:50:35Z"
     },
@@ -1311,7 +1279,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -2269,7 +2237,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2302,7 +2270,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2365,7 +2333,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2395,7 +2363,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2458,7 +2426,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2491,7 +2459,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2523,7 +2491,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-25T11:48:40Z",
+      "repoPushedAt": "2026-12-26T11:16:46Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -7370,7 +7338,7 @@
     {
       "date": "2026-12-26",
       "freeIssues": 113,
-      "trackedIssues": 209
+      "trackedIssues": 208
     }
   ]
 }
