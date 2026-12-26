@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T22:41:23.002Z",
+  "generatedAt": "2026-12-26T05:29:25.737Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
     "curatedRepos": 21,
     "discoveredRepos": 14,
     "activeRepos": 19,
-    "trackedIssues": 211,
-    "freeIssues": 115,
+    "trackedIssues": 209,
+    "freeIssues": 113,
     "claimedIssues": 1,
-    "cleanFreeIssues": 114,
+    "cleanFreeIssues": 112,
     "linkedPrIssues": 80,
     "documentationIssues": 79,
     "languagesCount": 12
@@ -214,7 +214,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 453,
+      "stars": 454,
       "license": "NOASSERTION",
       "pushedAt": "2026-01-11T01:27:28Z",
       "hasContributing": true,
@@ -720,14 +720,14 @@
       "locale": "pt-BR",
       "stars": 20,
       "license": "MIT",
-      "pushedAt": "2026-12-25T22:36:29Z",
+      "pushedAt": "2026-12-26T04:40:04Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-25T21:17:04Z",
+      "lastMergedPrAt": "2026-12-26T04:39:13Z",
       "isArchived": false,
-      "trackedIssuesCount": 8,
-      "freeIssuesCount": 8
+      "trackedIssuesCount": 6,
+      "freeIssuesCount": 6
     },
     {
       "fullName": "anapaulagomes/cacimbao",
@@ -1800,7 +1800,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:29Z",
       "updatedAt": "2026-10-24T13:50:02Z"
@@ -1831,7 +1831,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:25Z",
       "updatedAt": "2026-10-24T13:50:01Z"
@@ -1862,7 +1862,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:35Z",
       "updatedAt": "2026-10-24T13:49:58Z"
@@ -1893,7 +1893,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:40Z",
       "updatedAt": "2026-10-24T13:49:56Z"
@@ -1925,7 +1925,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:53Z",
       "updatedAt": "2026-10-24T13:49:53Z"
@@ -1955,7 +1955,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-08T15:41:00Z",
       "updatedAt": "2026-10-24T13:49:45Z"
@@ -2330,41 +2330,11 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-06-09T01:14:13Z",
       "updatedAt": "2026-10-06T17:12:32Z"
-    },
-    {
-      "id": "andrey-moura/lavi#185",
-      "number": 185,
-      "title": "Use fixed size array on parser::parse_node",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/andrey-moura/lavi/issues/185",
-      "repoFullName": "andrey-moura/lavi",
-      "repoUrl": "https://github.com/andrey-moura/lavi",
-      "repoSource": "descoberto",
-      "language": "C++",
-      "category": "codigo",
-      "labels": [
-        "good first issue"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
-      "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
-      "createdAt": "2026-10-06T17:09:45Z",
-      "updatedAt": "2026-10-06T17:09:45Z"
     },
     {
       "id": "marola-dev/marola#677",
@@ -2826,9 +2796,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-06-08T01:33:05Z",
       "updatedAt": "2026-06-08T01:33:05Z"
     },
@@ -2857,9 +2827,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-05-30T21:37:44Z",
       "updatedAt": "2026-05-30T21:37:44Z"
     },
@@ -2897,37 +2867,6 @@
       "updatedAt": "2026-05-23T14:12:12Z"
     },
     {
-      "id": "andrey-moura/lavi#108",
-      "number": 108,
-      "title": "Convert parser exceptions to andy::lang::parser::exception",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/andrey-moura/lavi/issues/108",
-      "repoFullName": "andrey-moura/lavi",
-      "repoUrl": "https://github.com/andrey-moura/lavi",
-      "repoSource": "descoberto",
-      "language": "C++",
-      "category": "codigo",
-      "labels": [
-        "good first issue",
-        "Refactor"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
-      "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
-      "createdAt": "2026-05-17T13:52:00Z",
-      "updatedAt": "2026-05-17T13:52:38Z"
-    },
-    {
       "id": "andrey-moura/lavi#107",
       "number": 107,
       "title": "Convert every .cxx/hxx files to use 2 whitespaces",
@@ -2952,9 +2891,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-05-17T04:08:14Z",
       "updatedAt": "2026-05-17T13:52:30Z"
     },
@@ -2983,9 +2922,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-05-17T04:07:56Z",
       "updatedAt": "2026-05-17T13:52:22Z"
     },
@@ -3045,9 +2984,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-25T21:17:04Z",
+      "repoLastMergedPrAt": "2026-12-26T04:39:13Z",
       "repoStars": 20,
-      "repoPushedAt": "2026-12-25T22:36:29Z",
+      "repoPushedAt": "2026-12-26T04:40:04Z",
       "createdAt": "2026-04-15T22:44:33Z",
       "updatedAt": "2026-04-15T22:44:41Z"
     },
@@ -6330,7 +6269,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T18:39:13Z",
       "updatedAt": "2020-09-24T23:03:16Z"
@@ -6453,7 +6392,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:40:01Z",
       "updatedAt": "2019-10-03T13:36:42Z"
@@ -6483,7 +6422,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T19:02:36Z",
       "updatedAt": "2019-10-03T13:27:14Z"
@@ -6577,7 +6516,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T17:13:03Z",
       "updatedAt": "2019-02-20T00:03:06Z"
@@ -6638,7 +6577,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-03-06T14:39:05Z",
       "updatedAt": "2018-10-17T11:03:35Z"
@@ -6668,7 +6607,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-20T21:41:36Z",
       "updatedAt": "2018-10-14T01:04:49Z"
@@ -6698,7 +6637,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:07:42Z",
       "updatedAt": "2018-10-14T01:03:19Z"
@@ -7139,7 +7078,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 453,
+      "repoStars": 454,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-21T14:56:57Z",
       "updatedAt": "2018-02-17T12:15:43Z"
@@ -7364,11 +7303,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-12",
-      "freeIssues": 18,
-      "trackedIssues": 24
-    },
-    {
       "date": "2026-12-13",
       "freeIssues": 120,
       "trackedIssues": 210
@@ -7432,6 +7366,11 @@
       "date": "2026-12-25",
       "freeIssues": 115,
       "trackedIssues": 211
+    },
+    {
+      "date": "2026-12-26",
+      "freeIssues": 113,
+      "trackedIssues": 209
     }
   ]
 }

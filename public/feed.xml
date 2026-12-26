@@ -7,7 +7,7 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Fri, 25 Dec 2026 22:41:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:29:25 GMT</lastBuildDate>
     <item>
       <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/21</link>
@@ -121,14 +121,6 @@
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[andrey-moura/lavi #185] Use fixed size array on parser::parse_node</title>
-      <link>https://github.com/andrey-moura/lavi/issues/185</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/185</guid>
-      <pubDate>Tue, 06 Oct 2026 17:09:45 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[marola-dev/marola #677] Create a marola Discord server, split by area (dev, ux, ml, product, oods), and link it from the README</title>
       <link>https://github.com/marola-dev/marola/issues/677</link>
       <guid isPermaLink="true">https://github.com/marola-dev/marola/issues/677</guid>
@@ -169,14 +161,6 @@
       <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
-      <title>[andrey-moura/lavi #108] Convert parser exceptions to andy::lang::parser::exception</title>
-      <link>https://github.com/andrey-moura/lavi/issues/108</link>
-      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/108</guid>
-      <pubDate>Sun, 17 May 2026 13:52:38 GMT</pubDate>
-      <category>C++</category>
-      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
       <title>[andrey-moura/lavi #107] Convert every .cxx/hxx files to use 2 whitespaces</title>
       <link>https://github.com/andrey-moura/lavi/issues/107</link>
       <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/107</guid>
@@ -207,6 +191,22 @@
       <pubDate>Wed, 15 Apr 2026 22:44:41 GMT</pubDate>
       <category>C++</category>
       <description>Example: #include &lt;andy.hpp&gt; To: #include &quot;andy.hpp&quot; (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1434] Criar tutoriais de Getting Started</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1434</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1434</guid>
+      <pubDate>Mon, 23 Mar 2026 17:29:29 GMT</pubDate>
+      <category>Python</category>
+      <description>🎯 Objetivo [BAIXO] Criar tutoriais de Getting Started - querido-diario 📋 Contexto Conforme plano de documentação do Querido Diário (Sprint 2026-Q1). 🔗 Sub-issues (A... (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1445] Traduzir tutoriais</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1445</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1445</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
