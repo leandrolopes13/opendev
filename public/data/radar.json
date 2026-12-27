@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T12:57:37.115Z",
+  "generatedAt": "2026-12-27T22:02:07.238Z",
   "generatedSource": "github-actions",
   "summary": {
-    "trackedRepos": 35,
+    "trackedRepos": 34,
     "curatedRepos": 21,
-    "discoveredRepos": 14,
-    "activeRepos": 18,
-    "trackedIssues": 207,
-    "freeIssues": 111,
+    "discoveredRepos": 13,
+    "activeRepos": 17,
+    "trackedIssues": 204,
+    "freeIssues": 108,
     "claimedIssues": 1,
-    "cleanFreeIssues": 110,
+    "cleanFreeIssues": 107,
     "linkedPrIssues": 79,
-    "documentationIssues": 79,
-    "languagesCount": 12
+    "documentationIssues": 78,
+    "languagesCount": 11
   },
   "repositories": [
     {
@@ -25,7 +25,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11771,
+      "stars": 11772,
       "license": "MIT",
       "pushedAt": "2026-12-25T13:03:10Z",
       "hasContributing": true,
@@ -151,7 +151,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 4402,
+      "stars": 4403,
       "license": "Sem licença",
       "pushedAt": "2026-11-14T19:58:48Z",
       "hasContributing": true,
@@ -445,7 +445,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1694,
+      "stars": 1695,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-21T19:32:44Z",
       "hasContributing": true,
@@ -529,7 +529,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 406,
+      "stars": 407,
       "license": "MIT",
       "pushedAt": "2026-12-20T20:42:42Z",
       "hasContributing": true,
@@ -573,7 +573,7 @@
       "locale": "pt-BR",
       "stars": 346,
       "license": "MIT",
-      "pushedAt": "2026-11-30T15:30:16Z",
+      "pushedAt": "2026-12-27T17:14:07Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/pedrohyvo/cypress-docs-pt-br/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 0,
@@ -699,34 +699,13 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-26T11:16:46Z",
+      "pushedAt": "2026-12-27T16:27:58Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 2,
       "lastMergedPrAt": "2026-12-02T20:39:46Z",
       "isArchived": false,
       "trackedIssuesCount": 8,
-      "freeIssuesCount": 3
-    },
-    {
-      "fullName": "andrey-moura/lavi",
-      "owner": "andrey-moura",
-      "repo": "lavi",
-      "description": "The Lavi is a lightweight interpreted, object-oriented, multi-purpose, programming language",
-      "url": "https://github.com/andrey-moura/lavi",
-      "language": "C++",
-      "category": "codigo",
-      "source": "descoberto",
-      "locale": "pt-BR",
-      "stars": 20,
-      "license": "MIT",
-      "pushedAt": "2026-12-26T13:37:02Z",
-      "hasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-26T13:36:59Z",
-      "isArchived": false,
-      "trackedIssuesCount": 3,
       "freeIssuesCount": 3
     },
     {
@@ -902,7 +881,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:36Z",
       "updatedAt": "2026-12-23T05:51:21Z"
@@ -934,7 +913,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:33Z",
       "updatedAt": "2026-12-22T20:37:27Z"
@@ -965,7 +944,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:34Z",
       "updatedAt": "2026-12-21T12:41:44Z"
@@ -996,7 +975,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:31Z",
       "updatedAt": "2026-12-21T11:57:32Z"
@@ -1027,7 +1006,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:37Z",
       "updatedAt": "2026-12-21T08:00:44Z"
@@ -1058,7 +1037,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:41Z",
       "updatedAt": "2026-12-20T21:32:02Z"
@@ -1089,7 +1068,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:42Z",
       "updatedAt": "2026-12-20T18:57:42Z"
@@ -1121,7 +1100,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-20T20:42:27Z",
-      "repoStars": 406,
+      "repoStars": 407,
       "repoPushedAt": "2026-12-20T20:42:42Z",
       "createdAt": "2026-12-20T18:57:39Z",
       "updatedAt": "2026-12-20T18:57:39Z"
@@ -1309,7 +1288,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11771,
+      "repoStars": 11772,
       "repoPushedAt": "2026-12-25T13:03:10Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
@@ -1341,7 +1320,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -2299,7 +2278,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2332,39 +2311,9 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
-    },
-    {
-      "id": "andrey-moura/lavi#146",
-      "number": 146,
-      "title": "Use klass->functions = ... instead of creating each function individually",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/andrey-moura/lavi/issues/146",
-      "repoFullName": "andrey-moura/lavi",
-      "repoUrl": "https://github.com/andrey-moura/lavi",
-      "repoSource": "descoberto",
-      "language": "C++",
-      "category": "codigo",
-      "labels": [
-        "good first issue"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-26T13:36:59Z",
-      "repoStars": 20,
-      "repoPushedAt": "2026-12-26T13:37:02Z",
-      "createdAt": "2026-06-09T01:14:13Z",
-      "updatedAt": "2026-10-06T17:12:32Z"
     },
     {
       "id": "marola-dev/marola#677",
@@ -2395,7 +2344,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2425,7 +2374,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2488,7 +2437,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2521,7 +2470,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2553,7 +2502,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-26T11:16:46Z",
+      "repoPushedAt": "2026-12-27T16:27:58Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -2801,67 +2750,6 @@
       "repoPushedAt": "2026-12-23T02:43:18Z",
       "createdAt": "2025-05-16T21:05:34Z",
       "updatedAt": "2026-06-15T18:17:19Z"
-    },
-    {
-      "id": "andrey-moura/lavi#144",
-      "number": 144,
-      "title": "Documentation of the std",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/andrey-moura/lavi/issues/144",
-      "repoFullName": "andrey-moura/lavi",
-      "repoUrl": "https://github.com/andrey-moura/lavi",
-      "repoSource": "descoberto",
-      "language": "C++",
-      "category": "documentacao",
-      "labels": [
-        "documentation"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-26T13:36:59Z",
-      "repoStars": 20,
-      "repoPushedAt": "2026-12-26T13:37:02Z",
-      "createdAt": "2026-06-08T01:33:05Z",
-      "updatedAt": "2026-06-08T01:33:05Z"
-    },
-    {
-      "id": "andrey-moura/lavi#119",
-      "number": 119,
-      "title": "Create instance function for each lavi::lang::api static function",
-      "summary": "Consulte a descrição completa diretamente na issue do GitHub.",
-      "url": "https://github.com/andrey-moura/lavi/issues/119",
-      "repoFullName": "andrey-moura/lavi",
-      "repoUrl": "https://github.com/andrey-moura/lavi",
-      "repoSource": "descoberto",
-      "language": "C++",
-      "category": "codigo",
-      "labels": [
-        "good first issue",
-        "Refactor"
-      ],
-      "commentsCount": 0,
-      "hasLinkedPr": false,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": true,
-      "repoActiveRecent": true,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/andrey-moura/lavi/blob/master/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-26T13:36:59Z",
-      "repoStars": 20,
-      "repoPushedAt": "2026-12-26T13:37:02Z",
-      "createdAt": "2026-05-30T21:37:44Z",
-      "updatedAt": "2026-05-30T21:37:44Z"
     },
     {
       "id": "okfn-brasil/querido-diario-frontend#386",
@@ -4394,7 +4282,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2023-10-06T00:25:38Z",
       "repoStars": 346,
-      "repoPushedAt": "2026-11-30T15:30:16Z",
+      "repoPushedAt": "2026-12-27T17:14:07Z",
       "createdAt": "2021-02-04T23:34:06Z",
       "updatedAt": "2025-01-25T00:21:42Z"
     },
@@ -4424,7 +4312,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11771,
+      "repoStars": 11772,
       "repoPushedAt": "2026-12-25T13:03:10Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
@@ -4551,7 +4439,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11771,
+      "repoStars": 11772,
       "repoPushedAt": "2026-12-25T13:03:10Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
@@ -5800,7 +5688,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11771,
+      "repoStars": 11772,
       "repoPushedAt": "2026-12-25T13:03:10Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
@@ -5863,7 +5751,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2023-10-06T00:25:38Z",
       "repoStars": 346,
-      "repoPushedAt": "2026-11-30T15:30:16Z",
+      "repoPushedAt": "2026-12-27T17:14:07Z",
       "createdAt": "2021-03-08T14:33:13Z",
       "updatedAt": "2021-07-31T15:41:59Z"
     },
@@ -5929,7 +5817,7 @@
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2023-10-06T00:25:38Z",
       "repoStars": 346,
-      "repoPushedAt": "2026-11-30T15:30:16Z",
+      "repoPushedAt": "2026-12-27T17:14:07Z",
       "createdAt": "2021-02-06T14:49:36Z",
       "updatedAt": "2021-02-16T23:39:03Z"
     },
@@ -7306,8 +7194,8 @@
     },
     {
       "date": "2026-12-27",
-      "freeIssues": 111,
-      "trackedIssues": 207
+      "freeIssues": 108,
+      "trackedIssues": 204
     }
   ]
 }
