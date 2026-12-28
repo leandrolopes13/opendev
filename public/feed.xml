@@ -7,20 +7,20 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Mon, 28 Dec 2026 05:48:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:07:24 GMT</lastBuildDate>
     <item>
-      <title>[felipesauer/monitor-sefaz #620] Self-host: selo do estado gerado pela própria instalação</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/620</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/620</guid>
-      <pubDate>Sat, 26 Dec 2026 15:31:54 GMT</pubDate>
+      <title>[goul4rt/lgpd-skills #39] Expurgo de logs de auditoria com retenção vencida quando o trigger append-only está ligado</title>
+      <link>https://github.com/goul4rt/lgpd-skills/issues/39</link>
+      <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/39</guid>
+      <pubDate>Mon, 28 Dec 2026 14:41:08 GMT</pubDate>
       <category>TypeScript</category>
-      <description>O selo SVG (&quot;SEFAZ-MT | no ar&quot;) só existe na API pública. Quem hospeda o monitor numa rede fechada não consegue pôr o selo na wiki ou no sistema interno. Onde: o desen... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+      <description>O problema Com os triggers de audit-log-append-only.sql e audit-log-append-only.mysql.sql (#33), a tabela AuditLogEntry recusa DELETE, inclusive para um job legítimo d... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[goul4rt/lgpd-skills #21] README em inglês: traduzir as seções que faltam</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/21</link>
       <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/21</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:44 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 13:02:43 GMT</pubDate>
       <category>TypeScript</category>
       <description>O README.en.md (#12) cobre o começo: o que é, quando usar, instalação, como usar e o aviso jurídico. O resto ainda aponta para o README em português. O que fazer Tradu... (TypeScript · Atenção: @SleepyMoz demonstrou interesse recente.)</description>
     </item>
@@ -28,9 +28,17 @@
       <title>[goul4rt/lgpd-skills #23] Modelos de issue e de PR</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/23</link>
       <guid isPermaLink="true">https://github.com/goul4rt/lgpd-skills/issues/23</guid>
-      <pubDate>Sun, 20 Dec 2026 21:32:02 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 13:02:41 GMT</pubDate>
       <category>TypeScript</category>
       <description>Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[felipesauer/monitor-sefaz #620] Self-host: selo do estado gerado pela própria instalação</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/620</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/620</guid>
+      <pubDate>Sat, 26 Dec 2026 15:31:54 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O selo SVG (&quot;SEFAZ-MT | no ar&quot;) só existe na API pública. Quem hospeda o monitor numa rede fechada não consegue pôr o selo na wiki ou no sistema interno. Onde: o desen... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
@@ -197,14 +205,6 @@
       <link>https://github.com/okfn-brasil/querido-diario/issues/1437</link>
       <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1437</guid>
       <pubDate>Sun, 15 Mar 2026 16:53:25 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1436] Documentar fluxo de scraping</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1436</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1436</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:22 GMT</pubDate>
       <category>Python</category>
       <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
