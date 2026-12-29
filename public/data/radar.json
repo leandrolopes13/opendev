@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:41:33.338Z",
+  "generatedAt": "2026-12-29T14:50:42.584Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 35,
@@ -25,9 +25,9 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11776,
+      "stars": 11775,
       "license": "MIT",
-      "pushedAt": "2026-12-28T13:04:15Z",
+      "pushedAt": "2026-12-29T13:03:23Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 0,
@@ -46,7 +46,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 6395,
+      "stars": 6397,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-29T01:08:17Z",
       "hasContributing": true,
@@ -67,7 +67,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1441,
+      "stars": 1442,
       "license": "MIT",
       "pushedAt": "2026-10-12T22:11:13Z",
       "hasContributing": true,
@@ -151,7 +151,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 4403,
+      "stars": 4402,
       "license": "Sem licença",
       "pushedAt": "2026-11-14T19:58:48Z",
       "hasContributing": true,
@@ -214,7 +214,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 455,
+      "stars": 456,
       "license": "NOASSERTION",
       "pushedAt": "2026-01-11T01:27:28Z",
       "hasContributing": true,
@@ -529,7 +529,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 412,
+      "stars": 417,
       "license": "MIT",
       "pushedAt": "2026-12-28T15:46:13Z",
       "hasContributing": true,
@@ -550,13 +550,13 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 389,
+      "stars": 390,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-28T15:34:43Z",
+      "pushedAt": "2026-12-29T14:44:19Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "recentMergedPrsCount": 5,
-      "lastMergedPrAt": "2026-12-28T15:34:43Z",
+      "lastMergedPrAt": "2026-12-29T07:19:39Z",
       "isArchived": false,
       "trackedIssuesCount": 5,
       "freeIssuesCount": 1
@@ -699,7 +699,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-28T13:41:45Z",
+      "pushedAt": "2026-12-29T13:03:45Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 2,
@@ -753,6 +753,37 @@
   ],
   "issues": [
     {
+      "id": "okfn-brasil/querido-diario#1087",
+      "number": 1087,
+      "title": "[Mapeamento] Lista de municípios que usam DOSP",
+      "summary": "Sobre essa tarefa Apesar de aqui listadas, as URLs descontinuadas não serão integradas por enquanto, apenas as vigentes. Todos os sites a seguir devem parecer visualme...",
+      "url": "https://github.com/okfn-brasil/querido-diario/issues/1087",
+      "repoFullName": "okfn-brasil/querido-diario",
+      "repoUrl": "https://github.com/okfn-brasil/querido-diario",
+      "repoSource": "curado",
+      "language": "Python",
+      "category": "codigo",
+      "labels": [
+        "good first issue",
+        "epic"
+      ],
+      "commentsCount": 10,
+      "hasLinkedPr": true,
+      "hasAssignee": false,
+      "hasRecentClaim": false,
+      "claimAuthor": null,
+      "isFree": false,
+      "repoActiveRecent": false,
+      "repoHasContributing": true,
+      "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
+      "repoRecentMergedPrs": 0,
+      "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
+      "repoStars": 1442,
+      "repoPushedAt": "2026-10-12T22:11:13Z",
+      "createdAt": "2024-03-12T14:53:50Z",
+      "updatedAt": "2026-12-29T02:08:25Z"
+    },
+    {
       "id": "goul4rt/lgpd-skills#39",
       "number": 39,
       "title": "Expurgo de logs de auditoria com retenção vencida quando o trigger append-only está ligado",
@@ -778,7 +809,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 412,
+      "repoStars": 417,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-28T14:41:08Z",
       "updatedAt": "2026-12-28T14:41:08Z"
@@ -809,7 +840,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 412,
+      "repoStars": 417,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:37Z",
       "updatedAt": "2026-12-28T13:02:43Z"
@@ -840,7 +871,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 412,
+      "repoStars": 417,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:41Z",
       "updatedAt": "2026-12-28T13:02:41Z"
@@ -1149,7 +1180,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-11T06:10:03Z",
       "updatedAt": "2026-12-23T18:30:05Z"
@@ -1180,7 +1211,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 412,
+      "repoStars": 417,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:34Z",
       "updatedAt": "2026-12-21T12:41:44Z"
@@ -1211,7 +1242,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 412,
+      "repoStars": 417,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:42Z",
       "updatedAt": "2026-12-20T18:57:42Z"
@@ -1242,9 +1273,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-28T15:34:43Z",
-      "repoStars": 389,
-      "repoPushedAt": "2026-12-28T15:34:43Z",
+      "repoLastMergedPrAt": "2026-12-29T07:19:39Z",
+      "repoStars": 390,
+      "repoPushedAt": "2026-12-29T14:44:19Z",
       "createdAt": "2026-10-05T09:21:01Z",
       "updatedAt": "2026-12-14T04:57:02Z"
     },
@@ -1276,7 +1307,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-14T15:25:27Z",
       "updatedAt": "2026-12-13T18:07:03Z"
@@ -1343,37 +1374,6 @@
       "updatedAt": "2026-12-10T12:26:44Z"
     },
     {
-      "id": "okfn-brasil/querido-diario#1087",
-      "number": 1087,
-      "title": "[Mapeamento] Lista de municípios que usam DOSP",
-      "summary": "Sobre essa tarefa Apesar de aqui listadas, as URLs descontinuadas não serão integradas por enquanto, apenas as vigentes. Todos os sites a seguir devem parecer visualme...",
-      "url": "https://github.com/okfn-brasil/querido-diario/issues/1087",
-      "repoFullName": "okfn-brasil/querido-diario",
-      "repoUrl": "https://github.com/okfn-brasil/querido-diario",
-      "repoSource": "curado",
-      "language": "Python",
-      "category": "codigo",
-      "labels": [
-        "good first issue",
-        "epic"
-      ],
-      "commentsCount": 9,
-      "hasLinkedPr": true,
-      "hasAssignee": false,
-      "hasRecentClaim": false,
-      "claimAuthor": null,
-      "isFree": false,
-      "repoActiveRecent": false,
-      "repoHasContributing": true,
-      "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 0,
-      "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
-      "repoPushedAt": "2026-10-12T22:11:13Z",
-      "createdAt": "2024-03-12T14:53:50Z",
-      "updatedAt": "2026-12-05T03:35:45Z"
-    },
-    {
       "id": "BrasilAPI/BrasilAPI#132",
       "number": 132,
       "title": "Olá galera!! 👋🤩 ",
@@ -1399,8 +1399,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11776,
-      "repoPushedAt": "2026-12-28T13:04:15Z",
+      "repoStars": 11775,
+      "repoPushedAt": "2026-12-29T13:03:23Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
     },
@@ -1431,7 +1431,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -1660,7 +1660,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-17T02:35:21Z",
       "updatedAt": "2026-11-10T06:09:39Z"
@@ -1691,7 +1691,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-12T16:48:45Z",
       "updatedAt": "2026-11-10T06:09:37Z"
@@ -1920,7 +1920,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:29Z",
       "updatedAt": "2026-10-24T13:50:02Z"
@@ -1951,7 +1951,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:25Z",
       "updatedAt": "2026-10-24T13:50:01Z"
@@ -1982,7 +1982,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:35Z",
       "updatedAt": "2026-10-24T13:49:58Z"
@@ -2013,7 +2013,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:40Z",
       "updatedAt": "2026-10-24T13:49:56Z"
@@ -2045,7 +2045,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-08-08T12:33:53Z",
       "updatedAt": "2026-10-24T13:49:53Z"
@@ -2075,7 +2075,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-08T15:41:00Z",
       "updatedAt": "2026-10-24T13:49:45Z"
@@ -2167,9 +2167,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-28T15:34:43Z",
-      "repoStars": 389,
-      "repoPushedAt": "2026-12-28T15:34:43Z",
+      "repoLastMergedPrAt": "2026-12-29T07:19:39Z",
+      "repoStars": 390,
+      "repoPushedAt": "2026-12-29T14:44:19Z",
       "createdAt": "2024-10-06T14:59:06Z",
       "updatedAt": "2026-10-17T15:39:30Z"
     },
@@ -2199,7 +2199,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-12T01:32:49Z",
       "updatedAt": "2026-10-16T21:15:28Z"
@@ -2231,7 +2231,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-16T22:43:57Z",
       "updatedAt": "2026-10-12T22:55:26Z"
@@ -2389,7 +2389,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2422,7 +2422,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2455,7 +2455,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2485,7 +2485,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2515,9 +2515,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-28T15:34:43Z",
-      "repoStars": 389,
-      "repoPushedAt": "2026-12-28T15:34:43Z",
+      "repoLastMergedPrAt": "2026-12-29T07:19:39Z",
+      "repoStars": 390,
+      "repoPushedAt": "2026-12-29T14:44:19Z",
       "createdAt": "2025-09-29T14:00:01Z",
       "updatedAt": "2026-10-05T14:18:19Z"
     },
@@ -2548,7 +2548,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2581,7 +2581,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2613,7 +2613,7 @@
       "repoRecentMergedPrs": 2,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-28T13:41:45Z",
+      "repoPushedAt": "2026-12-29T13:03:45Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -2644,7 +2644,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-17T04:36:15Z",
       "updatedAt": "2026-09-10T00:17:37Z"
@@ -2676,9 +2676,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-28T15:34:43Z",
-      "repoStars": 389,
-      "repoPushedAt": "2026-12-28T15:34:43Z",
+      "repoLastMergedPrAt": "2026-12-29T07:19:39Z",
+      "repoStars": 390,
+      "repoPushedAt": "2026-12-29T14:44:19Z",
       "createdAt": "2023-11-07T14:05:44Z",
       "updatedAt": "2026-09-03T19:19:55Z"
     },
@@ -2921,7 +2921,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:39Z",
       "updatedAt": "2026-05-02T22:50:01Z"
@@ -2954,7 +2954,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-14T15:25:44Z",
       "updatedAt": "2026-03-23T17:29:29Z"
@@ -2985,7 +2985,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:47Z",
       "updatedAt": "2026-03-15T16:53:47Z"
@@ -3016,7 +3016,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:44Z",
       "updatedAt": "2026-03-15T16:53:44Z"
@@ -3047,7 +3047,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:42Z",
       "updatedAt": "2026-03-15T16:53:42Z"
@@ -3078,7 +3078,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:36Z",
       "updatedAt": "2026-03-15T16:53:36Z"
@@ -3109,7 +3109,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:33Z",
       "updatedAt": "2026-03-15T16:53:33Z"
@@ -3140,7 +3140,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:31Z",
       "updatedAt": "2026-03-15T16:53:31Z"
@@ -3171,7 +3171,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:28Z",
       "updatedAt": "2026-03-15T16:53:28Z"
@@ -3202,7 +3202,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:25Z",
       "updatedAt": "2026-03-15T16:53:25Z"
@@ -3233,7 +3233,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:22Z",
       "updatedAt": "2026-03-15T16:53:22Z"
@@ -3264,7 +3264,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2026-03-15T16:53:20Z",
       "updatedAt": "2026-03-15T16:53:20Z"
@@ -4142,9 +4142,9 @@
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/OCA/.github/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
-      "repoLastMergedPrAt": "2026-12-28T15:34:43Z",
-      "repoStars": 389,
-      "repoPushedAt": "2026-12-28T15:34:43Z",
+      "repoLastMergedPrAt": "2026-12-29T07:19:39Z",
+      "repoStars": 390,
+      "repoPushedAt": "2026-12-29T14:44:19Z",
       "createdAt": "2022-10-03T16:23:03Z",
       "updatedAt": "2025-10-10T04:06:22Z"
     },
@@ -4236,7 +4236,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-10-02T11:32:17Z",
       "updatedAt": "2025-08-19T00:35:17Z"
@@ -4298,7 +4298,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-17T09:28:57Z",
       "updatedAt": "2025-05-06T02:39:13Z"
@@ -4423,8 +4423,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11776,
-      "repoPushedAt": "2026-12-28T13:04:15Z",
+      "repoStars": 11775,
+      "repoPushedAt": "2026-12-29T13:03:23Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
     },
@@ -4455,7 +4455,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-15T21:44:56Z",
       "updatedAt": "2024-12-18T20:59:05Z"
@@ -4486,7 +4486,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-09-25T13:41:53Z",
       "updatedAt": "2024-12-18T19:02:26Z"
@@ -4518,7 +4518,7 @@
       "contributingUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/docs/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-12T22:11:11Z",
-      "repoStars": 1441,
+      "repoStars": 1442,
       "repoPushedAt": "2026-10-12T22:11:13Z",
       "createdAt": "2024-03-15T21:09:33Z",
       "updatedAt": "2024-12-11T20:19:52Z"
@@ -4550,8 +4550,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11776,
-      "repoPushedAt": "2026-12-28T13:04:15Z",
+      "repoStars": 11775,
+      "repoPushedAt": "2026-12-29T13:03:23Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
     },
@@ -5799,8 +5799,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11776,
-      "repoPushedAt": "2026-12-28T13:04:15Z",
+      "repoStars": 11775,
+      "repoPushedAt": "2026-12-29T13:03:23Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
     },
@@ -6205,7 +6205,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T18:39:13Z",
       "updatedAt": "2020-09-24T23:03:16Z"
@@ -6328,7 +6328,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:40:01Z",
       "updatedAt": "2019-10-03T13:36:42Z"
@@ -6358,7 +6358,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T19:02:36Z",
       "updatedAt": "2019-10-03T13:27:14Z"
@@ -6452,7 +6452,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-27T17:13:03Z",
       "updatedAt": "2019-02-20T00:03:06Z"
@@ -6513,7 +6513,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-03-06T14:39:05Z",
       "updatedAt": "2018-10-17T11:03:35Z"
@@ -6543,7 +6543,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-20T21:41:36Z",
       "updatedAt": "2018-10-14T01:04:49Z"
@@ -6573,7 +6573,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2018-02-21T18:07:42Z",
       "updatedAt": "2018-10-14T01:03:19Z"
@@ -7014,7 +7014,7 @@
       "contributingUrl": "https://github.com/rust-br/rust-book-pt-br/blob/master/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-01-11T01:27:28Z",
-      "repoStars": 455,
+      "repoStars": 456,
       "repoPushedAt": "2026-01-11T01:27:28Z",
       "createdAt": "2017-12-21T14:56:57Z",
       "updatedAt": "2018-02-17T12:15:43Z"
