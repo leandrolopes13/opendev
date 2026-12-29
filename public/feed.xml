@@ -7,7 +7,7 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Tue, 29 Dec 2026 14:50:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:21:39 GMT</lastBuildDate>
     <item>
       <title>[goul4rt/lgpd-skills #39] Expurgo de logs de auditoria com retenção vencida quando o trigger append-only está ligado</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/39</link>
