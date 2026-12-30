@@ -7,7 +7,31 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Wed, 30 Dec 2026 05:51:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:58:04 GMT</lastBuildDate>
+    <item>
+      <title>[felipesauer/monitor-sefaz #644] Self-host: medir também a NFS-e Nacional</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/644</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/644</guid>
+      <pubDate>Wed, 30 Dec 2026 06:44:08 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O site público mostra se a emissão (Sefin Nacional) e a consulta (ADN) da NFS-e estão no ar, com aviso de queda. Numa instalação própria, a página da NFS-e diz que os... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[felipesauer/monitor-sefaz #643] API pública: uma rota para a disponibilidade por mês</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/643</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/643</guid>
+      <pubDate>Wed, 30 Dec 2026 06:44:07 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O site mostra a disponibilidade de cada estado e documento, e o assistente de IA responde sobre um mês ou sobre os últimos dias. Pela API pública não há rota: quem que... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[felipesauer/monitor-sefaz #642] CLI: mostrar a próxima manutenção do SVRS e as datas das Notas Técnicas</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/642</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/642</guid>
+      <pubDate>Wed, 30 Dec 2026 06:44:07 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O site tem a aba Agenda, e o assistente de IA responde sobre a manutenção do SVRS e as datas das Notas Técnicas. No terminal não há como perguntar. O que fazer: um com... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[andrey-moura/lavi #317] Wrong content and result of examples/minimal.lv in the README</title>
       <link>https://github.com/andrey-moura/lavi/issues/317</link>
@@ -47,14 +71,6 @@
       <pubDate>Mon, 28 Dec 2026 13:02:41 GMT</pubDate>
       <category>TypeScript</category>
       <description>Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #620] Self-host: selo do estado gerado pela própria instalação</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/620</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/620</guid>
-      <pubDate>Sat, 26 Dec 2026 15:31:54 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O selo SVG (&quot;SEFAZ-MT | no ar&quot;) só existe na API pública. Quem hospeda o monitor numa rede fechada não consegue pôr o selo na wiki ou no sistema interno. Onde: o desen... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
@@ -191,22 +207,6 @@
       <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
       <category>Python</category>
       <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1440] Traduzir para EN-US</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1440</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1440</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:33 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1439] Criar diagramas</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1439</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1439</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:31 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
