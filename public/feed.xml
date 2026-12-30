@@ -7,7 +7,23 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Tue, 29 Dec 2026 23:21:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:51:55 GMT</lastBuildDate>
+    <item>
+      <title>[andrey-moura/lavi #317] Wrong content and result of examples/minimal.lv in the README</title>
+      <link>https://github.com/andrey-moura/lavi/issues/317</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/317</guid>
+      <pubDate>Wed, 30 Dec 2026 03:49:07 GMT</pubDate>
+      <category>C++</category>
+      <description>The README shows that examples/minimal.lv has out &apos;Hellow, world!&apos; and that the result is Hello from minimal!. The file has out &quot;Hello, World!&quot; and the result is Hello... (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[andrey-moura/lavi #289] Receive script via command line</title>
+      <link>https://github.com/andrey-moura/lavi/issues/289</link>
+      <guid isPermaLink="true">https://github.com/andrey-moura/lavi/issues/289</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:11 GMT</pubDate>
+      <category>C++</category>
+      <description>Consulte a descrição completa diretamente na issue do GitHub. (C++ · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[goul4rt/lgpd-skills #39] Expurgo de logs de auditoria com retenção vencida quando o trigger append-only está ligado</title>
       <link>https://github.com/goul4rt/lgpd-skills/issues/39</link>
@@ -189,22 +205,6 @@
       <link>https://github.com/okfn-brasil/querido-diario/issues/1439</link>
       <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1439</guid>
       <pubDate>Sun, 15 Mar 2026 16:53:31 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1438] Documentar templates disponíveis</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1438</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1438</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:28 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1437] Documentar adição de scrapers</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1437</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1437</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:25 GMT</pubDate>
       <category>Python</category>
       <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
