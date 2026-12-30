@@ -7,7 +7,31 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Wed, 30 Dec 2026 13:58:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:47:35 GMT</lastBuildDate>
+    <item>
+      <title>[felipesauer/monitor-sefaz #658] Relatório mensal: baixar a tabela em CSV</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/658</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/658</guid>
+      <pubDate>Wed, 30 Dec 2026 23:35:54 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O relatório de cada mês mostra a disponibilidade por estado e documento, mas levar os números para uma planilha exige copiar à mão. A aba Ocorrências já tem o botão &quot;B... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[felipesauer/monitor-sefaz #662] Self-host: a página Integrações não lista as rotas da API</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/662</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/662</guid>
+      <pubDate>Wed, 30 Dec 2026 19:51:15 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>Na página Integrações, o site público lista os caminhos da API com o que cada um responde. Numa instalação própria, aparece só um exemplo de curl do /status. Quem inst... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[felipesauer/monitor-sefaz #660] Dividir o `tools.ts` do servidor MCP, um arquivo por ferramenta</title>
+      <link>https://github.com/felipesauer/monitor-sefaz/issues/660</link>
+      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/660</guid>
+      <pubDate>Wed, 30 Dec 2026 19:51:14 GMT</pubDate>
+      <category>TypeScript</category>
+      <description>O packages/mcp/src/tools.ts tem 1.566 linhas e é o maior arquivo do projeto. As oito ferramentas moram nele, com os textos e as funções de apoio misturados. Mexer em u... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+    </item>
     <item>
       <title>[felipesauer/monitor-sefaz #644] Self-host: medir também a NFS-e Nacional</title>
       <link>https://github.com/felipesauer/monitor-sefaz/issues/644</link>
@@ -15,22 +39,6 @@
       <pubDate>Wed, 30 Dec 2026 06:44:08 GMT</pubDate>
       <category>TypeScript</category>
       <description>O site público mostra se a emissão (Sefin Nacional) e a consulta (ADN) da NFS-e estão no ar, com aviso de queda. Numa instalação própria, a página da NFS-e diz que os... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #643] API pública: uma rota para a disponibilidade por mês</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/643</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/643</guid>
-      <pubDate>Wed, 30 Dec 2026 06:44:07 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O site mostra a disponibilidade de cada estado e documento, e o assistente de IA responde sobre um mês ou sobre os últimos dias. Pela API pública não há rota: quem que... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #642] CLI: mostrar a próxima manutenção do SVRS e as datas das Notas Técnicas</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/642</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/642</guid>
-      <pubDate>Wed, 30 Dec 2026 06:44:07 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O site tem a aba Agenda, e o assistente de IA responde sobre a manutenção do SVRS e as datas das Notas Técnicas. No terminal não há como perguntar. O que fazer: um com... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[andrey-moura/lavi #317] Wrong content and result of examples/minimal.lv in the README</title>
@@ -199,14 +207,6 @@
       <pubDate>Mon, 23 Mar 2026 17:29:29 GMT</pubDate>
       <category>Python</category>
       <description>🎯 Objetivo [BAIXO] Criar tutoriais de Getting Started - querido-diario 📋 Contexto Conforme plano de documentação do Querido Diário (Sprint 2026-Q1). 🔗 Sub-issues (A... (Python · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[okfn-brasil/querido-diario #1445] Traduzir tutoriais</title>
-      <link>https://github.com/okfn-brasil/querido-diario/issues/1445</link>
-      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1445</guid>
-      <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
-      <category>Python</category>
-      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
