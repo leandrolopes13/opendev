@@ -7,14 +7,14 @@
     <description>Issues abertas e livres de PR em repositórios brasileiros e em português. Desenvolvido por Leandro Lopes (PublicidadeBH).</description>
     <language>pt-BR</language>
     <managingEditor>Leandro Lopes (PublicidadeBH)</managingEditor>
-    <lastBuildDate>Wed, 30 Dec 2026 23:47:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:53:41 GMT</lastBuildDate>
     <item>
-      <title>[felipesauer/monitor-sefaz #658] Relatório mensal: baixar a tabela em CSV</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/658</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/658</guid>
-      <pubDate>Wed, 30 Dec 2026 23:35:54 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O relatório de cada mês mostra a disponibilidade por estado e documento, mas levar os números para uma planilha exige copiar à mão. A aba Ocorrências já tem o botão &quot;B... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
+      <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
+      <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
+      <guid isPermaLink="true">https://github.com/OCA/l10n-brazil/issues/5324</guid>
+      <pubDate>Thu, 31 Dec 2026 00:28:27 GMT</pubDate>
+      <category>Python</category>
+      <description>Todo https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-20.0 Modules to migrate l10n_br_account - By @rvalyi - #5256 l10n_br_account_due_list - By @mile... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[felipesauer/monitor-sefaz #662] Self-host: a página Integrações não lista as rotas da API</title>
@@ -31,14 +31,6 @@
       <pubDate>Wed, 30 Dec 2026 19:51:14 GMT</pubDate>
       <category>TypeScript</category>
       <description>O packages/mcp/src/tools.ts tem 1.566 linhas e é o maior arquivo do projeto. As oito ferramentas moram nele, com os textos e as funções de apoio misturados. Mexer em u... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[felipesauer/monitor-sefaz #644] Self-host: medir também a NFS-e Nacional</title>
-      <link>https://github.com/felipesauer/monitor-sefaz/issues/644</link>
-      <guid isPermaLink="true">https://github.com/felipesauer/monitor-sefaz/issues/644</guid>
-      <pubDate>Wed, 30 Dec 2026 06:44:08 GMT</pubDate>
-      <category>TypeScript</category>
-      <description>O site público mostra se a emissão (Sefin Nacional) e a consulta (ADN) da NFS-e estão no ar, com aviso de queda. Numa instalação própria, a página da NFS-e diz que os... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[andrey-moura/lavi #317] Wrong content and result of examples/minimal.lv in the README</title>
@@ -79,14 +71,6 @@
       <pubDate>Mon, 28 Dec 2026 13:02:41 GMT</pubDate>
       <category>TypeScript</category>
       <description>Hoje não há modelo de issue nem de PR. O CONTRIBUTING.md pede coisas específicas (citar o dispositivo normativo exato, separar obrigação legal de boa prática, rodar np... (TypeScript · Sem PR aberto e sem reserva recente.)</description>
-    </item>
-    <item>
-      <title>[OCA/l10n-brazil #5324] Migration to version 20.0</title>
-      <link>https://github.com/OCA/l10n-brazil/issues/5324</link>
-      <guid isPermaLink="true">https://github.com/OCA/l10n-brazil/issues/5324</guid>
-      <pubDate>Mon, 14 Dec 2026 04:57:02 GMT</pubDate>
-      <category>Python</category>
-      <description>Todo https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-20.0 Modules to migrate l10n_br_account - By @rvalyi - #5256 l10n_br_account_due_list - By @mile... (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
     <item>
       <title>[okfn-brasil/querido-diario #1433] Criar documentação de arquitetura (ARCHITECTURE.md)</title>
@@ -207,6 +191,22 @@
       <pubDate>Mon, 23 Mar 2026 17:29:29 GMT</pubDate>
       <category>Python</category>
       <description>🎯 Objetivo [BAIXO] Criar tutoriais de Getting Started - querido-diario 📋 Contexto Conforme plano de documentação do Querido Diário (Sprint 2026-Q1). 🔗 Sub-issues (A... (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1445] Traduzir tutoriais</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1445</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1445</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:47 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1434 (Python · Sem PR aberto e sem reserva recente.)</description>
+    </item>
+    <item>
+      <title>[okfn-brasil/querido-diario #1440] Traduzir para EN-US</title>
+      <link>https://github.com/okfn-brasil/querido-diario/issues/1440</link>
+      <guid isPermaLink="true">https://github.com/okfn-brasil/querido-diario/issues/1440</guid>
+      <pubDate>Sun, 15 Mar 2026 16:53:33 GMT</pubDate>
+      <category>Python</category>
+      <description>Parent Issue: #1433 (Python · Sem PR aberto e sem reserva recente.)</description>
     </item>
   </channel>
 </rss>
