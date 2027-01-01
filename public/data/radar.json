@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:18:59.329Z",
+  "generatedAt": "2027-01-01T19:41:26.364Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 36,
@@ -25,9 +25,9 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11786,
+      "stars": 11787,
       "license": "MIT",
-      "pushedAt": "2026-12-31T13:03:01Z",
+      "pushedAt": "2027-01-01T13:02:55Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 0,
@@ -699,7 +699,7 @@
       "locale": "pt-BR",
       "stars": 22,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-31T14:12:31Z",
+      "pushedAt": "2027-01-01T14:47:01Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
       "recentMergedPrsCount": 1,
@@ -1606,8 +1606,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11786,
-      "repoPushedAt": "2026-12-31T13:03:01Z",
+      "repoStars": 11787,
+      "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
     },
@@ -1638,7 +1638,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-11-25T20:45:55Z",
       "updatedAt": "2026-11-25T20:45:55Z"
     },
@@ -2596,7 +2596,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-10-06T21:12:30Z",
       "updatedAt": "2026-10-06T21:12:30Z"
     },
@@ -2629,7 +2629,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-10-06T20:29:52Z",
       "updatedAt": "2026-10-06T20:29:52Z"
     },
@@ -2662,7 +2662,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-10-06T05:27:51Z",
       "updatedAt": "2026-10-06T05:27:51Z"
     },
@@ -2692,7 +2692,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-10-05T16:37:06Z",
       "updatedAt": "2026-10-05T16:37:06Z"
     },
@@ -2755,7 +2755,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-10-02T11:04:02Z",
       "updatedAt": "2026-10-02T11:37:29Z"
     },
@@ -2788,7 +2788,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-09-30T14:37:31Z",
       "updatedAt": "2026-09-30T16:47:15Z"
     },
@@ -2820,7 +2820,7 @@
       "repoRecentMergedPrs": 1,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
-      "repoPushedAt": "2026-12-31T14:12:31Z",
+      "repoPushedAt": "2027-01-01T14:47:01Z",
       "createdAt": "2026-09-23T18:34:54Z",
       "updatedAt": "2026-09-23T18:34:54Z"
     },
@@ -4630,8 +4630,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11786,
-      "repoPushedAt": "2026-12-31T13:03:01Z",
+      "repoStars": 11787,
+      "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
     },
@@ -4757,8 +4757,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11786,
-      "repoPushedAt": "2026-12-31T13:03:01Z",
+      "repoStars": 11787,
+      "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
     },
@@ -5944,8 +5944,8 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11786,
-      "repoPushedAt": "2026-12-31T13:03:01Z",
+      "repoStars": 11787,
+      "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
     },
