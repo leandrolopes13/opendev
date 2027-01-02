@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:41:26.364Z",
+  "generatedAt": "2027-01-02T05:44:07.681Z",
   "generatedSource": "github-actions",
   "summary": {
     "trackedRepos": 36,
@@ -25,7 +25,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 11787,
+      "stars": 11788,
       "license": "MIT",
       "pushedAt": "2027-01-01T13:02:55Z",
       "hasContributing": true,
@@ -151,7 +151,7 @@
       "category": "documentacao",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 4403,
+      "stars": 4404,
       "license": "Sem licença",
       "pushedAt": "2026-11-14T19:58:48Z",
       "hasContributing": true,
@@ -445,7 +445,7 @@
       "category": "codigo",
       "source": "curado",
       "locale": "pt-BR",
-      "stars": 1698,
+      "stars": 1700,
       "license": "NOASSERTION",
       "pushedAt": "2026-12-21T19:32:44Z",
       "hasContributing": true,
@@ -529,7 +529,7 @@
       "category": "codigo",
       "source": "descoberto",
       "locale": "pt-BR",
-      "stars": 421,
+      "stars": 422,
       "license": "MIT",
       "pushedAt": "2026-12-28T15:46:13Z",
       "hasContributing": true,
@@ -702,7 +702,7 @@
       "pushedAt": "2027-01-01T14:47:01Z",
       "hasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "recentMergedPrsCount": 1,
+      "recentMergedPrsCount": 0,
       "lastMergedPrAt": "2026-12-02T20:39:46Z",
       "isArchived": false,
       "trackedIssuesCount": 8,
@@ -1110,7 +1110,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 421,
+      "repoStars": 422,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-28T14:41:08Z",
       "updatedAt": "2026-12-28T14:41:08Z"
@@ -1141,7 +1141,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 421,
+      "repoStars": 422,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:37Z",
       "updatedAt": "2026-12-28T13:02:43Z"
@@ -1172,7 +1172,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 421,
+      "repoStars": 422,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:41Z",
       "updatedAt": "2026-12-28T13:02:41Z"
@@ -1450,7 +1450,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 421,
+      "repoStars": 422,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:34Z",
       "updatedAt": "2026-12-21T12:41:44Z"
@@ -1481,7 +1481,7 @@
       "contributingUrl": "https://github.com/goul4rt/lgpd-skills/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 5,
       "repoLastMergedPrAt": "2026-12-28T15:45:59Z",
-      "repoStars": 421,
+      "repoStars": 422,
       "repoPushedAt": "2026-12-28T15:46:13Z",
       "createdAt": "2026-12-20T18:57:42Z",
       "updatedAt": "2026-12-20T18:57:42Z"
@@ -1606,7 +1606,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11787,
+      "repoStars": 11788,
       "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-16T23:44:20Z",
       "updatedAt": "2026-11-26T13:50:35Z"
@@ -1635,7 +1635,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2593,7 +2593,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2626,7 +2626,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2659,7 +2659,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2689,7 +2689,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2752,7 +2752,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2785,7 +2785,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -2817,7 +2817,7 @@
       "repoActiveRecent": true,
       "repoHasContributing": true,
       "contributingUrl": "https://github.com/marola-dev/.github/blob/main/CONTRIBUTING.md",
-      "repoRecentMergedPrs": 1,
+      "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-12-02T20:39:46Z",
       "repoStars": 22,
       "repoPushedAt": "2027-01-01T14:47:01Z",
@@ -4630,7 +4630,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11787,
+      "repoStars": 11788,
       "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-19T11:18:36Z",
       "updatedAt": "2025-01-07T23:58:27Z"
@@ -4757,7 +4757,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11787,
+      "repoStars": 11788,
       "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2024-09-24T13:18:13Z",
       "updatedAt": "2024-11-12T09:50:08Z"
@@ -5944,7 +5944,7 @@
       "contributingUrl": "https://github.com/BrasilAPI/BrasilAPI/blob/main/CONTRIBUTING.md",
       "repoRecentMergedPrs": 0,
       "repoLastMergedPrAt": "2026-10-15T16:01:26Z",
-      "repoStars": 11787,
+      "repoStars": 11788,
       "repoPushedAt": "2027-01-01T13:02:55Z",
       "createdAt": "2020-11-19T02:22:40Z",
       "updatedAt": "2021-09-24T13:06:58Z"
@@ -7384,11 +7384,6 @@
   ],
   "dailyHistory": [
     {
-      "date": "2026-12-19",
-      "freeIssues": 118,
-      "trackedIssues": 208
-    },
-    {
       "date": "2026-12-20",
       "freeIssues": 123,
       "trackedIssues": 214
@@ -7450,6 +7445,11 @@
     },
     {
       "date": "2027-01-01",
+      "freeIssues": 110,
+      "trackedIssues": 211
+    },
+    {
+      "date": "2027-01-02",
       "freeIssues": 110,
       "trackedIssues": 211
     }
